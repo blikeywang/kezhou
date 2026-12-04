@@ -1,9 +1,29 @@
 {
  "schema": "traderhome_daily_index_v1",
- "exportedAt": "2026-11-19T09:31:11.255Z",
- "sourceStamp": "2026-11-19:1d7656d1714b0103",
- "latest": "2026-11-19",
+ "exportedAt": "2026-12-04T06:14:58.644Z",
+ "sourceStamp": "2026-12-02:b419bfeea2cf7940",
+ "latest": "2026-12-02",
  "days": [
+  {
+   "date": "2026-12-02",
+   "stance": null,
+   "riskCap": null,
+   "headline": null,
+   "counts": null,
+   "freshness": null,
+   "hasMorning": false,
+   "hasEvening": true
+  },
+  {
+   "date": "2026-12-01",
+   "stance": null,
+   "riskCap": null,
+   "headline": null,
+   "counts": null,
+   "freshness": null,
+   "hasMorning": false,
+   "hasEvening": true
+  },
   {
    "date": "2026-11-19",
    "stance": "防御等待",

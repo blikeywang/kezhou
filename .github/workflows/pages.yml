@@ -18,9 +18,9 @@ on:
   workflow_dispatch:
     inputs:
       publish_only:
-        description: Publish existing snapshots without executing paper plans (legacy clock defaults false)
+        description: Legacy input retained for callers; publication is always read-only
         type: boolean
-        default: false
+        default: true
 
 permissions:
   contents: read
@@ -59,43 +59,13 @@ jobs:
           node --test portal/test_site_display.mjs
       - name: Build public pages
         run: python portal/build_site.py --output _site
-      - name: Select publication mode
-        id: publication_policy
-        env:
-          PUBLICATION_EVENT: ${{ github.event_name }}
-          PUBLISH_ONLY: ${{ inputs.publish_only || false }}
-        run: python tools/market_simulation/publication_policy.py
-      - name: Execute current paper plans before publication
-        id: paper_cycle
-        if: steps.publication_policy.outputs.run_paper_cycle == 'true'
-        continue-on-error: true
-        env:
-          MARKET_SIMULATION_SITE_TOKEN: ${{ secrets.MARKET_SIMULATION_SITE_TOKEN }}
-        run: python tools/market_simulation/run_cycle.py
       - name: Read paper positions, plans, fills and hourly reviews
         env:
           MARKET_SIMULATION_SITE_TOKEN: ${{ secrets.MARKET_SIMULATION_SITE_TOKEN }}
-          PAPER_CYCLE_OUTCOME: ${{ steps.paper_cycle.outcome }}
+          PAPER_CYCLE_OUTCOME: skipped
         run: python tools/market_simulation/export_public.py --output _site/market-simulation/data
-      # ICT-2: independent forward paper book (order block + Kill Zone + HTF bias +
-      # OKX order flow), computed here from the public bars just exported. State is
-      # the newer of the published ict2.json and this cache; a failed read never resets it.
-      - name: Restore ICT-2 paper state
-        uses: actions/cache/restore@v4
-        with:
-          path: .ict2-state
-          key: ict2-state-${{ github.run_id }}-${{ github.run_attempt }}
-          restore-keys: ict2-state-
-      - name: Step ICT-2 paper book
-        id: ict2
-        continue-on-error: true
-        run: python tools/market_simulation/ict2.py --latest _site/market-simulation/data/latest.json --cache .ict2-state/ict2.json --output _site/market-simulation/data/ict2.json
-      - name: Save ICT-2 paper state
-        if: steps.ict2.outcome == 'success'
-        uses: actions/cache/save@v4
-        with:
-          path: .ict2-state
-          key: ict2-state-${{ github.run_id }}-${{ github.run_attempt }}
+      - name: Preserve last published ICT-2 snapshot (read-only)
+        run: python tools/market_simulation/preserve_ict2.py --output _site/market-simulation/data/ict2.json
       - uses: actions/upload-pages-artifact@v5
         with:
           name: github-pages-${{ github.run_id }}-${{ github.run_attempt }}

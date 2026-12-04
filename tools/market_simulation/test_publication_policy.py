@@ -16,13 +16,17 @@ class PublicationPolicyTests(unittest.TestCase):
     def test_explicit_read_only_dispatch_and_invalid_inputs(self):
         for flag in ("true", True, "", None, "FALSE", "0", "invalid"):
             self.assertFalse(paper_cycle_allowed("workflow_dispatch", flag))
-    def test_workflow_gates_cycle_and_retains_cron_and_readback(self):
+    def test_pages_is_always_read_only_and_keeps_publication_triggers(self):
         root = Path(__file__).resolve().parents[2]
         workflow = (root / ".github/workflows/pages.yml").read_text()
         self.assertIn("cron: '6-56/10 * * * *'", workflow)
-        self.assertIn("if: steps.publication_policy.outputs.run_paper_cycle == 'true'", workflow)
-        self.assertIn("PAPER_CYCLE_OUTCOME: ${{ steps.paper_cycle.outcome }}", workflow)
-        self.assertEqual(workflow.count("run: python tools/market_simulation/run_cycle.py"), 1)
+        self.assertIn("workflows: [daily-refresh]", workflow)
+        self.assertIn("workflow_dispatch:", workflow)
+        self.assertIn("PAPER_CYCLE_OUTCOME: skipped", workflow)
+        self.assertIn("export_public.py --output _site/market-simulation/data", workflow)
+        self.assertIn("preserve_ict2.py --output _site/market-simulation/data/ict2.json", workflow)
+        for forbidden in ("run_cycle.py", "ict2.py --latest", "publication_policy.py", ".ict2-state", "cache/save"):
+            self.assertNotIn(forbidden, workflow)
         clock = (root / "tools/market_simulation/publication_clock.py").read_text()
         self.assertIn('dispatch(args.repository, "pages.yml")', clock)
 
