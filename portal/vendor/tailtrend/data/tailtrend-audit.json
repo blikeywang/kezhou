@@ -6,8 +6,8 @@
   "epochs": [
     {
       "epochId": "0.3.1:52ba29622d20:51eef8b09613",
-      "entries": 90,
-      "daysCollected": 3
+      "entries": 120,
+      "daysCollected": 4
     },
     {
       "epochId": "0.3.0:5559412e60c1:2c7080ac7409",
@@ -27,9 +27,2735 @@
     10
   ],
   "retentionPolicy": "APPEND_BY_TRADING_DAY_NO_TRUNCATION",
-  "updatedAt": "2026-11-27T18:42:03.026Z",
-  "daysCollected": 3,
+  "updatedAt": "2026-12-05T03:40:20.788Z",
+  "daysCollected": 4,
   "entries": [
+    {
+      "id": "0.3.1:52ba29622d20:51eef8b09613:2026-12-04:AAPL.US",
+      "epochId": "0.3.1:52ba29622d20:51eef8b09613",
+      "originDate": "2026-12-04",
+      "symbol": "AAPL.US",
+      "state": "RANGE_MIDDLE",
+      "bucket": "NO_TRADE_MIDDLE",
+      "priority": 0,
+      "direction": "OBSERVE",
+      "newPositionAllowed": false,
+      "dataStatus": "FRESH",
+      "stateReason": [
+        "收盘位于下尾上界 325.172 与上尾下界 351.915 之间"
+      ],
+      "blockers": [],
+      "transition": {
+        "comparisonDate": "2026-11-27",
+        "from": "UPPER_TAIL_DECISION",
+        "to": "RANGE_MIDDLE",
+        "changed": true,
+        "reason": "收盘位于下尾上界 325.172 与上尾下界 351.915 之间"
+      },
+      "prevState": "UPPER_TAIL_DECISION",
+      "previousObservationDate": "2026-11-27",
+      "transitionReason": [
+        "收盘位于下尾上界 325.172 与上尾下界 351.915 之间"
+      ],
+      "nextCondition": {
+        "targetState": "UPPER_TAIL_DECISION",
+        "label": "上沿决策区",
+        "condition": "距上尾下界 0.8 ATR",
+        "distanceAtr": 0.8
+      },
+      "locked": {
+        "lowerBoundary": null,
+        "upperBoundary": null,
+        "atrAtLock": null,
+        "lockedAt": null,
+        "lockedBy": null,
+        "lowerStableSessions": null
+      },
+      "signalBoundary": null,
+      "comparisonStates": {
+        "pct": "RANGE_MIDDLE",
+        "atr": "UPPER_TAIL_REJECTED"
+      },
+      "riskFactors": {
+        "mDrawdown": null,
+        "mHv": 1,
+        "mWeekly": 1,
+        "groupAWithoutAccount": 1,
+        "headroomPortfolioPct": null,
+        "headroomClusterPct": null,
+        "headroomLiquidityPct": null,
+        "circuitBreaker": null,
+        "finalRiskPct": null,
+        "bindingConstraint": "ACCOUNT_INPUT_REQUIRED"
+      },
+      "execution": {
+        "alertReference": 345.87,
+        "nextTradableReference": null,
+        "slippagePct": null,
+        "referenceDate": null
+      },
+      "forward": {
+        "sessions": 0,
+        "lastObservedDate": null,
+        "running": {
+          "mfePct": null,
+          "maePct": null,
+          "maxUpPct": null,
+          "maxDownPct": null
+        },
+        "horizons": {
+          "1": null,
+          "3": null,
+          "5": null,
+          "10": null
+        }
+      },
+      "gates": {
+        "eventOrGap": false,
+        "shortQualification": null,
+        "cluster": null
+      },
+      "manualOverride": null
+    },
+    {
+      "id": "0.3.1:52ba29622d20:51eef8b09613:2026-12-04:AMD.US",
+      "epochId": "0.3.1:52ba29622d20:51eef8b09613",
+      "originDate": "2026-12-04",
+      "symbol": "AMD.US",
+      "state": "RANGE_MIDDLE",
+      "bucket": "NO_TRADE_MIDDLE",
+      "priority": 0,
+      "direction": "OBSERVE",
+      "newPositionAllowed": false,
+      "dataStatus": "FRESH",
+      "stateReason": [
+        "收盘位于下尾上界 428.024 与上尾下界 600.896 之间"
+      ],
+      "blockers": [],
+      "transition": {
+        "comparisonDate": "2026-11-27",
+        "from": "DOWNTREND_COVER_ZONE",
+        "to": "RANGE_MIDDLE",
+        "changed": true,
+        "reason": "收盘位于下尾上界 428.024 与上尾下界 600.896 之间"
+      },
+      "prevState": "DOWNTREND_COVER_ZONE",
+      "previousObservationDate": "2026-11-27",
+      "transitionReason": [
+        "收盘位于下尾上界 428.024 与上尾下界 600.896 之间"
+      ],
+      "nextCondition": {
+        "targetState": "LOWER_TAIL_RECLAIMED",
+        "label": "下沿观察区",
+        "condition": "距下尾上界 0.58 ATR；触及后仍需收盘收复",
+        "distanceAtr": 0.58
+      },
+      "locked": {
+        "lowerBoundary": null,
+        "upperBoundary": null,
+        "atrAtLock": null,
+        "lockedAt": null,
+        "lockedBy": null,
+        "lowerStableSessions": null
+      },
+      "signalBoundary": null,
+      "comparisonStates": {
+        "pct": "RANGE_MIDDLE",
+        "atr": "RANGE_MIDDLE"
+      },
+      "riskFactors": {
+        "mDrawdown": null,
+        "mHv": 0.5,
+        "mWeekly": 1,
+        "groupAWithoutAccount": 0.5,
+        "headroomPortfolioPct": null,
+        "headroomClusterPct": null,
+        "headroomLiquidityPct": null,
+        "circuitBreaker": null,
+        "finalRiskPct": null,
+        "bindingConstraint": "ACCOUNT_INPUT_REQUIRED"
+      },
+      "execution": {
+        "alertReference": 451.14,
+        "nextTradableReference": null,
+        "slippagePct": null,
+        "referenceDate": null
+      },
+      "forward": {
+        "sessions": 0,
+        "lastObservedDate": null,
+        "running": {
+          "mfePct": null,
+          "maePct": null,
+          "maxUpPct": null,
+          "maxDownPct": null
+        },
+        "horizons": {
+          "1": null,
+          "3": null,
+          "5": null,
+          "10": null
+        }
+      },
+      "gates": {
+        "eventOrGap": false,
+        "shortQualification": null,
+        "cluster": null
+      },
+      "manualOverride": null
+    },
+    {
+      "id": "0.3.1:52ba29622d20:51eef8b09613:2026-12-04:AMZN.US",
+      "epochId": "0.3.1:52ba29622d20:51eef8b09613",
+      "originDate": "2026-12-04",
+      "symbol": "AMZN.US",
+      "state": "RANGE_MIDDLE",
+      "bucket": "NO_TRADE_MIDDLE",
+      "priority": 0,
+      "direction": "OBSERVE",
+      "newPositionAllowed": false,
+      "dataStatus": "FRESH",
+      "stateReason": [
+        "收盘位于下尾上界 238.558 与上尾下界 266.145 之间"
+      ],
+      "blockers": [],
+      "transition": {
+        "comparisonDate": "2026-11-27",
+        "from": "RANGE_MIDDLE",
+        "to": "RANGE_MIDDLE",
+        "changed": false,
+        "reason": "收盘位于下尾上界 238.558 与上尾下界 266.145 之间"
+      },
+      "prevState": "RANGE_MIDDLE",
+      "previousObservationDate": "2026-11-27",
+      "transitionReason": [
+        "收盘位于下尾上界 238.558 与上尾下界 266.145 之间"
+      ],
+      "nextCondition": {
+        "targetState": "UPPER_TAIL_DECISION",
+        "label": "上沿决策区",
+        "condition": "距上尾下界 1.24 ATR",
+        "distanceAtr": 1.24
+      },
+      "locked": {
+        "lowerBoundary": null,
+        "upperBoundary": null,
+        "atrAtLock": null,
+        "lockedAt": null,
+        "lockedBy": null,
+        "lowerStableSessions": null
+      },
+      "signalBoundary": null,
+      "comparisonStates": {
+        "pct": "RANGE_MIDDLE",
+        "atr": "RANGE_MIDDLE"
+      },
+      "riskFactors": {
+        "mDrawdown": null,
+        "mHv": 0.75,
+        "mWeekly": 1,
+        "groupAWithoutAccount": 0.75,
+        "headroomPortfolioPct": null,
+        "headroomClusterPct": null,
+        "headroomLiquidityPct": null,
+        "circuitBreaker": null,
+        "finalRiskPct": null,
+        "bindingConstraint": "ACCOUNT_INPUT_REQUIRED"
+      },
+      "execution": {
+        "alertReference": 254.52,
+        "nextTradableReference": null,
+        "slippagePct": null,
+        "referenceDate": null
+      },
+      "forward": {
+        "sessions": 0,
+        "lastObservedDate": null,
+        "running": {
+          "mfePct": null,
+          "maePct": null,
+          "maxUpPct": null,
+          "maxDownPct": null
+        },
+        "horizons": {
+          "1": null,
+          "3": null,
+          "5": null,
+          "10": null
+        }
+      },
+      "gates": {
+        "eventOrGap": false,
+        "shortQualification": null,
+        "cluster": null
+      },
+      "manualOverride": null
+    },
+    {
+      "id": "0.3.1:52ba29622d20:51eef8b09613:2026-12-04:AVGO.US",
+      "epochId": "0.3.1:52ba29622d20:51eef8b09613",
+      "originDate": "2026-12-04",
+      "symbol": "AVGO.US",
+      "state": "RANGE_MIDDLE",
+      "bucket": "NO_TRADE_MIDDLE",
+      "priority": 0,
+      "direction": "OBSERVE",
+      "newPositionAllowed": false,
+      "dataStatus": "FRESH",
+      "stateReason": [
+        "收盘位于下尾上界 298.568 与上尾下界 360.272 之间"
+      ],
+      "blockers": [],
+      "transition": {
+        "comparisonDate": "2026-11-27",
+        "from": "LOWER_TAIL_FALLING",
+        "to": "RANGE_MIDDLE",
+        "changed": true,
+        "reason": "收盘位于下尾上界 298.568 与上尾下界 360.272 之间"
+      },
+      "prevState": "LOWER_TAIL_FALLING",
+      "previousObservationDate": "2026-11-27",
+      "transitionReason": [
+        "收盘位于下尾上界 298.568 与上尾下界 360.272 之间"
+      ],
+      "nextCondition": {
+        "targetState": "LOWER_TAIL_RECLAIMED",
+        "label": "下沿观察区",
+        "condition": "距下尾上界 1.03 ATR；触及后仍需收盘收复",
+        "distanceAtr": 1.03
+      },
+      "locked": {
+        "lowerBoundary": null,
+        "upperBoundary": null,
+        "atrAtLock": null,
+        "lockedAt": null,
+        "lockedBy": null,
+        "lowerStableSessions": null
+      },
+      "signalBoundary": null,
+      "comparisonStates": {
+        "pct": "RANGE_MIDDLE",
+        "atr": "RANGE_MIDDLE"
+      },
+      "riskFactors": {
+        "mDrawdown": null,
+        "mHv": 0.5,
+        "mWeekly": 1,
+        "groupAWithoutAccount": 0.5,
+        "headroomPortfolioPct": null,
+        "headroomClusterPct": null,
+        "headroomLiquidityPct": null,
+        "circuitBreaker": null,
+        "finalRiskPct": null,
+        "bindingConstraint": "ACCOUNT_INPUT_REQUIRED"
+      },
+      "execution": {
+        "alertReference": 317.18,
+        "nextTradableReference": null,
+        "slippagePct": null,
+        "referenceDate": null
+      },
+      "forward": {
+        "sessions": 0,
+        "lastObservedDate": null,
+        "running": {
+          "mfePct": null,
+          "maePct": null,
+          "maxUpPct": null,
+          "maxDownPct": null
+        },
+        "horizons": {
+          "1": null,
+          "3": null,
+          "5": null,
+          "10": null
+        }
+      },
+      "gates": {
+        "eventOrGap": false,
+        "shortQualification": null,
+        "cluster": null
+      },
+      "manualOverride": null
+    },
+    {
+      "id": "0.3.1:52ba29622d20:51eef8b09613:2026-12-04:BAC.US",
+      "epochId": "0.3.1:52ba29622d20:51eef8b09613",
+      "originDate": "2026-12-04",
+      "symbol": "BAC.US",
+      "state": "LOWER_TAIL_FALLING",
+      "bucket": "EDGE_OBSERVE",
+      "priority": 35,
+      "direction": "OBSERVE",
+      "newPositionAllowed": false,
+      "dataStatus": "FRESH",
+      "stateReason": [
+        "冻结下沿 49.933；结构稳定 0/5 日"
+      ],
+      "blockers": [],
+      "transition": {
+        "comparisonDate": "2026-11-27",
+        "from": "DOWNTREND_COVER_ZONE",
+        "to": "LOWER_TAIL_FALLING",
+        "changed": true,
+        "reason": "冻结下沿 49.933；结构稳定 0/5 日"
+      },
+      "prevState": "DOWNTREND_COVER_ZONE",
+      "previousObservationDate": "2026-11-27",
+      "transitionReason": [
+        "冻结下沿 49.933；结构稳定 0/5 日"
+      ],
+      "nextCondition": {
+        "targetState": "LOWER_TAIL_RECLAIMED",
+        "label": "下沿收复",
+        "condition": "结构低点稳定满 5 日后，收盘站回冻结边界 49.933 并出现反转确认",
+        "distanceAtr": 2.74
+      },
+      "locked": {
+        "lowerBoundary": 49.933,
+        "upperBoundary": null,
+        "atrAtLock": 1.194,
+        "lockedAt": "2026-11-20",
+        "lockedBy": "STRUCTURE_RESET",
+        "lowerStableSessions": 0
+      },
+      "signalBoundary": {
+        "side": "LOWER",
+        "boundary": 49.933,
+        "structuralLow": 46.566,
+        "atrAtLock": 1.194,
+        "lockedAt": "2026-11-20",
+        "stableSessions": 0,
+        "reasonCode": "LOWER_LOCK_PENDING"
+      },
+      "comparisonStates": {
+        "pct": "LOWER_TAIL_FALLING",
+        "atr": "LOWER_TAIL_FALLING"
+      },
+      "riskFactors": {
+        "mDrawdown": null,
+        "mHv": 1,
+        "mWeekly": 1,
+        "groupAWithoutAccount": 1,
+        "headroomPortfolioPct": null,
+        "headroomClusterPct": null,
+        "headroomLiquidityPct": null,
+        "circuitBreaker": null,
+        "finalRiskPct": null,
+        "bindingConstraint": "ACCOUNT_INPUT_REQUIRED"
+      },
+      "execution": {
+        "alertReference": 46.8,
+        "nextTradableReference": null,
+        "slippagePct": null,
+        "referenceDate": null
+      },
+      "forward": {
+        "sessions": 0,
+        "lastObservedDate": null,
+        "running": {
+          "mfePct": null,
+          "maePct": null,
+          "maxUpPct": null,
+          "maxDownPct": null
+        },
+        "horizons": {
+          "1": null,
+          "3": null,
+          "5": null,
+          "10": null
+        }
+      },
+      "gates": {
+        "eventOrGap": false,
+        "shortQualification": null,
+        "cluster": null
+      },
+      "manualOverride": null
+    },
+    {
+      "id": "0.3.1:52ba29622d20:51eef8b09613:2026-12-04:COST.US",
+      "epochId": "0.3.1:52ba29622d20:51eef8b09613",
+      "originDate": "2026-12-04",
+      "symbol": "COST.US",
+      "state": "TREND_ACCEPTED",
+      "bucket": "TREND_ACCEPTED_WATCH",
+      "priority": 68,
+      "direction": "LONG",
+      "newPositionAllowed": false,
+      "dataStatus": "FRESH",
+      "stateReason": [
+        "2/2 个确认收盘留在冻结缓冲线 997.568 外"
+      ],
+      "blockers": [
+        "距旧边界超过 1 ATR，等待回踩或新平衡"
+      ],
+      "transition": {
+        "comparisonDate": "2026-11-27",
+        "from": "TREND_ACCEPTED",
+        "to": "TREND_ACCEPTED",
+        "changed": false,
+        "reason": "2/2 个确认收盘留在冻结缓冲线 997.568 外"
+      },
+      "prevState": "TREND_ACCEPTED",
+      "previousObservationDate": "2026-11-27",
+      "transitionReason": [
+        "2/2 个确认收盘留在冻结缓冲线 997.568 外"
+      ],
+      "nextCondition": {
+        "targetState": "TRAILING_EXIT",
+        "label": "趋势退出线",
+        "condition": "日线收盘跌破 10 日低点 1053.58",
+        "distanceAtr": 2.83
+      },
+      "locked": {
+        "lowerBoundary": null,
+        "upperBoundary": null,
+        "atrAtLock": null,
+        "lockedAt": null,
+        "lockedBy": null,
+        "lowerStableSessions": null
+      },
+      "signalBoundary": {
+        "side": "UPPER",
+        "boundary": 993.428,
+        "threshold": 997.568,
+        "atrAtLock": 16.562,
+        "lockedAt": "2026-11-02",
+        "reasonCode": "TREND_PERSISTS"
+      },
+      "comparisonStates": {
+        "pct": "TREND_ACCEPTED",
+        "atr": "TREND_ACCEPTED"
+      },
+      "riskFactors": {
+        "mDrawdown": null,
+        "mHv": 1,
+        "mWeekly": 1,
+        "groupAWithoutAccount": 1,
+        "headroomPortfolioPct": null,
+        "headroomClusterPct": null,
+        "headroomLiquidityPct": null,
+        "circuitBreaker": null,
+        "finalRiskPct": null,
+        "bindingConstraint": "ACCOUNT_INPUT_REQUIRED"
+      },
+      "execution": {
+        "alertReference": 1105.04,
+        "nextTradableReference": null,
+        "slippagePct": null,
+        "referenceDate": null
+      },
+      "forward": {
+        "sessions": 0,
+        "lastObservedDate": null,
+        "running": {
+          "mfePct": null,
+          "maePct": null,
+          "maxUpPct": null,
+          "maxDownPct": null
+        },
+        "horizons": {
+          "1": null,
+          "3": null,
+          "5": null,
+          "10": null
+        }
+      },
+      "gates": {
+        "eventOrGap": false,
+        "shortQualification": null,
+        "cluster": null
+      },
+      "manualOverride": null
+    },
+    {
+      "id": "0.3.1:52ba29622d20:51eef8b09613:2026-12-04:CRM.US",
+      "epochId": "0.3.1:52ba29622d20:51eef8b09613",
+      "originDate": "2026-12-04",
+      "symbol": "CRM.US",
+      "state": "LOWER_TAIL_FALLING",
+      "bucket": "EDGE_OBSERVE",
+      "priority": 35,
+      "direction": "OBSERVE",
+      "newPositionAllowed": false,
+      "dataStatus": "FRESH",
+      "stateReason": [
+        "冻结下沿 199.565；结构稳定 1/5 日"
+      ],
+      "blockers": [],
+      "transition": {
+        "comparisonDate": "2026-11-27",
+        "from": "LOWER_TAIL_FALLING",
+        "to": "LOWER_TAIL_FALLING",
+        "changed": false,
+        "reason": "冻结下沿 199.565；结构稳定 1/5 日"
+      },
+      "prevState": "LOWER_TAIL_FALLING",
+      "previousObservationDate": "2026-11-27",
+      "transitionReason": [
+        "冻结下沿 199.565；结构稳定 1/5 日"
+      ],
+      "nextCondition": {
+        "targetState": "LOWER_TAIL_RECLAIMED",
+        "label": "下沿收复",
+        "condition": "结构低点稳定满 5 日后，收盘站回冻结边界 199.565 并出现反转确认",
+        "distanceAtr": 2.1
+      },
+      "locked": {
+        "lowerBoundary": 199.565,
+        "upperBoundary": null,
+        "atrAtLock": 9.044,
+        "lockedAt": "2026-11-20",
+        "lockedBy": "LOWER_TAIL_FALLING",
+        "lowerStableSessions": 1
+      },
+      "signalBoundary": {
+        "side": "LOWER",
+        "boundary": 199.565,
+        "structuralLow": 182.51,
+        "atrAtLock": 9.044,
+        "lockedAt": "2026-11-20",
+        "stableSessions": 1,
+        "reasonCode": "LOWER_LOCK_PENDING"
+      },
+      "comparisonStates": {
+        "pct": "LOWER_TAIL_FALLING",
+        "atr": "LOWER_TAIL_FALLING"
+      },
+      "riskFactors": {
+        "mDrawdown": null,
+        "mHv": 1,
+        "mWeekly": 1,
+        "groupAWithoutAccount": 1,
+        "headroomPortfolioPct": null,
+        "headroomClusterPct": null,
+        "headroomLiquidityPct": null,
+        "circuitBreaker": null,
+        "finalRiskPct": null,
+        "bindingConstraint": "ACCOUNT_INPUT_REQUIRED"
+      },
+      "execution": {
+        "alertReference": 180.23,
+        "nextTradableReference": null,
+        "slippagePct": null,
+        "referenceDate": null
+      },
+      "forward": {
+        "sessions": 0,
+        "lastObservedDate": null,
+        "running": {
+          "mfePct": null,
+          "maePct": null,
+          "maxUpPct": null,
+          "maxDownPct": null
+        },
+        "horizons": {
+          "1": null,
+          "3": null,
+          "5": null,
+          "10": null
+        }
+      },
+      "gates": {
+        "eventOrGap": false,
+        "shortQualification": null,
+        "cluster": null
+      },
+      "manualOverride": null
+    },
+    {
+      "id": "0.3.1:52ba29622d20:51eef8b09613:2026-12-04:CVX.US",
+      "epochId": "0.3.1:52ba29622d20:51eef8b09613",
+      "originDate": "2026-12-04",
+      "symbol": "CVX.US",
+      "state": "RANGE_MIDDLE",
+      "bucket": "NO_TRADE_MIDDLE",
+      "priority": 0,
+      "direction": "OBSERVE",
+      "newPositionAllowed": false,
+      "dataStatus": "FRESH",
+      "stateReason": [
+        "收盘位于下尾上界 206.215 与上尾下界 227.46 之间"
+      ],
+      "blockers": [],
+      "transition": {
+        "comparisonDate": "2026-11-27",
+        "from": "RANGE_MIDDLE",
+        "to": "RANGE_MIDDLE",
+        "changed": false,
+        "reason": "收盘位于下尾上界 206.215 与上尾下界 227.46 之间"
+      },
+      "prevState": "RANGE_MIDDLE",
+      "previousObservationDate": "2026-11-27",
+      "transitionReason": [
+        "收盘位于下尾上界 206.215 与上尾下界 227.46 之间"
+      ],
+      "nextCondition": {
+        "targetState": "LOWER_TAIL_RECLAIMED",
+        "label": "下沿观察区",
+        "condition": "距下尾上界 1.34 ATR；触及后仍需收盘收复",
+        "distanceAtr": 1.34
+      },
+      "locked": {
+        "lowerBoundary": null,
+        "upperBoundary": null,
+        "atrAtLock": null,
+        "lockedAt": null,
+        "lockedBy": null,
+        "lowerStableSessions": null
+      },
+      "signalBoundary": null,
+      "comparisonStates": {
+        "pct": "RANGE_MIDDLE",
+        "atr": "RANGE_MIDDLE"
+      },
+      "riskFactors": {
+        "mDrawdown": null,
+        "mHv": 1,
+        "mWeekly": 1,
+        "groupAWithoutAccount": 1,
+        "headroomPortfolioPct": null,
+        "headroomClusterPct": null,
+        "headroomLiquidityPct": null,
+        "circuitBreaker": null,
+        "finalRiskPct": null,
+        "bindingConstraint": "ACCOUNT_INPUT_REQUIRED"
+      },
+      "execution": {
+        "alertReference": 212.31,
+        "nextTradableReference": null,
+        "slippagePct": null,
+        "referenceDate": null
+      },
+      "forward": {
+        "sessions": 0,
+        "lastObservedDate": null,
+        "running": {
+          "mfePct": null,
+          "maePct": null,
+          "maxUpPct": null,
+          "maxDownPct": null
+        },
+        "horizons": {
+          "1": null,
+          "3": null,
+          "5": null,
+          "10": null
+        }
+      },
+      "gates": {
+        "eventOrGap": false,
+        "shortQualification": null,
+        "cluster": null
+      },
+      "manualOverride": null
+    },
+    {
+      "id": "0.3.1:52ba29622d20:51eef8b09613:2026-12-04:DIA.US",
+      "epochId": "0.3.1:52ba29622d20:51eef8b09613",
+      "originDate": "2026-12-04",
+      "symbol": "DIA.US",
+      "state": "RANGE_MIDDLE",
+      "bucket": "NO_TRADE_MIDDLE",
+      "priority": 0,
+      "direction": "OBSERVE",
+      "newPositionAllowed": false,
+      "dataStatus": "FRESH",
+      "stateReason": [
+        "收盘位于下尾上界 490.722 与上尾下界 524.688 之间"
+      ],
+      "blockers": [],
+      "transition": {
+        "comparisonDate": "2026-11-27",
+        "from": "LOWER_TAIL_RECLAIMED",
+        "to": "RANGE_MIDDLE",
+        "changed": true,
+        "reason": "收盘位于下尾上界 490.722 与上尾下界 524.688 之间"
+      },
+      "prevState": "LOWER_TAIL_RECLAIMED",
+      "previousObservationDate": "2026-11-27",
+      "transitionReason": [
+        "收盘位于下尾上界 490.722 与上尾下界 524.688 之间"
+      ],
+      "nextCondition": {
+        "targetState": "LOWER_TAIL_RECLAIMED",
+        "label": "下沿观察区",
+        "condition": "距下尾上界 2.24 ATR；触及后仍需收盘收复",
+        "distanceAtr": 2.24
+      },
+      "locked": {
+        "lowerBoundary": null,
+        "upperBoundary": null,
+        "atrAtLock": null,
+        "lockedAt": null,
+        "lockedBy": null,
+        "lowerStableSessions": null
+      },
+      "signalBoundary": null,
+      "comparisonStates": {
+        "pct": "RANGE_MIDDLE",
+        "atr": "RANGE_MIDDLE"
+      },
+      "riskFactors": {
+        "mDrawdown": null,
+        "mHv": 0.5,
+        "mWeekly": 1,
+        "groupAWithoutAccount": 0.5,
+        "headroomPortfolioPct": null,
+        "headroomClusterPct": null,
+        "headroomLiquidityPct": null,
+        "circuitBreaker": null,
+        "finalRiskPct": null,
+        "bindingConstraint": "ACCOUNT_INPUT_REQUIRED"
+      },
+      "execution": {
+        "alertReference": 507.56,
+        "nextTradableReference": null,
+        "slippagePct": null,
+        "referenceDate": null
+      },
+      "forward": {
+        "sessions": 0,
+        "lastObservedDate": null,
+        "running": {
+          "mfePct": null,
+          "maePct": null,
+          "maxUpPct": null,
+          "maxDownPct": null
+        },
+        "horizons": {
+          "1": null,
+          "3": null,
+          "5": null,
+          "10": null
+        }
+      },
+      "gates": {
+        "eventOrGap": false,
+        "shortQualification": null,
+        "cluster": null
+      },
+      "manualOverride": null
+    },
+    {
+      "id": "0.3.1:52ba29622d20:51eef8b09613:2026-12-04:GOOGL.US",
+      "epochId": "0.3.1:52ba29622d20:51eef8b09613",
+      "originDate": "2026-12-04",
+      "symbol": "GOOGL.US",
+      "state": "RANGE_MIDDLE",
+      "bucket": "NO_TRADE_MIDDLE",
+      "priority": 0,
+      "direction": "OBSERVE",
+      "newPositionAllowed": false,
+      "dataStatus": "FRESH",
+      "stateReason": [
+        "收盘位于下尾上界 283.018 与上尾下界 343.882 之间"
+      ],
+      "blockers": [],
+      "transition": {
+        "comparisonDate": "2026-11-27",
+        "from": "DOWNTREND_COVER_ZONE",
+        "to": "RANGE_MIDDLE",
+        "changed": true,
+        "reason": "收盘位于下尾上界 283.018 与上尾下界 343.882 之间"
+      },
+      "prevState": "DOWNTREND_COVER_ZONE",
+      "previousObservationDate": "2026-11-27",
+      "transitionReason": [
+        "收盘位于下尾上界 283.018 与上尾下界 343.882 之间"
+      ],
+      "nextCondition": {
+        "targetState": "LOWER_TAIL_RECLAIMED",
+        "label": "下沿观察区",
+        "condition": "距下尾上界 0.22 ATR；触及后仍需收盘收复",
+        "distanceAtr": 0.22
+      },
+      "locked": {
+        "lowerBoundary": null,
+        "upperBoundary": null,
+        "atrAtLock": null,
+        "lockedAt": null,
+        "lockedBy": null,
+        "lowerStableSessions": null
+      },
+      "signalBoundary": null,
+      "comparisonStates": {
+        "pct": "RANGE_MIDDLE",
+        "atr": "RANGE_MIDDLE"
+      },
+      "riskFactors": {
+        "mDrawdown": null,
+        "mHv": 0.75,
+        "mWeekly": 1,
+        "groupAWithoutAccount": 0.75,
+        "headroomPortfolioPct": null,
+        "headroomClusterPct": null,
+        "headroomLiquidityPct": null,
+        "circuitBreaker": null,
+        "finalRiskPct": null,
+        "bindingConstraint": "ACCOUNT_INPUT_REQUIRED"
+      },
+      "execution": {
+        "alertReference": 285.39,
+        "nextTradableReference": null,
+        "slippagePct": null,
+        "referenceDate": null
+      },
+      "forward": {
+        "sessions": 0,
+        "lastObservedDate": null,
+        "running": {
+          "mfePct": null,
+          "maePct": null,
+          "maxUpPct": null,
+          "maxDownPct": null
+        },
+        "horizons": {
+          "1": null,
+          "3": null,
+          "5": null,
+          "10": null
+        }
+      },
+      "gates": {
+        "eventOrGap": false,
+        "shortQualification": null,
+        "cluster": null
+      },
+      "manualOverride": null
+    },
+    {
+      "id": "0.3.1:52ba29622d20:51eef8b09613:2026-12-04:GS.US",
+      "epochId": "0.3.1:52ba29622d20:51eef8b09613",
+      "originDate": "2026-12-04",
+      "symbol": "GS.US",
+      "state": "LOWER_TAIL_FALLING",
+      "bucket": "EDGE_OBSERVE",
+      "priority": 35,
+      "direction": "OBSERVE",
+      "newPositionAllowed": false,
+      "dataStatus": "FRESH",
+      "stateReason": [
+        "冻结下沿 821.912；结构稳定 1/5 日"
+      ],
+      "blockers": [],
+      "transition": {
+        "comparisonDate": "2026-11-27",
+        "from": "DOWNTREND_COVER_ZONE",
+        "to": "LOWER_TAIL_FALLING",
+        "changed": true,
+        "reason": "冻结下沿 821.912；结构稳定 1/5 日"
+      },
+      "prevState": "DOWNTREND_COVER_ZONE",
+      "previousObservationDate": "2026-11-27",
+      "transitionReason": [
+        "冻结下沿 821.912；结构稳定 1/5 日"
+      ],
+      "nextCondition": {
+        "targetState": "LOWER_TAIL_RECLAIMED",
+        "label": "下沿收复",
+        "condition": "结构低点稳定满 5 日后，收盘站回冻结边界 821.912 并出现反转确认",
+        "distanceAtr": 0.09
+      },
+      "locked": {
+        "lowerBoundary": 821.912,
+        "upperBoundary": null,
+        "atrAtLock": 27.927,
+        "lockedAt": "2026-12-04",
+        "lockedBy": "LOWER_TAIL_FALLING",
+        "lowerStableSessions": 1
+      },
+      "signalBoundary": {
+        "side": "LOWER",
+        "boundary": 821.912,
+        "structuralLow": 768.181,
+        "atrAtLock": 27.927,
+        "lockedAt": "2026-12-04",
+        "stableSessions": 1,
+        "reasonCode": "LOWER_LOCKED"
+      },
+      "comparisonStates": {
+        "pct": "LOWER_TAIL_FALLING",
+        "atr": "RANGE_MIDDLE"
+      },
+      "riskFactors": {
+        "mDrawdown": null,
+        "mHv": 0.75,
+        "mWeekly": 1,
+        "groupAWithoutAccount": 0.75,
+        "headroomPortfolioPct": null,
+        "headroomClusterPct": null,
+        "headroomLiquidityPct": null,
+        "circuitBreaker": null,
+        "finalRiskPct": null,
+        "bindingConstraint": "ACCOUNT_INPUT_REQUIRED"
+      },
+      "execution": {
+        "alertReference": 819.5,
+        "nextTradableReference": null,
+        "slippagePct": null,
+        "referenceDate": null
+      },
+      "forward": {
+        "sessions": 0,
+        "lastObservedDate": null,
+        "running": {
+          "mfePct": null,
+          "maePct": null,
+          "maxUpPct": null,
+          "maxDownPct": null
+        },
+        "horizons": {
+          "1": null,
+          "3": null,
+          "5": null,
+          "10": null
+        }
+      },
+      "gates": {
+        "eventOrGap": false,
+        "shortQualification": null,
+        "cluster": null
+      },
+      "manualOverride": null
+    },
+    {
+      "id": "0.3.1:52ba29622d20:51eef8b09613:2026-12-04:HD.US",
+      "epochId": "0.3.1:52ba29622d20:51eef8b09613",
+      "originDate": "2026-12-04",
+      "symbol": "HD.US",
+      "state": "UPPER_TAIL_DECISION",
+      "bucket": "EDGE_OBSERVE",
+      "priority": 35,
+      "direction": "OBSERVE",
+      "newPositionAllowed": false,
+      "dataStatus": "FRESH",
+      "stateReason": [
+        "收盘位于上尾决策区 344.099–361.286"
+      ],
+      "blockers": [],
+      "transition": {
+        "comparisonDate": "2026-11-27",
+        "from": "UPPER_TAIL_DECISION",
+        "to": "UPPER_TAIL_DECISION",
+        "changed": false,
+        "reason": "收盘位于上尾决策区 344.099–361.286"
+      },
+      "prevState": "UPPER_TAIL_DECISION",
+      "previousObservationDate": "2026-11-27",
+      "transitionReason": [
+        "收盘位于上尾决策区 344.099–361.286"
+      ],
+      "nextCondition": {
+        "targetState": "BREAKOUT_CANDIDATE",
+        "label": "突破候选",
+        "condition": "收盘越过 363.422；若收盘退回上尾下方则转为拒绝",
+        "distanceAtr": 0.78
+      },
+      "locked": {
+        "lowerBoundary": null,
+        "upperBoundary": null,
+        "atrAtLock": null,
+        "lockedAt": null,
+        "lockedBy": null,
+        "lowerStableSessions": null
+      },
+      "signalBoundary": null,
+      "comparisonStates": {
+        "pct": "UPPER_TAIL_DECISION",
+        "atr": "UPPER_TAIL_DECISION"
+      },
+      "riskFactors": {
+        "mDrawdown": null,
+        "mHv": 1,
+        "mWeekly": 1,
+        "groupAWithoutAccount": 1,
+        "headroomPortfolioPct": null,
+        "headroomClusterPct": null,
+        "headroomLiquidityPct": null,
+        "circuitBreaker": null,
+        "finalRiskPct": null,
+        "bindingConstraint": "ACCOUNT_INPUT_REQUIRED"
+      },
+      "execution": {
+        "alertReference": 356.79,
+        "nextTradableReference": null,
+        "slippagePct": null,
+        "referenceDate": null
+      },
+      "forward": {
+        "sessions": 0,
+        "lastObservedDate": null,
+        "running": {
+          "mfePct": null,
+          "maePct": null,
+          "maxUpPct": null,
+          "maxDownPct": null
+        },
+        "horizons": {
+          "1": null,
+          "3": null,
+          "5": null,
+          "10": null
+        }
+      },
+      "gates": {
+        "eventOrGap": false,
+        "shortQualification": null,
+        "cluster": null
+      },
+      "manualOverride": null
+    },
+    {
+      "id": "0.3.1:52ba29622d20:51eef8b09613:2026-12-04:IWM.US",
+      "epochId": "0.3.1:52ba29622d20:51eef8b09613",
+      "originDate": "2026-12-04",
+      "symbol": "IWM.US",
+      "state": "RANGE_MIDDLE",
+      "bucket": "NO_TRADE_MIDDLE",
+      "priority": 0,
+      "direction": "OBSERVE",
+      "newPositionAllowed": false,
+      "dataStatus": "FRESH",
+      "stateReason": [
+        "收盘位于下尾上界 263.192 与上尾下界 283.81 之间"
+      ],
+      "blockers": [],
+      "transition": {
+        "comparisonDate": "2026-11-27",
+        "from": "LOWER_TAIL_RECLAIMED",
+        "to": "RANGE_MIDDLE",
+        "changed": true,
+        "reason": "收盘位于下尾上界 263.192 与上尾下界 283.81 之间"
+      },
+      "prevState": "LOWER_TAIL_RECLAIMED",
+      "previousObservationDate": "2026-11-27",
+      "transitionReason": [
+        "收盘位于下尾上界 263.192 与上尾下界 283.81 之间"
+      ],
+      "nextCondition": {
+        "targetState": "UPPER_TAIL_DECISION",
+        "label": "上沿决策区",
+        "condition": "距上尾下界 1.62 ATR",
+        "distanceAtr": 1.62
+      },
+      "locked": {
+        "lowerBoundary": null,
+        "upperBoundary": null,
+        "atrAtLock": null,
+        "lockedAt": null,
+        "lockedBy": null,
+        "lowerStableSessions": null
+      },
+      "signalBoundary": null,
+      "comparisonStates": {
+        "pct": "RANGE_MIDDLE",
+        "atr": "RANGE_MIDDLE"
+      },
+      "riskFactors": {
+        "mDrawdown": null,
+        "mHv": 0.5,
+        "mWeekly": 1,
+        "groupAWithoutAccount": 0.5,
+        "headroomPortfolioPct": null,
+        "headroomClusterPct": null,
+        "headroomLiquidityPct": null,
+        "circuitBreaker": null,
+        "finalRiskPct": null,
+        "bindingConstraint": "ACCOUNT_INPUT_REQUIRED"
+      },
+      "execution": {
+        "alertReference": 275.8,
+        "nextTradableReference": null,
+        "slippagePct": null,
+        "referenceDate": null
+      },
+      "forward": {
+        "sessions": 0,
+        "lastObservedDate": null,
+        "running": {
+          "mfePct": null,
+          "maePct": null,
+          "maxUpPct": null,
+          "maxDownPct": null
+        },
+        "horizons": {
+          "1": null,
+          "3": null,
+          "5": null,
+          "10": null
+        }
+      },
+      "gates": {
+        "eventOrGap": false,
+        "shortQualification": null,
+        "cluster": null
+      },
+      "manualOverride": null
+    },
+    {
+      "id": "0.3.1:52ba29622d20:51eef8b09613:2026-12-04:JPM.US",
+      "epochId": "0.3.1:52ba29622d20:51eef8b09613",
+      "originDate": "2026-12-04",
+      "symbol": "JPM.US",
+      "state": "LOWER_TAIL_FALLING",
+      "bucket": "EDGE_OBSERVE",
+      "priority": 35,
+      "direction": "OBSERVE",
+      "newPositionAllowed": false,
+      "dataStatus": "FRESH",
+      "stateReason": [
+        "冻结下沿 319.304；结构稳定 1/5 日"
+      ],
+      "blockers": [],
+      "transition": {
+        "comparisonDate": "2026-11-27",
+        "from": "LOWER_TAIL_RECLAIMED",
+        "to": "LOWER_TAIL_FALLING",
+        "changed": true,
+        "reason": "冻结下沿 319.304；结构稳定 1/5 日"
+      },
+      "prevState": "LOWER_TAIL_RECLAIMED",
+      "previousObservationDate": "2026-11-27",
+      "transitionReason": [
+        "冻结下沿 319.304；结构稳定 1/5 日"
+      ],
+      "nextCondition": {
+        "targetState": "LOWER_TAIL_RECLAIMED",
+        "label": "下沿收复",
+        "condition": "结构低点稳定满 5 日后，收盘站回冻结边界 319.304 并出现反转确认",
+        "distanceAtr": 0.2
+      },
+      "locked": {
+        "lowerBoundary": 319.304,
+        "upperBoundary": null,
+        "atrAtLock": 7.29,
+        "lockedAt": "2026-12-04",
+        "lockedBy": "LOWER_TAIL_FALLING",
+        "lowerStableSessions": 1
+      },
+      "signalBoundary": {
+        "side": "LOWER",
+        "boundary": 319.304,
+        "structuralLow": 309.18,
+        "atrAtLock": 7.29,
+        "lockedAt": "2026-12-04",
+        "stableSessions": 1,
+        "reasonCode": "LOWER_LOCKED"
+      },
+      "comparisonStates": {
+        "pct": "LOWER_TAIL_FALLING",
+        "atr": "LOWER_TAIL_FALLING"
+      },
+      "riskFactors": {
+        "mDrawdown": null,
+        "mHv": 1,
+        "mWeekly": 1,
+        "groupAWithoutAccount": 1,
+        "headroomPortfolioPct": null,
+        "headroomClusterPct": null,
+        "headroomLiquidityPct": null,
+        "circuitBreaker": null,
+        "finalRiskPct": null,
+        "bindingConstraint": "ACCOUNT_INPUT_REQUIRED"
+      },
+      "execution": {
+        "alertReference": 317.85,
+        "nextTradableReference": null,
+        "slippagePct": null,
+        "referenceDate": null
+      },
+      "forward": {
+        "sessions": 0,
+        "lastObservedDate": null,
+        "running": {
+          "mfePct": null,
+          "maePct": null,
+          "maxUpPct": null,
+          "maxDownPct": null
+        },
+        "horizons": {
+          "1": null,
+          "3": null,
+          "5": null,
+          "10": null
+        }
+      },
+      "gates": {
+        "eventOrGap": false,
+        "shortQualification": null,
+        "cluster": null
+      },
+      "manualOverride": null
+    },
+    {
+      "id": "0.3.1:52ba29622d20:51eef8b09613:2026-12-04:LLY.US",
+      "epochId": "0.3.1:52ba29622d20:51eef8b09613",
+      "originDate": "2026-12-04",
+      "symbol": "LLY.US",
+      "state": "TREND_ACCEPTED",
+      "bucket": "TREND_ACCEPTED_WATCH",
+      "priority": 68,
+      "direction": "LONG",
+      "newPositionAllowed": false,
+      "dataStatus": "FRESH",
+      "stateReason": [
+        "2/2 个确认收盘留在冻结缓冲线 1329.688 外"
+      ],
+      "blockers": [
+        "距旧边界超过 1 ATR，等待回踩或新平衡"
+      ],
+      "transition": {
+        "comparisonDate": "2026-11-27",
+        "from": "TREND_ACCEPTED",
+        "to": "TREND_ACCEPTED",
+        "changed": false,
+        "reason": "2/2 个确认收盘留在冻结缓冲线 1329.688 外"
+      },
+      "prevState": "TREND_ACCEPTED",
+      "previousObservationDate": "2026-11-27",
+      "transitionReason": [
+        "2/2 个确认收盘留在冻结缓冲线 1329.688 外"
+      ],
+      "nextCondition": {
+        "targetState": "TRAILING_EXIT",
+        "label": "趋势退出线",
+        "condition": "日线收盘跌破 10 日低点 1341.46",
+        "distanceAtr": 1.98
+      },
+      "locked": {
+        "lowerBoundary": null,
+        "upperBoundary": null,
+        "atrAtLock": null,
+        "lockedAt": null,
+        "lockedBy": null,
+        "lowerStableSessions": null
+      },
+      "signalBoundary": {
+        "side": "UPPER",
+        "boundary": 1319.625,
+        "threshold": 1329.688,
+        "atrAtLock": 40.252,
+        "lockedAt": "2026-10-29",
+        "reasonCode": "TREND_PERSISTS"
+      },
+      "comparisonStates": {
+        "pct": "TREND_ACCEPTED",
+        "atr": "TREND_ACCEPTED"
+      },
+      "riskFactors": {
+        "mDrawdown": null,
+        "mHv": 1,
+        "mWeekly": 1,
+        "groupAWithoutAccount": 1,
+        "headroomPortfolioPct": null,
+        "headroomClusterPct": null,
+        "headroomLiquidityPct": null,
+        "circuitBreaker": null,
+        "finalRiskPct": null,
+        "bindingConstraint": "ACCOUNT_INPUT_REQUIRED"
+      },
+      "execution": {
+        "alertReference": 1424.07,
+        "nextTradableReference": null,
+        "slippagePct": null,
+        "referenceDate": null
+      },
+      "forward": {
+        "sessions": 0,
+        "lastObservedDate": null,
+        "running": {
+          "mfePct": null,
+          "maePct": null,
+          "maxUpPct": null,
+          "maxDownPct": null
+        },
+        "horizons": {
+          "1": null,
+          "3": null,
+          "5": null,
+          "10": null
+        }
+      },
+      "gates": {
+        "eventOrGap": false,
+        "shortQualification": null,
+        "cluster": null
+      },
+      "manualOverride": null
+    },
+    {
+      "id": "0.3.1:52ba29622d20:51eef8b09613:2026-12-04:MA.US",
+      "epochId": "0.3.1:52ba29622d20:51eef8b09613",
+      "originDate": "2026-12-04",
+      "symbol": "MA.US",
+      "state": "UPPER_TAIL_DECISION",
+      "bucket": "EDGE_OBSERVE",
+      "priority": 35,
+      "direction": "OBSERVE",
+      "newPositionAllowed": false,
+      "dataStatus": "FRESH",
+      "stateReason": [
+        "收盘位于上尾决策区 654.509–681.99"
+      ],
+      "blockers": [],
+      "transition": {
+        "comparisonDate": "2026-11-27",
+        "from": "UPPER_TAIL_DECISION",
+        "to": "UPPER_TAIL_DECISION",
+        "changed": false,
+        "reason": "收盘位于上尾决策区 654.509–681.99"
+      },
+      "prevState": "UPPER_TAIL_DECISION",
+      "previousObservationDate": "2026-11-27",
+      "transitionReason": [
+        "收盘位于上尾决策区 654.509–681.99"
+      ],
+      "nextCondition": {
+        "targetState": "BREAKOUT_CANDIDATE",
+        "label": "突破候选",
+        "condition": "收盘越过 685.37；若收盘退回上尾下方则转为拒绝",
+        "distanceAtr": 1.28
+      },
+      "locked": {
+        "lowerBoundary": null,
+        "upperBoundary": null,
+        "atrAtLock": null,
+        "lockedAt": null,
+        "lockedBy": null,
+        "lowerStableSessions": null
+      },
+      "signalBoundary": null,
+      "comparisonStates": {
+        "pct": "UPPER_TAIL_DECISION",
+        "atr": "UPPER_TAIL_DECISION"
+      },
+      "riskFactors": {
+        "mDrawdown": null,
+        "mHv": 1,
+        "mWeekly": 1,
+        "groupAWithoutAccount": 1,
+        "headroomPortfolioPct": null,
+        "headroomClusterPct": null,
+        "headroomLiquidityPct": null,
+        "circuitBreaker": null,
+        "finalRiskPct": null,
+        "bindingConstraint": "ACCOUNT_INPUT_REQUIRED"
+      },
+      "execution": {
+        "alertReference": 668.06,
+        "nextTradableReference": null,
+        "slippagePct": null,
+        "referenceDate": null
+      },
+      "forward": {
+        "sessions": 0,
+        "lastObservedDate": null,
+        "running": {
+          "mfePct": null,
+          "maePct": null,
+          "maxUpPct": null,
+          "maxDownPct": null
+        },
+        "horizons": {
+          "1": null,
+          "3": null,
+          "5": null,
+          "10": null
+        }
+      },
+      "gates": {
+        "eventOrGap": false,
+        "shortQualification": null,
+        "cluster": null
+      },
+      "manualOverride": null
+    },
+    {
+      "id": "0.3.1:52ba29622d20:51eef8b09613:2026-12-04:META.US",
+      "epochId": "0.3.1:52ba29622d20:51eef8b09613",
+      "originDate": "2026-12-04",
+      "symbol": "META.US",
+      "state": "RANGE_MIDDLE",
+      "bucket": "NO_TRADE_MIDDLE",
+      "priority": 0,
+      "direction": "OBSERVE",
+      "newPositionAllowed": false,
+      "dataStatus": "FRESH",
+      "stateReason": [
+        "收盘位于下尾上界 602.908 与上尾下界 735.591 之间"
+      ],
+      "blockers": [],
+      "transition": {
+        "comparisonDate": "2026-11-27",
+        "from": "RANGE_MIDDLE",
+        "to": "RANGE_MIDDLE",
+        "changed": false,
+        "reason": "收盘位于下尾上界 602.908 与上尾下界 735.591 之间"
+      },
+      "prevState": "RANGE_MIDDLE",
+      "previousObservationDate": "2026-11-27",
+      "transitionReason": [
+        "收盘位于下尾上界 602.908 与上尾下界 735.591 之间"
+      ],
+      "nextCondition": {
+        "targetState": "LOWER_TAIL_RECLAIMED",
+        "label": "下沿观察区",
+        "condition": "距下尾上界 0.94 ATR；触及后仍需收盘收复",
+        "distanceAtr": 0.94
+      },
+      "locked": {
+        "lowerBoundary": null,
+        "upperBoundary": null,
+        "atrAtLock": null,
+        "lockedAt": null,
+        "lockedBy": null,
+        "lowerStableSessions": null
+      },
+      "signalBoundary": null,
+      "comparisonStates": {
+        "pct": "RANGE_MIDDLE",
+        "atr": "RANGE_MIDDLE"
+      },
+      "riskFactors": {
+        "mDrawdown": null,
+        "mHv": 1,
+        "mWeekly": 1,
+        "groupAWithoutAccount": 1,
+        "headroomPortfolioPct": null,
+        "headroomClusterPct": null,
+        "headroomLiquidityPct": null,
+        "circuitBreaker": null,
+        "finalRiskPct": null,
+        "bindingConstraint": "ACCOUNT_INPUT_REQUIRED"
+      },
+      "execution": {
+        "alertReference": 625.7,
+        "nextTradableReference": null,
+        "slippagePct": null,
+        "referenceDate": null
+      },
+      "forward": {
+        "sessions": 0,
+        "lastObservedDate": null,
+        "running": {
+          "mfePct": null,
+          "maePct": null,
+          "maxUpPct": null,
+          "maxDownPct": null
+        },
+        "horizons": {
+          "1": null,
+          "3": null,
+          "5": null,
+          "10": null
+        }
+      },
+      "gates": {
+        "eventOrGap": false,
+        "shortQualification": null,
+        "cluster": null
+      },
+      "manualOverride": null
+    },
+    {
+      "id": "0.3.1:52ba29622d20:51eef8b09613:2026-12-04:MSFT.US",
+      "epochId": "0.3.1:52ba29622d20:51eef8b09613",
+      "originDate": "2026-12-04",
+      "symbol": "MSFT.US",
+      "state": "LOWER_TAIL_FALLING",
+      "bucket": "EDGE_OBSERVE",
+      "priority": 35,
+      "direction": "OBSERVE",
+      "newPositionAllowed": false,
+      "dataStatus": "FRESH",
+      "stateReason": [
+        "收盘跌破旧结构低点 1 ATR，已在新区间重新锁定"
+      ],
+      "blockers": [],
+      "transition": {
+        "comparisonDate": "2026-11-27",
+        "from": "LOWER_TAIL_FALLING",
+        "to": "LOWER_TAIL_FALLING",
+        "changed": false,
+        "reason": "收盘跌破旧结构低点 1 ATR，已在新区间重新锁定"
+      },
+      "prevState": "LOWER_TAIL_FALLING",
+      "previousObservationDate": "2026-11-27",
+      "transitionReason": [
+        "收盘跌破旧结构低点 1 ATR，已在新区间重新锁定"
+      ],
+      "nextCondition": {
+        "targetState": "LOWER_TAIL_RECLAIMED",
+        "label": "下沿收复",
+        "condition": "结构低点稳定满 5 日后，收盘站回冻结边界 468.522 并出现反转确认",
+        "distanceAtr": 1.21
+      },
+      "locked": {
+        "lowerBoundary": 468.522,
+        "upperBoundary": null,
+        "atrAtLock": 15.28,
+        "lockedAt": "2026-12-04",
+        "lockedBy": "STRUCTURE_RESET",
+        "lowerStableSessions": 1
+      },
+      "signalBoundary": {
+        "side": "LOWER",
+        "boundary": 468.522,
+        "structuralLow": 446.13,
+        "atrAtLock": 15.28,
+        "lockedAt": "2026-12-04",
+        "stableSessions": 1,
+        "reasonCode": "STRUCTURE_RESET"
+      },
+      "comparisonStates": {
+        "pct": "LOWER_TAIL_FALLING",
+        "atr": "LOWER_TAIL_FALLING"
+      },
+      "riskFactors": {
+        "mDrawdown": null,
+        "mHv": 1,
+        "mWeekly": 1,
+        "groupAWithoutAccount": 1,
+        "headroomPortfolioPct": null,
+        "headroomClusterPct": null,
+        "headroomLiquidityPct": null,
+        "circuitBreaker": null,
+        "finalRiskPct": null,
+        "bindingConstraint": "ACCOUNT_INPUT_REQUIRED"
+      },
+      "execution": {
+        "alertReference": 450,
+        "nextTradableReference": null,
+        "slippagePct": null,
+        "referenceDate": null
+      },
+      "forward": {
+        "sessions": 0,
+        "lastObservedDate": null,
+        "running": {
+          "mfePct": null,
+          "maePct": null,
+          "maxUpPct": null,
+          "maxDownPct": null
+        },
+        "horizons": {
+          "1": null,
+          "3": null,
+          "5": null,
+          "10": null
+        }
+      },
+      "gates": {
+        "eventOrGap": false,
+        "shortQualification": null,
+        "cluster": null
+      },
+      "manualOverride": null
+    },
+    {
+      "id": "0.3.1:52ba29622d20:51eef8b09613:2026-12-04:MU.US",
+      "epochId": "0.3.1:52ba29622d20:51eef8b09613",
+      "originDate": "2026-12-04",
+      "symbol": "MU.US",
+      "state": "RANGE_MIDDLE",
+      "bucket": "NO_TRADE_MIDDLE",
+      "priority": 0,
+      "direction": "OBSERVE",
+      "newPositionAllowed": false,
+      "dataStatus": "FRESH",
+      "stateReason": [
+        "收盘位于下尾上界 660.204 与上尾下界 996.424 之间"
+      ],
+      "blockers": [],
+      "transition": {
+        "comparisonDate": "2026-11-27",
+        "from": "DOWNTREND_COVER_ZONE",
+        "to": "RANGE_MIDDLE",
+        "changed": true,
+        "reason": "收盘位于下尾上界 660.204 与上尾下界 996.424 之间"
+      },
+      "prevState": "DOWNTREND_COVER_ZONE",
+      "previousObservationDate": "2026-11-27",
+      "transitionReason": [
+        "收盘位于下尾上界 660.204 与上尾下界 996.424 之间"
+      ],
+      "nextCondition": {
+        "targetState": "LOWER_TAIL_RECLAIMED",
+        "label": "下沿观察区",
+        "condition": "距下尾上界 1.08 ATR；触及后仍需收盘收复",
+        "distanceAtr": 1.08
+      },
+      "locked": {
+        "lowerBoundary": null,
+        "upperBoundary": null,
+        "atrAtLock": null,
+        "lockedAt": null,
+        "lockedBy": null,
+        "lowerStableSessions": null
+      },
+      "signalBoundary": null,
+      "comparisonStates": {
+        "pct": "RANGE_MIDDLE",
+        "atr": "RANGE_MIDDLE"
+      },
+      "riskFactors": {
+        "mDrawdown": null,
+        "mHv": 0.5,
+        "mWeekly": 1,
+        "groupAWithoutAccount": 0.5,
+        "headroomPortfolioPct": null,
+        "headroomClusterPct": null,
+        "headroomLiquidityPct": null,
+        "circuitBreaker": null,
+        "finalRiskPct": null,
+        "bindingConstraint": "ACCOUNT_INPUT_REQUIRED"
+      },
+      "execution": {
+        "alertReference": 727.08,
+        "nextTradableReference": null,
+        "slippagePct": null,
+        "referenceDate": null
+      },
+      "forward": {
+        "sessions": 0,
+        "lastObservedDate": null,
+        "running": {
+          "mfePct": null,
+          "maePct": null,
+          "maxUpPct": null,
+          "maxDownPct": null
+        },
+        "horizons": {
+          "1": null,
+          "3": null,
+          "5": null,
+          "10": null
+        }
+      },
+      "gates": {
+        "eventOrGap": false,
+        "shortQualification": null,
+        "cluster": null
+      },
+      "manualOverride": null
+    },
+    {
+      "id": "0.3.1:52ba29622d20:51eef8b09613:2026-12-04:NFLX.US",
+      "epochId": "0.3.1:52ba29622d20:51eef8b09613",
+      "originDate": "2026-12-04",
+      "symbol": "NFLX.US",
+      "state": "LOWER_TAIL_FALLING",
+      "bucket": "EDGE_OBSERVE",
+      "priority": 35,
+      "direction": "OBSERVE",
+      "newPositionAllowed": false,
+      "dataStatus": "FRESH",
+      "stateReason": [
+        "冻结下沿 61.968；结构稳定 10/5 日"
+      ],
+      "blockers": [],
+      "transition": {
+        "comparisonDate": "2026-11-27",
+        "from": "DOWNTREND_COVER_ZONE",
+        "to": "LOWER_TAIL_FALLING",
+        "changed": true,
+        "reason": "冻结下沿 61.968；结构稳定 10/5 日"
+      },
+      "prevState": "DOWNTREND_COVER_ZONE",
+      "previousObservationDate": "2026-11-27",
+      "transitionReason": [
+        "冻结下沿 61.968；结构稳定 10/5 日"
+      ],
+      "nextCondition": {
+        "targetState": "LOWER_TAIL_RECLAIMED",
+        "label": "下沿收复",
+        "condition": "结构低点稳定满 5 日后，收盘站回冻结边界 61.968 并出现反转确认",
+        "distanceAtr": 2.05
+      },
+      "locked": {
+        "lowerBoundary": 61.968,
+        "upperBoundary": null,
+        "atrAtLock": 1.986,
+        "lockedAt": "2026-11-20",
+        "lockedBy": "STRUCTURE_RESET",
+        "lowerStableSessions": 10
+      },
+      "signalBoundary": {
+        "side": "LOWER",
+        "boundary": 61.968,
+        "structuralLow": 56.56,
+        "atrAtLock": 1.986,
+        "lockedAt": "2026-11-20",
+        "stableSessions": 10,
+        "reasonCode": "LOWER_LOCK_PENDING"
+      },
+      "comparisonStates": {
+        "pct": "LOWER_TAIL_FALLING",
+        "atr": "LOWER_TAIL_FALLING"
+      },
+      "riskFactors": {
+        "mDrawdown": null,
+        "mHv": 1,
+        "mWeekly": 1,
+        "groupAWithoutAccount": 1,
+        "headroomPortfolioPct": null,
+        "headroomClusterPct": null,
+        "headroomLiquidityPct": null,
+        "circuitBreaker": null,
+        "finalRiskPct": null,
+        "bindingConstraint": "ACCOUNT_INPUT_REQUIRED"
+      },
+      "execution": {
+        "alertReference": 57.98,
+        "nextTradableReference": null,
+        "slippagePct": null,
+        "referenceDate": null
+      },
+      "forward": {
+        "sessions": 0,
+        "lastObservedDate": null,
+        "running": {
+          "mfePct": null,
+          "maePct": null,
+          "maxUpPct": null,
+          "maxDownPct": null
+        },
+        "horizons": {
+          "1": null,
+          "3": null,
+          "5": null,
+          "10": null
+        }
+      },
+      "gates": {
+        "eventOrGap": false,
+        "shortQualification": null,
+        "cluster": null
+      },
+      "manualOverride": null
+    },
+    {
+      "id": "0.3.1:52ba29622d20:51eef8b09613:2026-12-04:NVDA.US",
+      "epochId": "0.3.1:52ba29622d20:51eef8b09613",
+      "originDate": "2026-12-04",
+      "symbol": "NVDA.US",
+      "state": "LOWER_TAIL_FALLING",
+      "bucket": "EDGE_OBSERVE",
+      "priority": 25,
+      "direction": "OBSERVE",
+      "newPositionAllowed": false,
+      "dataStatus": "FRESH",
+      "stateReason": [
+        "冻结下沿 148.037；结构稳定 1/5 日"
+      ],
+      "blockers": [],
+      "transition": {
+        "comparisonDate": "2026-11-27",
+        "from": "LOWER_TAIL_RECLAIMED",
+        "to": "LOWER_TAIL_FALLING",
+        "changed": true,
+        "reason": "冻结下沿 148.037；结构稳定 1/5 日"
+      },
+      "prevState": "LOWER_TAIL_RECLAIMED",
+      "previousObservationDate": "2026-11-27",
+      "transitionReason": [
+        "冻结下沿 148.037；结构稳定 1/5 日"
+      ],
+      "nextCondition": {
+        "targetState": "LOWER_TAIL_RECLAIMED",
+        "label": "下沿收复",
+        "condition": "结构低点稳定满 5 日后，收盘站回冻结边界 148.037 并出现反转确认",
+        "distanceAtr": 0.85
+      },
+      "locked": {
+        "lowerBoundary": 148.037,
+        "upperBoundary": null,
+        "atrAtLock": 10.846,
+        "lockedAt": "2026-12-04",
+        "lockedBy": "LOWER_TAIL_FALLING",
+        "lowerStableSessions": 1
+      },
+      "signalBoundary": {
+        "side": "LOWER",
+        "boundary": 148.037,
+        "structuralLow": 124.301,
+        "atrAtLock": 10.846,
+        "lockedAt": "2026-12-04",
+        "stableSessions": 1,
+        "reasonCode": "LOWER_LOCKED"
+      },
+      "comparisonStates": {
+        "pct": "LOWER_TAIL_FALLING",
+        "atr": "LOWER_TAIL_FALLING"
+      },
+      "riskFactors": {
+        "mDrawdown": null,
+        "mHv": 0.5,
+        "mWeekly": 1,
+        "groupAWithoutAccount": 0.5,
+        "headroomPortfolioPct": null,
+        "headroomClusterPct": null,
+        "headroomLiquidityPct": null,
+        "circuitBreaker": null,
+        "finalRiskPct": null,
+        "bindingConstraint": "ACCOUNT_INPUT_REQUIRED"
+      },
+      "execution": {
+        "alertReference": 138.81,
+        "nextTradableReference": null,
+        "slippagePct": null,
+        "referenceDate": null
+      },
+      "forward": {
+        "sessions": 0,
+        "lastObservedDate": null,
+        "running": {
+          "mfePct": null,
+          "maePct": null,
+          "maxUpPct": null,
+          "maxDownPct": null
+        },
+        "horizons": {
+          "1": null,
+          "3": null,
+          "5": null,
+          "10": null
+        }
+      },
+      "gates": {
+        "eventOrGap": false,
+        "shortQualification": null,
+        "cluster": null
+      },
+      "manualOverride": null
+    },
+    {
+      "id": "0.3.1:52ba29622d20:51eef8b09613:2026-12-04:ORCL.US",
+      "epochId": "0.3.1:52ba29622d20:51eef8b09613",
+      "originDate": "2026-12-04",
+      "symbol": "ORCL.US",
+      "state": "LOWER_TAIL_FALLING",
+      "bucket": "EDGE_OBSERVE",
+      "priority": 25,
+      "direction": "OBSERVE",
+      "newPositionAllowed": false,
+      "dataStatus": "FRESH",
+      "stateReason": [
+        "冻结下沿 114.214；结构稳定 0/5 日"
+      ],
+      "blockers": [],
+      "transition": {
+        "comparisonDate": "2026-11-27",
+        "from": "DOWNTREND_COVER_ZONE",
+        "to": "LOWER_TAIL_FALLING",
+        "changed": true,
+        "reason": "冻结下沿 114.214；结构稳定 0/5 日"
+      },
+      "prevState": "DOWNTREND_COVER_ZONE",
+      "previousObservationDate": "2026-11-27",
+      "transitionReason": [
+        "冻结下沿 114.214；结构稳定 0/5 日"
+      ],
+      "nextCondition": {
+        "targetState": "LOWER_TAIL_RECLAIMED",
+        "label": "下沿收复",
+        "condition": "结构低点稳定满 5 日后，收盘站回冻结边界 114.214 并出现反转确认",
+        "distanceAtr": 2.18
+      },
+      "locked": {
+        "lowerBoundary": 114.214,
+        "upperBoundary": null,
+        "atrAtLock": 7.825,
+        "lockedAt": "2026-11-20",
+        "lockedBy": "STRUCTURE_RESET",
+        "lowerStableSessions": 0
+      },
+      "signalBoundary": {
+        "side": "LOWER",
+        "boundary": 114.214,
+        "structuralLow": 100.251,
+        "atrAtLock": 7.825,
+        "lockedAt": "2026-11-20",
+        "stableSessions": 0,
+        "reasonCode": "LOWER_LOCK_PENDING"
+      },
+      "comparisonStates": {
+        "pct": "LOWER_TAIL_FALLING",
+        "atr": "LOWER_TAIL_FALLING"
+      },
+      "riskFactors": {
+        "mDrawdown": null,
+        "mHv": 0.5,
+        "mWeekly": 1,
+        "groupAWithoutAccount": 0.5,
+        "headroomPortfolioPct": null,
+        "headroomClusterPct": null,
+        "headroomLiquidityPct": null,
+        "circuitBreaker": null,
+        "finalRiskPct": null,
+        "bindingConstraint": "ACCOUNT_INPUT_REQUIRED"
+      },
+      "execution": {
+        "alertReference": 97.52,
+        "nextTradableReference": null,
+        "slippagePct": null,
+        "referenceDate": null
+      },
+      "forward": {
+        "sessions": 0,
+        "lastObservedDate": null,
+        "running": {
+          "mfePct": null,
+          "maePct": null,
+          "maxUpPct": null,
+          "maxDownPct": null
+        },
+        "horizons": {
+          "1": null,
+          "3": null,
+          "5": null,
+          "10": null
+        }
+      },
+      "gates": {
+        "eventOrGap": false,
+        "shortQualification": null,
+        "cluster": null
+      },
+      "manualOverride": null
+    },
+    {
+      "id": "0.3.1:52ba29622d20:51eef8b09613:2026-12-04:QQQ.US",
+      "epochId": "0.3.1:52ba29622d20:51eef8b09613",
+      "originDate": "2026-12-04",
+      "symbol": "QQQ.US",
+      "state": "RANGE_MIDDLE",
+      "bucket": "NO_TRADE_MIDDLE",
+      "priority": 0,
+      "direction": "OBSERVE",
+      "newPositionAllowed": false,
+      "dataStatus": "FRESH",
+      "stateReason": [
+        "收盘位于下尾上界 637.555 与上尾下界 731.534 之间"
+      ],
+      "blockers": [],
+      "transition": {
+        "comparisonDate": "2026-11-27",
+        "from": "LOWER_TAIL_RECLAIMED",
+        "to": "RANGE_MIDDLE",
+        "changed": true,
+        "reason": "收盘位于下尾上界 637.555 与上尾下界 731.534 之间"
+      },
+      "prevState": "LOWER_TAIL_RECLAIMED",
+      "previousObservationDate": "2026-11-27",
+      "transitionReason": [
+        "收盘位于下尾上界 637.555 与上尾下界 731.534 之间"
+      ],
+      "nextCondition": {
+        "targetState": "LOWER_TAIL_RECLAIMED",
+        "label": "下沿观察区",
+        "condition": "距下尾上界 0.95 ATR；触及后仍需收盘收复",
+        "distanceAtr": 0.95
+      },
+      "locked": {
+        "lowerBoundary": null,
+        "upperBoundary": null,
+        "atrAtLock": null,
+        "lockedAt": null,
+        "lockedBy": null,
+        "lowerStableSessions": null
+      },
+      "signalBoundary": null,
+      "comparisonStates": {
+        "pct": "RANGE_MIDDLE",
+        "atr": "RANGE_MIDDLE"
+      },
+      "riskFactors": {
+        "mDrawdown": null,
+        "mHv": 0.5,
+        "mWeekly": 1,
+        "groupAWithoutAccount": 0.5,
+        "headroomPortfolioPct": null,
+        "headroomClusterPct": null,
+        "headroomLiquidityPct": null,
+        "circuitBreaker": null,
+        "finalRiskPct": null,
+        "bindingConstraint": "ACCOUNT_INPUT_REQUIRED"
+      },
+      "execution": {
+        "alertReference": 654.41,
+        "nextTradableReference": null,
+        "slippagePct": null,
+        "referenceDate": null
+      },
+      "forward": {
+        "sessions": 0,
+        "lastObservedDate": null,
+        "running": {
+          "mfePct": null,
+          "maePct": null,
+          "maxUpPct": null,
+          "maxDownPct": null
+        },
+        "horizons": {
+          "1": null,
+          "3": null,
+          "5": null,
+          "10": null
+        }
+      },
+      "gates": {
+        "eventOrGap": false,
+        "shortQualification": null,
+        "cluster": null
+      },
+      "manualOverride": null
+    },
+    {
+      "id": "0.3.1:52ba29622d20:51eef8b09613:2026-12-04:SPXC.US",
+      "epochId": "0.3.1:52ba29622d20:51eef8b09613",
+      "originDate": "2026-12-04",
+      "symbol": "SPXC.US",
+      "state": "LOWER_TAIL_FALLING",
+      "bucket": "EDGE_OBSERVE",
+      "priority": 35,
+      "direction": "OBSERVE",
+      "newPositionAllowed": false,
+      "dataStatus": "FRESH",
+      "stateReason": [
+        "冻结下沿 152.594；结构稳定 6/5 日"
+      ],
+      "blockers": [],
+      "transition": {
+        "comparisonDate": "2026-11-27",
+        "from": "DOWNTREND_COVER_ZONE",
+        "to": "LOWER_TAIL_FALLING",
+        "changed": true,
+        "reason": "冻结下沿 152.594；结构稳定 6/5 日"
+      },
+      "prevState": "DOWNTREND_COVER_ZONE",
+      "previousObservationDate": "2026-11-27",
+      "transitionReason": [
+        "冻结下沿 152.594；结构稳定 6/5 日"
+      ],
+      "nextCondition": {
+        "targetState": "LOWER_TAIL_RECLAIMED",
+        "label": "下沿收复",
+        "condition": "结构低点稳定满 5 日后，收盘站回冻结边界 152.594 并出现反转确认",
+        "distanceAtr": 0.97
+      },
+      "locked": {
+        "lowerBoundary": 152.594,
+        "upperBoundary": null,
+        "atrAtLock": 7.099,
+        "lockedAt": "2026-11-16",
+        "lockedBy": "LOWER_TAIL_FALLING",
+        "lowerStableSessions": 6
+      },
+      "signalBoundary": {
+        "side": "LOWER",
+        "boundary": 152.594,
+        "structuralLow": 137.86,
+        "atrAtLock": 7.099,
+        "lockedAt": "2026-11-16",
+        "stableSessions": 6,
+        "reasonCode": "LOWER_LOCK_PENDING"
+      },
+      "comparisonStates": {
+        "pct": "LOWER_TAIL_FALLING",
+        "atr": "RANGE_MIDDLE"
+      },
+      "riskFactors": {
+        "mDrawdown": null,
+        "mHv": 0.75,
+        "mWeekly": 1,
+        "groupAWithoutAccount": 0.75,
+        "headroomPortfolioPct": null,
+        "headroomClusterPct": null,
+        "headroomLiquidityPct": null,
+        "circuitBreaker": null,
+        "finalRiskPct": null,
+        "bindingConstraint": "ACCOUNT_INPUT_REQUIRED"
+      },
+      "execution": {
+        "alertReference": 146.01,
+        "nextTradableReference": null,
+        "slippagePct": null,
+        "referenceDate": null
+      },
+      "forward": {
+        "sessions": 0,
+        "lastObservedDate": null,
+        "running": {
+          "mfePct": null,
+          "maePct": null,
+          "maxUpPct": null,
+          "maxDownPct": null
+        },
+        "horizons": {
+          "1": null,
+          "3": null,
+          "5": null,
+          "10": null
+        }
+      },
+      "gates": {
+        "eventOrGap": false,
+        "shortQualification": null,
+        "cluster": null
+      },
+      "manualOverride": null
+    },
+    {
+      "id": "0.3.1:52ba29622d20:51eef8b09613:2026-12-04:SPY.US",
+      "epochId": "0.3.1:52ba29622d20:51eef8b09613",
+      "originDate": "2026-12-04",
+      "symbol": "SPY.US",
+      "state": "RANGE_MIDDLE",
+      "bucket": "NO_TRADE_MIDDLE",
+      "priority": 0,
+      "direction": "OBSERVE",
+      "newPositionAllowed": false,
+      "dataStatus": "FRESH",
+      "stateReason": [
+        "收盘位于下尾上界 705.724 与上尾下界 762.646 之间"
+      ],
+      "blockers": [],
+      "transition": {
+        "comparisonDate": "2026-11-27",
+        "from": "LOWER_TAIL_RECLAIMED",
+        "to": "RANGE_MIDDLE",
+        "changed": true,
+        "reason": "收盘位于下尾上界 705.724 与上尾下界 762.646 之间"
+      },
+      "prevState": "LOWER_TAIL_RECLAIMED",
+      "previousObservationDate": "2026-11-27",
+      "transitionReason": [
+        "收盘位于下尾上界 705.724 与上尾下界 762.646 之间"
+      ],
+      "nextCondition": {
+        "targetState": "LOWER_TAIL_RECLAIMED",
+        "label": "下沿观察区",
+        "condition": "距下尾上界 1.79 ATR；触及后仍需收盘收复",
+        "distanceAtr": 1.79
+      },
+      "locked": {
+        "lowerBoundary": null,
+        "upperBoundary": null,
+        "atrAtLock": null,
+        "lockedAt": null,
+        "lockedBy": null,
+        "lowerStableSessions": null
+      },
+      "signalBoundary": null,
+      "comparisonStates": {
+        "pct": "RANGE_MIDDLE",
+        "atr": "RANGE_MIDDLE"
+      },
+      "riskFactors": {
+        "mDrawdown": null,
+        "mHv": 0.5,
+        "mWeekly": 1,
+        "groupAWithoutAccount": 0.5,
+        "headroomPortfolioPct": null,
+        "headroomClusterPct": null,
+        "headroomLiquidityPct": null,
+        "circuitBreaker": null,
+        "finalRiskPct": null,
+        "bindingConstraint": "ACCOUNT_INPUT_REQUIRED"
+      },
+      "execution": {
+        "alertReference": 728.08,
+        "nextTradableReference": null,
+        "slippagePct": null,
+        "referenceDate": null
+      },
+      "forward": {
+        "sessions": 0,
+        "lastObservedDate": null,
+        "running": {
+          "mfePct": null,
+          "maePct": null,
+          "maxUpPct": null,
+          "maxDownPct": null
+        },
+        "horizons": {
+          "1": null,
+          "3": null,
+          "5": null,
+          "10": null
+        }
+      },
+      "gates": {
+        "eventOrGap": false,
+        "shortQualification": null,
+        "cluster": null
+      },
+      "manualOverride": null
+    },
+    {
+      "id": "0.3.1:52ba29622d20:51eef8b09613:2026-12-04:TSLA.US",
+      "epochId": "0.3.1:52ba29622d20:51eef8b09613",
+      "originDate": "2026-12-04",
+      "symbol": "TSLA.US",
+      "state": "TREND_ACCEPTED",
+      "bucket": "TREND_ACCEPTED_WATCH",
+      "priority": 90,
+      "direction": "LONG",
+      "newPositionAllowed": true,
+      "dataStatus": "FRESH",
+      "stateReason": [
+        "2/2 个确认收盘留在冻结缓冲线 421.504 外"
+      ],
+      "blockers": [],
+      "transition": {
+        "comparisonDate": "2026-11-27",
+        "from": "LOWER_TAIL_RECLAIMED",
+        "to": "TREND_ACCEPTED",
+        "changed": true,
+        "reason": "2/2 个确认收盘留在冻结缓冲线 421.504 外"
+      },
+      "prevState": "LOWER_TAIL_RECLAIMED",
+      "previousObservationDate": "2026-11-27",
+      "transitionReason": [
+        "2/2 个确认收盘留在冻结缓冲线 421.504 外"
+      ],
+      "nextCondition": {
+        "targetState": "TRAILING_EXIT",
+        "label": "趋势退出线",
+        "condition": "日线收盘跌破 10 日低点 344.33",
+        "distanceAtr": 3.81
+      },
+      "locked": {
+        "lowerBoundary": null,
+        "upperBoundary": null,
+        "atrAtLock": null,
+        "lockedAt": null,
+        "lockedBy": null,
+        "lowerStableSessions": null
+      },
+      "signalBoundary": {
+        "side": "UPPER",
+        "boundary": 417,
+        "threshold": 421.504,
+        "atrAtLock": 18.014,
+        "lockedAt": "2026-12-01",
+        "reasonCode": "TREND_PERSISTS"
+      },
+      "comparisonStates": {
+        "pct": "TREND_ACCEPTED",
+        "atr": "TREND_ACCEPTED"
+      },
+      "riskFactors": {
+        "mDrawdown": null,
+        "mHv": 0.75,
+        "mWeekly": 1,
+        "groupAWithoutAccount": 0.75,
+        "headroomPortfolioPct": null,
+        "headroomClusterPct": null,
+        "headroomLiquidityPct": null,
+        "circuitBreaker": null,
+        "finalRiskPct": null,
+        "bindingConstraint": "ACCOUNT_INPUT_REQUIRED"
+      },
+      "execution": {
+        "alertReference": 410.65,
+        "nextTradableReference": null,
+        "slippagePct": null,
+        "referenceDate": null
+      },
+      "forward": {
+        "sessions": 0,
+        "lastObservedDate": null,
+        "running": {
+          "mfePct": null,
+          "maePct": null,
+          "maxUpPct": null,
+          "maxDownPct": null
+        },
+        "horizons": {
+          "1": null,
+          "3": null,
+          "5": null,
+          "10": null
+        }
+      },
+      "gates": {
+        "eventOrGap": false,
+        "shortQualification": null,
+        "cluster": null
+      },
+      "manualOverride": null
+    },
+    {
+      "id": "0.3.1:52ba29622d20:51eef8b09613:2026-12-04:UNH.US",
+      "epochId": "0.3.1:52ba29622d20:51eef8b09613",
+      "originDate": "2026-12-04",
+      "symbol": "UNH.US",
+      "state": "RANGE_MIDDLE",
+      "bucket": "NO_TRADE_MIDDLE",
+      "priority": 0,
+      "direction": "OBSERVE",
+      "newPositionAllowed": false,
+      "dataStatus": "FRESH",
+      "stateReason": [
+        "收盘位于下尾上界 340.614 与上尾下界 405.066 之间"
+      ],
+      "blockers": [],
+      "transition": {
+        "comparisonDate": "2026-11-27",
+        "from": "LOWER_TAIL_FALLING",
+        "to": "RANGE_MIDDLE",
+        "changed": true,
+        "reason": "收盘位于下尾上界 340.614 与上尾下界 405.066 之间"
+      },
+      "prevState": "LOWER_TAIL_FALLING",
+      "previousObservationDate": "2026-11-27",
+      "transitionReason": [
+        "收盘位于下尾上界 340.614 与上尾下界 405.066 之间"
+      ],
+      "nextCondition": {
+        "targetState": "LOWER_TAIL_RECLAIMED",
+        "label": "下沿观察区",
+        "condition": "距下尾上界 1.67 ATR；触及后仍需收盘收复",
+        "distanceAtr": 1.67
+      },
+      "locked": {
+        "lowerBoundary": null,
+        "upperBoundary": null,
+        "atrAtLock": null,
+        "lockedAt": null,
+        "lockedBy": null,
+        "lowerStableSessions": null
+      },
+      "signalBoundary": null,
+      "comparisonStates": {
+        "pct": "RANGE_MIDDLE",
+        "atr": "RANGE_MIDDLE"
+      },
+      "riskFactors": {
+        "mDrawdown": null,
+        "mHv": 0.75,
+        "mWeekly": 1,
+        "groupAWithoutAccount": 0.75,
+        "headroomPortfolioPct": null,
+        "headroomClusterPct": null,
+        "headroomLiquidityPct": null,
+        "circuitBreaker": null,
+        "finalRiskPct": null,
+        "bindingConstraint": "ACCOUNT_INPUT_REQUIRED"
+      },
+      "execution": {
+        "alertReference": 362.16,
+        "nextTradableReference": null,
+        "slippagePct": null,
+        "referenceDate": null
+      },
+      "forward": {
+        "sessions": 0,
+        "lastObservedDate": null,
+        "running": {
+          "mfePct": null,
+          "maePct": null,
+          "maxUpPct": null,
+          "maxDownPct": null
+        },
+        "horizons": {
+          "1": null,
+          "3": null,
+          "5": null,
+          "10": null
+        }
+      },
+      "gates": {
+        "eventOrGap": false,
+        "shortQualification": null,
+        "cluster": null
+      },
+      "manualOverride": null
+    },
+    {
+      "id": "0.3.1:52ba29622d20:51eef8b09613:2026-12-04:V.US",
+      "epochId": "0.3.1:52ba29622d20:51eef8b09613",
+      "originDate": "2026-12-04",
+      "symbol": "V.US",
+      "state": "UPPER_TAIL_DECISION",
+      "bucket": "EDGE_OBSERVE",
+      "priority": 35,
+      "direction": "OBSERVE",
+      "newPositionAllowed": false,
+      "dataStatus": "FRESH",
+      "stateReason": [
+        "收盘位于上尾决策区 424.365–441.429"
+      ],
+      "blockers": [],
+      "transition": {
+        "comparisonDate": "2026-11-27",
+        "from": "UPPER_TAIL_DECISION",
+        "to": "UPPER_TAIL_DECISION",
+        "changed": false,
+        "reason": "收盘位于上尾决策区 424.365–441.429"
+      },
+      "prevState": "UPPER_TAIL_DECISION",
+      "previousObservationDate": "2026-11-27",
+      "transitionReason": [
+        "收盘位于上尾决策区 424.365–441.429"
+      ],
+      "nextCondition": {
+        "targetState": "BREAKOUT_CANDIDATE",
+        "label": "突破候选",
+        "condition": "收盘越过 443.554；若收盘退回上尾下方则转为拒绝",
+        "distanceAtr": 1.48
+      },
+      "locked": {
+        "lowerBoundary": null,
+        "upperBoundary": null,
+        "atrAtLock": null,
+        "lockedAt": null,
+        "lockedBy": null,
+        "lowerStableSessions": null
+      },
+      "signalBoundary": null,
+      "comparisonStates": {
+        "pct": "UPPER_TAIL_DECISION",
+        "atr": "UPPER_TAIL_DECISION"
+      },
+      "riskFactors": {
+        "mDrawdown": null,
+        "mHv": 1,
+        "mWeekly": 1,
+        "groupAWithoutAccount": 1,
+        "headroomPortfolioPct": null,
+        "headroomClusterPct": null,
+        "headroomLiquidityPct": null,
+        "circuitBreaker": null,
+        "finalRiskPct": null,
+        "bindingConstraint": "ACCOUNT_INPUT_REQUIRED"
+      },
+      "execution": {
+        "alertReference": 430.97,
+        "nextTradableReference": null,
+        "slippagePct": null,
+        "referenceDate": null
+      },
+      "forward": {
+        "sessions": 0,
+        "lastObservedDate": null,
+        "running": {
+          "mfePct": null,
+          "maePct": null,
+          "maxUpPct": null,
+          "maxDownPct": null
+        },
+        "horizons": {
+          "1": null,
+          "3": null,
+          "5": null,
+          "10": null
+        }
+      },
+      "gates": {
+        "eventOrGap": false,
+        "shortQualification": null,
+        "cluster": null
+      },
+      "manualOverride": null
+    },
+    {
+      "id": "0.3.1:52ba29622d20:51eef8b09613:2026-12-04:WMT.US",
+      "epochId": "0.3.1:52ba29622d20:51eef8b09613",
+      "originDate": "2026-12-04",
+      "symbol": "WMT.US",
+      "state": "TREND_ACCEPTED",
+      "bucket": "TREND_ACCEPTED_WATCH",
+      "priority": 68,
+      "direction": "LONG",
+      "newPositionAllowed": false,
+      "dataStatus": "FRESH",
+      "stateReason": [
+        "2/2 个确认收盘留在冻结缓冲线 117.204 外"
+      ],
+      "blockers": [
+        "距旧边界超过 1 ATR，等待回踩或新平衡"
+      ],
+      "transition": {
+        "comparisonDate": "2026-11-27",
+        "from": "TREND_ACCEPTED",
+        "to": "TREND_ACCEPTED",
+        "changed": false,
+        "reason": "2/2 个确认收盘留在冻结缓冲线 117.204 外"
+      },
+      "prevState": "TREND_ACCEPTED",
+      "previousObservationDate": "2026-11-27",
+      "transitionReason": [
+        "2/2 个确认收盘留在冻结缓冲线 117.204 外"
+      ],
+      "nextCondition": {
+        "targetState": "TRAILING_EXIT",
+        "label": "趋势退出线",
+        "condition": "日线收盘跌破 10 日低点 123.27",
+        "distanceAtr": 1.26
+      },
+      "locked": {
+        "lowerBoundary": null,
+        "upperBoundary": null,
+        "atrAtLock": null,
+        "lockedAt": null,
+        "lockedBy": null,
+        "lowerStableSessions": null
+      },
+      "signalBoundary": {
+        "side": "UPPER",
+        "boundary": 116.59,
+        "threshold": 117.204,
+        "atrAtLock": 2.457,
+        "lockedAt": "2026-10-15",
+        "reasonCode": "TREND_PERSISTS"
+      },
+      "comparisonStates": {
+        "pct": "TREND_ACCEPTED",
+        "atr": "TREND_ACCEPTED"
+      },
+      "riskFactors": {
+        "mDrawdown": null,
+        "mHv": 1,
+        "mWeekly": 1,
+        "groupAWithoutAccount": 1,
+        "headroomPortfolioPct": null,
+        "headroomClusterPct": null,
+        "headroomLiquidityPct": null,
+        "circuitBreaker": null,
+        "finalRiskPct": null,
+        "bindingConstraint": "ACCOUNT_INPUT_REQUIRED"
+      },
+      "execution": {
+        "alertReference": 126.76,
+        "nextTradableReference": null,
+        "slippagePct": null,
+        "referenceDate": null
+      },
+      "forward": {
+        "sessions": 0,
+        "lastObservedDate": null,
+        "running": {
+          "mfePct": null,
+          "maePct": null,
+          "maxUpPct": null,
+          "maxDownPct": null
+        },
+        "horizons": {
+          "1": null,
+          "3": null,
+          "5": null,
+          "10": null
+        }
+      },
+      "gates": {
+        "eventOrGap": false,
+        "shortQualification": null,
+        "cluster": null
+      },
+      "manualOverride": null
+    },
+    {
+      "id": "0.3.1:52ba29622d20:51eef8b09613:2026-12-04:XOM.US",
+      "epochId": "0.3.1:52ba29622d20:51eef8b09613",
+      "originDate": "2026-12-04",
+      "symbol": "XOM.US",
+      "state": "LOWER_TAIL_RECLAIMED",
+      "bucket": "TAIL_RECLAIM_WATCH",
+      "priority": 64,
+      "direction": "LONG",
+      "newPositionAllowed": true,
+      "dataStatus": "FRESH",
+      "stateReason": [
+        "盘中触及下尾后，收盘重新站上冻结边界 161.357",
+        "收盘高于开盘"
+      ],
+      "blockers": [],
+      "transition": {
+        "comparisonDate": "2026-11-27",
+        "from": "LOWER_TAIL_FALLING",
+        "to": "LOWER_TAIL_RECLAIMED",
+        "changed": true,
+        "reason": "盘中触及下尾后，收盘重新站上冻结边界 161.357；收盘高于开盘"
+      },
+      "prevState": "LOWER_TAIL_FALLING",
+      "previousObservationDate": "2026-11-27",
+      "transitionReason": [
+        "盘中触及下尾后，收盘重新站上冻结边界 161.357",
+        "收盘高于开盘"
+      ],
+      "nextCondition": {
+        "targetState": "UPPER_TAIL_DECISION",
+        "label": "第一管理区",
+        "condition": "先观察中轴 171.09，再看上尾决策区",
+        "distanceAtr": 2.36
+      },
+      "locked": {
+        "lowerBoundary": null,
+        "upperBoundary": null,
+        "atrAtLock": null,
+        "lockedAt": null,
+        "lockedBy": null,
+        "lowerStableSessions": null
+      },
+      "signalBoundary": {
+        "side": "LOWER",
+        "boundary": 161.357,
+        "structuralLow": 154.868,
+        "atrAtLock": 3.723,
+        "lockedAt": "2026-12-04",
+        "stableSessions": 1,
+        "reasonCode": "STABLE_MAP_RECLAIM"
+      },
+      "comparisonStates": {
+        "pct": "LOWER_TAIL_RECLAIMED",
+        "atr": "RANGE_MIDDLE"
+      },
+      "riskFactors": {
+        "mDrawdown": null,
+        "mHv": 1,
+        "mWeekly": 1,
+        "groupAWithoutAccount": 1,
+        "headroomPortfolioPct": null,
+        "headroomClusterPct": null,
+        "headroomLiquidityPct": null,
+        "circuitBreaker": null,
+        "finalRiskPct": null,
+        "bindingConstraint": "ACCOUNT_INPUT_REQUIRED"
+      },
+      "execution": {
+        "alertReference": 162.3,
+        "nextTradableReference": null,
+        "slippagePct": null,
+        "referenceDate": null
+      },
+      "forward": {
+        "sessions": 0,
+        "lastObservedDate": null,
+        "running": {
+          "mfePct": null,
+          "maePct": null,
+          "maxUpPct": null,
+          "maxDownPct": null
+        },
+        "horizons": {
+          "1": null,
+          "3": null,
+          "5": null,
+          "10": null
+        }
+      },
+      "gates": {
+        "eventOrGap": false,
+        "shortQualification": null,
+        "cluster": null
+      },
+      "manualOverride": null
+    },
     {
       "id": "0.3.1:52ba29622d20:51eef8b09613:2026-11-27:AAPL.US",
       "epochId": "0.3.1:52ba29622d20:51eef8b09613",
@@ -90,23 +2816,41 @@
       },
       "execution": {
         "alertReference": 358.85,
-        "nextTradableReference": null,
-        "slippagePct": null,
-        "referenceDate": null
+        "nextTradableReference": 359.045,
+        "slippagePct": 0.054,
+        "referenceDate": "2026-11-30"
       },
       "forward": {
-        "sessions": 0,
-        "lastObservedDate": null,
+        "sessions": 5,
+        "lastObservedDate": "2026-12-04",
         "running": {
           "mfePct": null,
           "maePct": null,
-          "maxUpPct": null,
-          "maxDownPct": null
+          "maxUpPct": 0.164,
+          "maxDownPct": -4.216
         },
         "horizons": {
-          "1": null,
-          "3": null,
-          "5": null,
+          "1": {
+            "asOf": "2026-11-30",
+            "mfePct": null,
+            "maePct": null,
+            "maxUpPct": 0.164,
+            "maxDownPct": -1.878
+          },
+          "3": {
+            "asOf": "2026-12-02",
+            "mfePct": null,
+            "maePct": null,
+            "maxUpPct": 0.164,
+            "maxDownPct": -2.898
+          },
+          "5": {
+            "asOf": "2026-12-04",
+            "mfePct": null,
+            "maePct": null,
+            "maxUpPct": 0.164,
+            "maxDownPct": -4.216
+          },
           "10": null
         }
       },
@@ -185,23 +2929,41 @@
       },
       "execution": {
         "alertReference": 424.54,
-        "nextTradableReference": null,
-        "slippagePct": null,
-        "referenceDate": null
+        "nextTradableReference": 434.29,
+        "slippagePct": 2.297,
+        "referenceDate": "2026-11-30"
       },
       "forward": {
-        "sessions": 0,
-        "lastObservedDate": null,
+        "sessions": 5,
+        "lastObservedDate": "2026-12-04",
         "running": {
           "mfePct": null,
           "maePct": null,
-          "maxUpPct": null,
-          "maxDownPct": null
+          "maxUpPct": 16.072,
+          "maxDownPct": 0
         },
         "horizons": {
-          "1": null,
-          "3": null,
-          "5": null,
+          "1": {
+            "asOf": "2026-11-30",
+            "mfePct": null,
+            "maePct": null,
+            "maxUpPct": 3.01,
+            "maxDownPct": 0
+          },
+          "3": {
+            "asOf": "2026-12-02",
+            "mfePct": null,
+            "maePct": null,
+            "maxUpPct": 10.623,
+            "maxDownPct": 0
+          },
+          "5": {
+            "asOf": "2026-12-04",
+            "mfePct": null,
+            "maePct": null,
+            "maxUpPct": 16.072,
+            "maxDownPct": 0
+          },
           "10": null
         }
       },
@@ -272,23 +3034,41 @@
       },
       "execution": {
         "alertReference": 254.31,
-        "nextTradableReference": null,
-        "slippagePct": null,
-        "referenceDate": null
+        "nextTradableReference": 256.69,
+        "slippagePct": 0.936,
+        "referenceDate": "2026-11-30"
       },
       "forward": {
-        "sessions": 0,
-        "lastObservedDate": null,
+        "sessions": 5,
+        "lastObservedDate": "2026-12-04",
         "running": {
           "mfePct": null,
           "maePct": null,
-          "maxUpPct": null,
-          "maxDownPct": null
+          "maxUpPct": 4.99,
+          "maxDownPct": -1.258
         },
         "horizons": {
-          "1": null,
-          "3": null,
-          "5": null,
+          "1": {
+            "asOf": "2026-11-30",
+            "mfePct": null,
+            "maePct": null,
+            "maxUpPct": 2.705,
+            "maxDownPct": 0
+          },
+          "3": {
+            "asOf": "2026-12-02",
+            "mfePct": null,
+            "maePct": null,
+            "maxUpPct": 4.99,
+            "maxDownPct": -1.258
+          },
+          "5": {
+            "asOf": "2026-12-04",
+            "mfePct": null,
+            "maePct": null,
+            "maxUpPct": 4.99,
+            "maxDownPct": -1.258
+          },
           "10": null
         }
       },
@@ -367,23 +3147,41 @@
       },
       "execution": {
         "alertReference": 312.34,
-        "nextTradableReference": null,
-        "slippagePct": null,
-        "referenceDate": null
+        "nextTradableReference": 323.03,
+        "slippagePct": 3.423,
+        "referenceDate": "2026-11-30"
       },
       "forward": {
-        "sessions": 0,
-        "lastObservedDate": null,
+        "sessions": 5,
+        "lastObservedDate": "2026-12-04",
         "running": {
           "mfePct": null,
           "maePct": null,
-          "maxUpPct": null,
-          "maxDownPct": null
+          "maxUpPct": 10.796,
+          "maxDownPct": 0
         },
         "horizons": {
-          "1": null,
-          "3": null,
-          "5": null,
+          "1": {
+            "asOf": "2026-11-30",
+            "mfePct": null,
+            "maePct": null,
+            "maxUpPct": 5.595,
+            "maxDownPct": 0
+          },
+          "3": {
+            "asOf": "2026-12-02",
+            "mfePct": null,
+            "maePct": null,
+            "maxUpPct": 10.796,
+            "maxDownPct": 0
+          },
+          "5": {
+            "asOf": "2026-12-04",
+            "mfePct": null,
+            "maePct": null,
+            "maxUpPct": 10.796,
+            "maxDownPct": 0
+          },
           "10": null
         }
       },
@@ -462,23 +3260,41 @@
       },
       "execution": {
         "alertReference": 49.13,
-        "nextTradableReference": null,
-        "slippagePct": null,
-        "referenceDate": null
+        "nextTradableReference": 48.657,
+        "slippagePct": -0.963,
+        "referenceDate": "2026-11-30"
       },
       "forward": {
-        "sessions": 0,
-        "lastObservedDate": null,
+        "sessions": 5,
+        "lastObservedDate": "2026-12-04",
         "running": {
           "mfePct": null,
           "maePct": null,
-          "maxUpPct": null,
-          "maxDownPct": null
+          "maxUpPct": 0,
+          "maxDownPct": -5.557
         },
         "horizons": {
-          "1": null,
-          "3": null,
-          "5": null,
+          "1": {
+            "asOf": "2026-11-30",
+            "mfePct": null,
+            "maePct": null,
+            "maxUpPct": 0,
+            "maxDownPct": -1.852
+          },
+          "3": {
+            "asOf": "2026-12-02",
+            "mfePct": null,
+            "maePct": null,
+            "maxUpPct": 0,
+            "maxDownPct": -1.944
+          },
+          "5": {
+            "asOf": "2026-12-04",
+            "mfePct": null,
+            "maePct": null,
+            "maxUpPct": 0,
+            "maxDownPct": -5.557
+          },
           "10": null
         }
       },
@@ -558,23 +3374,41 @@
       },
       "execution": {
         "alertReference": 1097.81,
-        "nextTradableReference": null,
-        "slippagePct": null,
-        "referenceDate": null
+        "nextTradableReference": 1095.645,
+        "slippagePct": -0.197,
+        "referenceDate": "2026-11-30"
       },
       "forward": {
-        "sessions": 0,
-        "lastObservedDate": null,
+        "sessions": 5,
+        "lastObservedDate": "2026-12-04",
         "running": {
-          "mfePct": null,
-          "maePct": null,
-          "maxUpPct": null,
-          "maxDownPct": null
+          "mfePct": 1.88,
+          "maePct": -2.422,
+          "maxUpPct": 1.88,
+          "maxDownPct": -2.422
         },
         "horizons": {
-          "1": null,
-          "3": null,
-          "5": null,
+          "1": {
+            "asOf": "2026-11-30",
+            "mfePct": 0,
+            "maePct": -1.702,
+            "maxUpPct": 0,
+            "maxDownPct": -1.702
+          },
+          "3": {
+            "asOf": "2026-12-02",
+            "mfePct": 0,
+            "maePct": -2.422,
+            "maxUpPct": 0,
+            "maxDownPct": -2.422
+          },
+          "5": {
+            "asOf": "2026-12-04",
+            "mfePct": 1.88,
+            "maePct": -2.422,
+            "maxUpPct": 1.88,
+            "maxDownPct": -2.422
+          },
           "10": null
         }
       },
@@ -653,23 +3487,41 @@
       },
       "execution": {
         "alertReference": 198.425,
-        "nextTradableReference": null,
-        "slippagePct": null,
-        "referenceDate": null
+        "nextTradableReference": 196.08,
+        "slippagePct": -1.182,
+        "referenceDate": "2026-11-30"
       },
       "forward": {
-        "sessions": 0,
-        "lastObservedDate": null,
+        "sessions": 5,
+        "lastObservedDate": "2026-12-04",
         "running": {
           "mfePct": null,
           "maePct": null,
-          "maxUpPct": null,
-          "maxDownPct": null
+          "maxUpPct": 0,
+          "maxDownPct": -15.394
         },
         "horizons": {
-          "1": null,
-          "3": null,
-          "5": null,
+          "1": {
+            "asOf": "2026-11-30",
+            "mfePct": null,
+            "maePct": null,
+            "maxUpPct": 0,
+            "maxDownPct": -2.462
+          },
+          "3": {
+            "asOf": "2026-12-02",
+            "mfePct": null,
+            "maePct": null,
+            "maxUpPct": 0,
+            "maxDownPct": -4.084
+          },
+          "5": {
+            "asOf": "2026-12-04",
+            "mfePct": null,
+            "maePct": null,
+            "maxUpPct": 0,
+            "maxDownPct": -15.394
+          },
           "10": null
         }
       },
@@ -740,23 +3592,41 @@
       },
       "execution": {
         "alertReference": 212.65,
-        "nextTradableReference": null,
-        "slippagePct": null,
-        "referenceDate": null
+        "nextTradableReference": 214.42,
+        "slippagePct": 0.832,
+        "referenceDate": "2026-11-30"
       },
       "forward": {
-        "sessions": 0,
-        "lastObservedDate": null,
+        "sessions": 5,
+        "lastObservedDate": "2026-12-04",
         "running": {
           "mfePct": null,
           "maePct": null,
-          "maxUpPct": null,
-          "maxDownPct": null
+          "maxUpPct": 2.436,
+          "maxDownPct": -0.893
         },
         "horizons": {
-          "1": null,
-          "3": null,
-          "5": null,
+          "1": {
+            "asOf": "2026-11-30",
+            "mfePct": null,
+            "maePct": null,
+            "maxUpPct": 1.373,
+            "maxDownPct": -0.362
+          },
+          "3": {
+            "asOf": "2026-12-02",
+            "mfePct": null,
+            "maePct": null,
+            "maxUpPct": 2.436,
+            "maxDownPct": -0.362
+          },
+          "5": {
+            "asOf": "2026-12-04",
+            "mfePct": null,
+            "maePct": null,
+            "maxUpPct": 2.436,
+            "maxDownPct": -0.893
+          },
           "10": null
         }
       },
@@ -841,23 +3711,41 @@
       },
       "execution": {
         "alertReference": 507.75,
-        "nextTradableReference": null,
-        "slippagePct": null,
-        "referenceDate": null
+        "nextTradableReference": 509.38,
+        "slippagePct": 0.321,
+        "referenceDate": "2026-11-30"
       },
       "forward": {
-        "sessions": 0,
-        "lastObservedDate": null,
+        "sessions": 5,
+        "lastObservedDate": "2026-12-04",
         "running": {
-          "mfePct": null,
-          "maePct": null,
-          "maxUpPct": null,
-          "maxDownPct": null
+          "mfePct": 1.266,
+          "maePct": -0.242,
+          "maxUpPct": 1.266,
+          "maxDownPct": -0.242
         },
         "horizons": {
-          "1": null,
-          "3": null,
-          "5": null,
+          "1": {
+            "asOf": "2026-11-30",
+            "mfePct": 0.479,
+            "maePct": -0.148,
+            "maxUpPct": 0.479,
+            "maxDownPct": -0.148
+          },
+          "3": {
+            "asOf": "2026-12-02",
+            "mfePct": 1.266,
+            "maePct": -0.225,
+            "maxUpPct": 1.266,
+            "maxDownPct": -0.225
+          },
+          "5": {
+            "asOf": "2026-12-04",
+            "mfePct": 1.266,
+            "maePct": -0.242,
+            "maxUpPct": 1.266,
+            "maxDownPct": -0.242
+          },
           "10": null
         }
       },
@@ -936,23 +3824,41 @@
       },
       "execution": {
         "alertReference": 274.92,
-        "nextTradableReference": null,
-        "slippagePct": null,
-        "referenceDate": null
+        "nextTradableReference": 278.46,
+        "slippagePct": 1.288,
+        "referenceDate": "2026-11-30"
       },
       "forward": {
-        "sessions": 0,
-        "lastObservedDate": null,
+        "sessions": 5,
+        "lastObservedDate": "2026-12-04",
         "running": {
           "mfePct": null,
           "maePct": null,
-          "maxUpPct": null,
-          "maxDownPct": null
+          "maxUpPct": 9.734,
+          "maxDownPct": 0
         },
         "horizons": {
-          "1": null,
-          "3": null,
-          "5": null,
+          "1": {
+            "asOf": "2026-11-30",
+            "mfePct": null,
+            "maePct": null,
+            "maxUpPct": 7.668,
+            "maxDownPct": 0
+          },
+          "3": {
+            "asOf": "2026-12-02",
+            "mfePct": null,
+            "maePct": null,
+            "maxUpPct": 9.734,
+            "maxDownPct": 0
+          },
+          "5": {
+            "asOf": "2026-12-04",
+            "mfePct": null,
+            "maePct": null,
+            "maxUpPct": 9.734,
+            "maxDownPct": 0
+          },
           "10": null
         }
       },
@@ -1031,23 +3937,41 @@
       },
       "execution": {
         "alertReference": 813.2,
-        "nextTradableReference": null,
-        "slippagePct": null,
-        "referenceDate": null
+        "nextTradableReference": 822.588,
+        "slippagePct": 1.154,
+        "referenceDate": "2026-11-30"
       },
       "forward": {
-        "sessions": 0,
-        "lastObservedDate": null,
+        "sessions": 5,
+        "lastObservedDate": "2026-12-04",
         "running": {
           "mfePct": null,
           "maePct": null,
-          "maxUpPct": null,
-          "maxDownPct": null
+          "maxUpPct": 5.657,
+          "maxDownPct": 0
         },
         "horizons": {
-          "1": null,
-          "3": null,
-          "5": null,
+          "1": {
+            "asOf": "2026-11-30",
+            "mfePct": null,
+            "maePct": null,
+            "maxUpPct": 2.129,
+            "maxDownPct": 0
+          },
+          "3": {
+            "asOf": "2026-12-02",
+            "mfePct": null,
+            "maePct": null,
+            "maxUpPct": 5.657,
+            "maxDownPct": 0
+          },
+          "5": {
+            "asOf": "2026-12-04",
+            "mfePct": null,
+            "maePct": null,
+            "maxUpPct": 5.657,
+            "maxDownPct": 0
+          },
           "10": null
         }
       },
@@ -1118,23 +4042,41 @@
       },
       "execution": {
         "alertReference": 362.46,
-        "nextTradableReference": null,
-        "slippagePct": null,
-        "referenceDate": null
+        "nextTradableReference": 359.915,
+        "slippagePct": -0.702,
+        "referenceDate": "2026-11-30"
       },
       "forward": {
-        "sessions": 0,
-        "lastObservedDate": null,
+        "sessions": 5,
+        "lastObservedDate": "2026-12-04",
         "running": {
           "mfePct": null,
           "maePct": null,
-          "maxUpPct": null,
-          "maxDownPct": null
+          "maxUpPct": 0.248,
+          "maxDownPct": -4.613
         },
         "horizons": {
-          "1": null,
-          "3": null,
-          "5": null,
+          "1": {
+            "asOf": "2026-11-30",
+            "mfePct": null,
+            "maePct": null,
+            "maxUpPct": 0,
+            "maxDownPct": -2.615
+          },
+          "3": {
+            "asOf": "2026-12-02",
+            "mfePct": null,
+            "maePct": null,
+            "maxUpPct": 0,
+            "maxDownPct": -4.613
+          },
+          "5": {
+            "asOf": "2026-12-04",
+            "mfePct": null,
+            "maePct": null,
+            "maxUpPct": 0.248,
+            "maxDownPct": -4.613
+          },
           "10": null
         }
       },
@@ -1217,23 +4159,41 @@
       },
       "execution": {
         "alertReference": 273.61,
-        "nextTradableReference": null,
-        "slippagePct": null,
-        "referenceDate": null
+        "nextTradableReference": 274.73,
+        "slippagePct": 0.409,
+        "referenceDate": "2026-11-30"
       },
       "forward": {
-        "sessions": 0,
-        "lastObservedDate": null,
+        "sessions": 5,
+        "lastObservedDate": "2026-12-04",
         "running": {
-          "mfePct": null,
-          "maePct": null,
-          "maxUpPct": null,
-          "maxDownPct": null
+          "mfePct": 1.696,
+          "maePct": -0.486,
+          "maxUpPct": 1.696,
+          "maxDownPct": -0.486
         },
         "horizons": {
-          "1": null,
-          "3": null,
-          "5": null,
+          "1": {
+            "asOf": "2026-11-30",
+            "mfePct": 0.632,
+            "maePct": -0.486,
+            "maxUpPct": 0.632,
+            "maxDownPct": -0.486
+          },
+          "3": {
+            "asOf": "2026-12-02",
+            "mfePct": 1.524,
+            "maePct": -0.486,
+            "maxUpPct": 1.524,
+            "maxDownPct": -0.486
+          },
+          "5": {
+            "asOf": "2026-12-04",
+            "mfePct": 1.696,
+            "maePct": -0.486,
+            "maxUpPct": 1.696,
+            "maxDownPct": -0.486
+          },
           "10": null
         }
       },
@@ -1316,23 +4276,41 @@
       },
       "execution": {
         "alertReference": 323.31,
-        "nextTradableReference": null,
-        "slippagePct": null,
-        "referenceDate": null
+        "nextTradableReference": 325.89,
+        "slippagePct": 0.798,
+        "referenceDate": "2026-11-30"
       },
       "forward": {
-        "sessions": 0,
-        "lastObservedDate": null,
+        "sessions": 5,
+        "lastObservedDate": "2026-12-04",
         "running": {
-          "mfePct": null,
-          "maePct": null,
-          "maxUpPct": null,
-          "maxDownPct": null
+          "mfePct": 2.041,
+          "maePct": -2.106,
+          "maxUpPct": 2.041,
+          "maxDownPct": -2.106
         },
         "horizons": {
-          "1": null,
-          "3": null,
-          "5": null,
+          "1": {
+            "asOf": "2026-11-30",
+            "mfePct": 1.141,
+            "maePct": -0.353,
+            "maxUpPct": 1.141,
+            "maxDownPct": -0.353
+          },
+          "3": {
+            "asOf": "2026-12-02",
+            "mfePct": 2.041,
+            "maePct": -0.353,
+            "maxUpPct": 2.041,
+            "maxDownPct": -0.353
+          },
+          "5": {
+            "asOf": "2026-12-04",
+            "mfePct": 2.041,
+            "maePct": -2.106,
+            "maxUpPct": 2.041,
+            "maxDownPct": -2.106
+          },
           "10": null
         }
       },
@@ -1412,23 +4390,41 @@
       },
       "execution": {
         "alertReference": 1395.14,
-        "nextTradableReference": null,
-        "slippagePct": null,
-        "referenceDate": null
+        "nextTradableReference": 1409.49,
+        "slippagePct": 1.029,
+        "referenceDate": "2026-11-30"
       },
       "forward": {
-        "sessions": 0,
-        "lastObservedDate": null,
+        "sessions": 5,
+        "lastObservedDate": "2026-12-04",
         "running": {
-          "mfePct": null,
-          "maePct": null,
-          "maxUpPct": null,
-          "maxDownPct": null
+          "mfePct": 3,
+          "maePct": -1.606,
+          "maxUpPct": 3,
+          "maxDownPct": -1.606
         },
         "horizons": {
-          "1": null,
-          "3": null,
-          "5": null,
+          "1": {
+            "asOf": "2026-11-30",
+            "mfePct": 1.362,
+            "maePct": -1.208,
+            "maxUpPct": 1.362,
+            "maxDownPct": -1.208
+          },
+          "3": {
+            "asOf": "2026-12-02",
+            "mfePct": 2.033,
+            "maePct": -1.606,
+            "maxUpPct": 2.033,
+            "maxDownPct": -1.606
+          },
+          "5": {
+            "asOf": "2026-12-04",
+            "mfePct": 3,
+            "maePct": -1.606,
+            "maxUpPct": 3,
+            "maxDownPct": -1.606
+          },
           "10": null
         }
       },
@@ -1499,23 +4495,41 @@
       },
       "execution": {
         "alertReference": 667.08,
-        "nextTradableReference": null,
-        "slippagePct": null,
-        "referenceDate": null
+        "nextTradableReference": 667.435,
+        "slippagePct": 0.053,
+        "referenceDate": "2026-11-30"
       },
       "forward": {
-        "sessions": 0,
-        "lastObservedDate": null,
+        "sessions": 5,
+        "lastObservedDate": "2026-12-04",
         "running": {
           "mfePct": null,
           "maePct": null,
-          "maxUpPct": null,
-          "maxDownPct": null
+          "maxUpPct": 1.418,
+          "maxDownPct": -1.488
         },
         "horizons": {
-          "1": null,
-          "3": null,
-          "5": null,
+          "1": {
+            "asOf": "2026-11-30",
+            "mfePct": null,
+            "maePct": null,
+            "maxUpPct": 0.154,
+            "maxDownPct": -1.292
+          },
+          "3": {
+            "asOf": "2026-12-02",
+            "mfePct": null,
+            "maePct": null,
+            "maxUpPct": 1.418,
+            "maxDownPct": -1.292
+          },
+          "5": {
+            "asOf": "2026-12-04",
+            "mfePct": null,
+            "maePct": null,
+            "maxUpPct": 1.418,
+            "maxDownPct": -1.488
+          },
           "10": null
         }
       },
@@ -1586,23 +4600,41 @@
       },
       "execution": {
         "alertReference": 630.02,
-        "nextTradableReference": null,
-        "slippagePct": null,
-        "referenceDate": null
+        "nextTradableReference": 630.83,
+        "slippagePct": 0.129,
+        "referenceDate": "2026-11-30"
       },
       "forward": {
-        "sessions": 0,
-        "lastObservedDate": null,
+        "sessions": 5,
+        "lastObservedDate": "2026-12-04",
         "running": {
           "mfePct": null,
           "maePct": null,
-          "maxUpPct": null,
-          "maxDownPct": null
+          "maxUpPct": 4.084,
+          "maxDownPct": -1.305
         },
         "horizons": {
-          "1": null,
-          "3": null,
-          "5": null,
+          "1": {
+            "asOf": "2026-11-30",
+            "mfePct": null,
+            "maePct": null,
+            "maxUpPct": 1.878,
+            "maxDownPct": -1.305
+          },
+          "3": {
+            "asOf": "2026-12-02",
+            "mfePct": null,
+            "maePct": null,
+            "maxUpPct": 4.084,
+            "maxDownPct": -1.305
+          },
+          "5": {
+            "asOf": "2026-12-04",
+            "mfePct": null,
+            "maePct": null,
+            "maxUpPct": 4.084,
+            "maxDownPct": -1.305
+          },
           "10": null
         }
       },
@@ -1681,23 +4713,41 @@
       },
       "execution": {
         "alertReference": 492.85,
-        "nextTradableReference": null,
-        "slippagePct": null,
-        "referenceDate": null
+        "nextTradableReference": 494,
+        "slippagePct": 0.233,
+        "referenceDate": "2026-11-30"
       },
       "forward": {
-        "sessions": 0,
-        "lastObservedDate": null,
+        "sessions": 5,
+        "lastObservedDate": "2026-12-04",
         "running": {
           "mfePct": null,
           "maePct": null,
-          "maxUpPct": null,
-          "maxDownPct": null
+          "maxUpPct": 0.619,
+          "maxDownPct": -9.48
         },
         "horizons": {
-          "1": null,
-          "3": null,
-          "5": null,
+          "1": {
+            "asOf": "2026-11-30",
+            "mfePct": null,
+            "maePct": null,
+            "maxUpPct": 0.619,
+            "maxDownPct": -1.432
+          },
+          "3": {
+            "asOf": "2026-12-02",
+            "mfePct": null,
+            "maePct": null,
+            "maxUpPct": 0.619,
+            "maxDownPct": -5.029
+          },
+          "5": {
+            "asOf": "2026-12-04",
+            "mfePct": null,
+            "maePct": null,
+            "maxUpPct": 0.619,
+            "maxDownPct": -9.48
+          },
           "10": null
         }
       },
@@ -1776,23 +4826,41 @@
       },
       "execution": {
         "alertReference": 646.95,
-        "nextTradableReference": null,
-        "slippagePct": null,
-        "referenceDate": null
+        "nextTradableReference": 674.745,
+        "slippagePct": 4.296,
+        "referenceDate": "2026-11-30"
       },
       "forward": {
-        "sessions": 0,
-        "lastObservedDate": null,
+        "sessions": 5,
+        "lastObservedDate": "2026-12-04",
         "running": {
           "mfePct": null,
           "maePct": null,
-          "maxUpPct": null,
-          "maxDownPct": null
+          "maxUpPct": 19.762,
+          "maxDownPct": 0
         },
         "horizons": {
-          "1": null,
-          "3": null,
-          "5": null,
+          "1": {
+            "asOf": "2026-11-30",
+            "mfePct": null,
+            "maePct": null,
+            "maxUpPct": 8.741,
+            "maxDownPct": 0
+          },
+          "3": {
+            "asOf": "2026-12-02",
+            "mfePct": null,
+            "maePct": null,
+            "maxUpPct": 17.431,
+            "maxDownPct": 0
+          },
+          "5": {
+            "asOf": "2026-12-04",
+            "mfePct": null,
+            "maePct": null,
+            "maxUpPct": 19.762,
+            "maxDownPct": 0
+          },
           "10": null
         }
       },
@@ -1871,23 +4939,41 @@
       },
       "execution": {
         "alertReference": 60.93,
-        "nextTradableReference": null,
-        "slippagePct": null,
-        "referenceDate": null
+        "nextTradableReference": 60.455,
+        "slippagePct": -0.78,
+        "referenceDate": "2026-11-30"
       },
       "forward": {
-        "sessions": 0,
-        "lastObservedDate": null,
+        "sessions": 5,
+        "lastObservedDate": "2026-12-04",
         "running": {
           "mfePct": null,
           "maePct": null,
-          "maxUpPct": null,
-          "maxDownPct": null
+          "maxUpPct": 1.592,
+          "maxDownPct": -4.924
         },
         "horizons": {
-          "1": null,
-          "3": null,
-          "5": null,
+          "1": {
+            "asOf": "2026-11-30",
+            "mfePct": null,
+            "maePct": null,
+            "maxUpPct": 1.494,
+            "maxDownPct": -1.748
+          },
+          "3": {
+            "asOf": "2026-12-02",
+            "mfePct": null,
+            "maePct": null,
+            "maxUpPct": 1.592,
+            "maxDownPct": -2.101
+          },
+          "5": {
+            "asOf": "2026-12-04",
+            "mfePct": null,
+            "maePct": null,
+            "maxUpPct": 1.592,
+            "maxDownPct": -4.924
+          },
           "10": null
         }
       },
@@ -1970,23 +5056,41 @@
       },
       "execution": {
         "alertReference": 150.49,
-        "nextTradableReference": null,
-        "slippagePct": null,
-        "referenceDate": null
+        "nextTradableReference": 147.084,
+        "slippagePct": -2.263,
+        "referenceDate": "2026-11-30"
       },
       "forward": {
-        "sessions": 0,
-        "lastObservedDate": null,
+        "sessions": 5,
+        "lastObservedDate": "2026-12-04",
         "running": {
-          "mfePct": null,
-          "maePct": null,
-          "maxUpPct": null,
-          "maxDownPct": null
+          "mfePct": 6.136,
+          "maePct": -9.29,
+          "maxUpPct": 6.136,
+          "maxDownPct": -9.29
         },
         "horizons": {
-          "1": null,
-          "3": null,
-          "5": null,
+          "1": {
+            "asOf": "2026-11-30",
+            "mfePct": 1.815,
+            "maePct": -2.558,
+            "maxUpPct": 1.815,
+            "maxDownPct": -2.558
+          },
+          "3": {
+            "asOf": "2026-12-02",
+            "mfePct": 6.136,
+            "maePct": -2.558,
+            "maxUpPct": 6.136,
+            "maxDownPct": -2.558
+          },
+          "5": {
+            "asOf": "2026-12-04",
+            "mfePct": 6.136,
+            "maePct": -9.29,
+            "maxUpPct": 6.136,
+            "maxDownPct": -9.29
+          },
           "10": null
         }
       },
@@ -2065,23 +5169,41 @@
       },
       "execution": {
         "alertReference": 107.41,
-        "nextTradableReference": null,
-        "slippagePct": null,
-        "referenceDate": null
+        "nextTradableReference": 108.23,
+        "slippagePct": 0.763,
+        "referenceDate": "2026-11-30"
       },
       "forward": {
-        "sessions": 0,
-        "lastObservedDate": null,
+        "sessions": 5,
+        "lastObservedDate": "2026-12-04",
         "running": {
           "mfePct": null,
           "maePct": null,
-          "maxUpPct": null,
-          "maxDownPct": null
+          "maxUpPct": 4.636,
+          "maxDownPct": -10.008
         },
         "horizons": {
-          "1": null,
-          "3": null,
-          "5": null,
+          "1": {
+            "asOf": "2026-11-30",
+            "mfePct": null,
+            "maePct": null,
+            "maxUpPct": 4.041,
+            "maxDownPct": 0
+          },
+          "3": {
+            "asOf": "2026-12-02",
+            "mfePct": null,
+            "maePct": null,
+            "maxUpPct": 4.636,
+            "maxDownPct": -2.914
+          },
+          "5": {
+            "asOf": "2026-12-04",
+            "mfePct": null,
+            "maePct": null,
+            "maxUpPct": 4.636,
+            "maxDownPct": -10.008
+          },
           "10": null
         }
       },
@@ -2164,23 +5286,41 @@
       },
       "execution": {
         "alertReference": 650.82,
-        "nextTradableReference": null,
-        "slippagePct": null,
-        "referenceDate": null
+        "nextTradableReference": 655.79,
+        "slippagePct": 0.764,
+        "referenceDate": "2026-11-30"
       },
       "forward": {
-        "sessions": 0,
-        "lastObservedDate": null,
+        "sessions": 5,
+        "lastObservedDate": "2026-12-04",
         "running": {
-          "mfePct": null,
-          "maePct": null,
-          "maxUpPct": null,
-          "maxDownPct": null
+          "mfePct": 3.788,
+          "maePct": 0,
+          "maxUpPct": 3.788,
+          "maxDownPct": 0
         },
         "horizons": {
-          "1": null,
-          "3": null,
-          "5": null,
+          "1": {
+            "asOf": "2026-11-30",
+            "mfePct": 1.681,
+            "maePct": 0,
+            "maxUpPct": 1.681,
+            "maxDownPct": 0
+          },
+          "3": {
+            "asOf": "2026-12-02",
+            "mfePct": 3.102,
+            "maePct": 0,
+            "maxUpPct": 3.102,
+            "maxDownPct": 0
+          },
+          "5": {
+            "asOf": "2026-12-04",
+            "mfePct": 3.788,
+            "maePct": 0,
+            "maxUpPct": 3.788,
+            "maxDownPct": 0
+          },
           "10": null
         }
       },
@@ -2259,23 +5399,41 @@
       },
       "execution": {
         "alertReference": 145.16,
-        "nextTradableReference": null,
-        "slippagePct": null,
-        "referenceDate": null
+        "nextTradableReference": 148.03,
+        "slippagePct": 1.977,
+        "referenceDate": "2026-11-30"
       },
       "forward": {
-        "sessions": 0,
-        "lastObservedDate": null,
+        "sessions": 5,
+        "lastObservedDate": "2026-12-04",
         "running": {
           "mfePct": null,
           "maePct": null,
-          "maxUpPct": null,
-          "maxDownPct": null
+          "maxUpPct": 5.745,
+          "maxDownPct": -0.103
         },
         "horizons": {
-          "1": null,
-          "3": null,
-          "5": null,
+          "1": {
+            "asOf": "2026-11-30",
+            "mfePct": null,
+            "maePct": null,
+            "maxUpPct": 2.859,
+            "maxDownPct": 0
+          },
+          "3": {
+            "asOf": "2026-12-02",
+            "mfePct": null,
+            "maePct": null,
+            "maxUpPct": 5.001,
+            "maxDownPct": 0
+          },
+          "5": {
+            "asOf": "2026-12-04",
+            "mfePct": null,
+            "maePct": null,
+            "maxUpPct": 5.745,
+            "maxDownPct": -0.103
+          },
           "10": null
         }
       },
@@ -2358,23 +5516,41 @@
       },
       "execution": {
         "alertReference": 728.68,
-        "nextTradableReference": null,
-        "slippagePct": null,
-        "referenceDate": null
+        "nextTradableReference": 731.83,
+        "slippagePct": 0.432,
+        "referenceDate": "2026-11-30"
       },
       "forward": {
-        "sessions": 0,
-        "lastObservedDate": null,
+        "sessions": 5,
+        "lastObservedDate": "2026-12-04",
         "running": {
-          "mfePct": null,
-          "maePct": null,
-          "maxUpPct": null,
-          "maxDownPct": null
+          "mfePct": 1.735,
+          "maePct": -0.414,
+          "maxUpPct": 1.735,
+          "maxDownPct": -0.414
         },
         "horizons": {
-          "1": null,
-          "3": null,
-          "5": null,
+          "1": {
+            "asOf": "2026-11-30",
+            "mfePct": 0.969,
+            "maePct": 0,
+            "maxUpPct": 0.969,
+            "maxDownPct": 0
+          },
+          "3": {
+            "asOf": "2026-12-02",
+            "mfePct": 1.735,
+            "maePct": 0,
+            "maxUpPct": 1.735,
+            "maxDownPct": 0
+          },
+          "5": {
+            "asOf": "2026-12-04",
+            "mfePct": 1.735,
+            "maePct": -0.414,
+            "maxUpPct": 1.735,
+            "maxDownPct": -0.414
+          },
           "10": null
         }
       },
@@ -2459,23 +5635,41 @@
       },
       "execution": {
         "alertReference": 400,
-        "nextTradableReference": null,
-        "slippagePct": null,
-        "referenceDate": null
+        "nextTradableReference": 415.02,
+        "slippagePct": 3.755,
+        "referenceDate": "2026-11-30"
       },
       "forward": {
-        "sessions": 0,
-        "lastObservedDate": null,
+        "sessions": 5,
+        "lastObservedDate": "2026-12-04",
         "running": {
-          "mfePct": null,
-          "maePct": null,
-          "maxUpPct": null,
-          "maxDownPct": null
+          "mfePct": 7.624,
+          "maePct": 0,
+          "maxUpPct": 7.624,
+          "maxDownPct": 0
         },
         "horizons": {
-          "1": null,
-          "3": null,
-          "5": null,
+          "1": {
+            "asOf": "2026-11-30",
+            "mfePct": 4.25,
+            "maePct": 0,
+            "maxUpPct": 4.25,
+            "maxDownPct": 0
+          },
+          "3": {
+            "asOf": "2026-12-02",
+            "mfePct": 6.965,
+            "maePct": 0,
+            "maxUpPct": 6.965,
+            "maxDownPct": 0
+          },
+          "5": {
+            "asOf": "2026-12-04",
+            "mfePct": 7.624,
+            "maePct": 0,
+            "maxUpPct": 7.624,
+            "maxDownPct": 0
+          },
           "10": null
         }
       },
@@ -2554,23 +5748,41 @@
       },
       "execution": {
         "alertReference": 352.2,
-        "nextTradableReference": null,
-        "slippagePct": null,
-        "referenceDate": null
+        "nextTradableReference": 352.65,
+        "slippagePct": 0.128,
+        "referenceDate": "2026-11-30"
       },
       "forward": {
-        "sessions": 0,
-        "lastObservedDate": null,
+        "sessions": 5,
+        "lastObservedDate": "2026-12-04",
         "running": {
           "mfePct": null,
           "maePct": null,
-          "maxUpPct": null,
-          "maxDownPct": null
+          "maxUpPct": 5.29,
+          "maxDownPct": -1.448
         },
         "horizons": {
-          "1": null,
-          "3": null,
-          "5": null,
+          "1": {
+            "asOf": "2026-11-30",
+            "mfePct": null,
+            "maePct": null,
+            "maxUpPct": 0.86,
+            "maxDownPct": -0.553
+          },
+          "3": {
+            "asOf": "2026-12-02",
+            "mfePct": null,
+            "maePct": null,
+            "maxUpPct": 2.413,
+            "maxDownPct": -1.448
+          },
+          "5": {
+            "asOf": "2026-12-04",
+            "mfePct": null,
+            "maePct": null,
+            "maxUpPct": 5.29,
+            "maxDownPct": -1.448
+          },
           "10": null
         }
       },
@@ -2641,23 +5853,41 @@
       },
       "execution": {
         "alertReference": 430,
-        "nextTradableReference": null,
-        "slippagePct": null,
-        "referenceDate": null
+        "nextTradableReference": 431,
+        "slippagePct": 0.233,
+        "referenceDate": "2026-11-30"
       },
       "forward": {
-        "sessions": 0,
-        "lastObservedDate": null,
+        "sessions": 5,
+        "lastObservedDate": "2026-12-04",
         "running": {
           "mfePct": null,
           "maePct": null,
-          "maxUpPct": null,
-          "maxDownPct": null
+          "maxUpPct": 1.484,
+          "maxDownPct": -1.542
         },
         "horizons": {
-          "1": null,
-          "3": null,
-          "5": null,
+          "1": {
+            "asOf": "2026-11-30",
+            "mfePct": null,
+            "maePct": null,
+            "maxUpPct": 0.233,
+            "maxDownPct": -0.974
+          },
+          "3": {
+            "asOf": "2026-12-02",
+            "mfePct": null,
+            "maePct": null,
+            "maxUpPct": 0.877,
+            "maxDownPct": -1.319
+          },
+          "5": {
+            "asOf": "2026-12-04",
+            "mfePct": null,
+            "maePct": null,
+            "maxUpPct": 1.484,
+            "maxDownPct": -1.542
+          },
           "10": null
         }
       },
@@ -2737,23 +5967,41 @@
       },
       "execution": {
         "alertReference": 133.15,
-        "nextTradableReference": null,
-        "slippagePct": null,
-        "referenceDate": null
+        "nextTradableReference": 132.97,
+        "slippagePct": -0.135,
+        "referenceDate": "2026-11-30"
       },
       "forward": {
-        "sessions": 0,
-        "lastObservedDate": null,
+        "sessions": 5,
+        "lastObservedDate": "2026-12-04",
         "running": {
-          "mfePct": null,
-          "maePct": null,
-          "maxUpPct": null,
-          "maxDownPct": null
+          "mfePct": 0,
+          "maePct": -6.083,
+          "maxUpPct": 0,
+          "maxDownPct": -6.083
         },
         "horizons": {
-          "1": null,
-          "3": null,
-          "5": null,
+          "1": {
+            "asOf": "2026-11-30",
+            "mfePct": 0,
+            "maePct": -3.305,
+            "maxUpPct": 0,
+            "maxDownPct": -3.305
+          },
+          "3": {
+            "asOf": "2026-12-02",
+            "mfePct": 0,
+            "maePct": -5.107,
+            "maxUpPct": 0,
+            "maxDownPct": -5.107
+          },
+          "5": {
+            "asOf": "2026-12-04",
+            "mfePct": 0,
+            "maePct": -6.083,
+            "maxUpPct": 0,
+            "maxDownPct": -6.083
+          },
           "10": null
         }
       },
@@ -2832,23 +6080,41 @@
       },
       "execution": {
         "alertReference": 160.421,
-        "nextTradableReference": null,
-        "slippagePct": null,
-        "referenceDate": null
+        "nextTradableReference": 162.14,
+        "slippagePct": 1.072,
+        "referenceDate": "2026-11-30"
       },
       "forward": {
-        "sessions": 0,
-        "lastObservedDate": null,
+        "sessions": 5,
+        "lastObservedDate": "2026-12-04",
         "running": {
           "mfePct": null,
           "maePct": null,
-          "maxUpPct": null,
-          "maxDownPct": null
+          "maxUpPct": 3.496,
+          "maxDownPct": 0
         },
         "horizons": {
-          "1": null,
-          "3": null,
-          "5": null,
+          "1": {
+            "asOf": "2026-11-30",
+            "mfePct": null,
+            "maePct": null,
+            "maxUpPct": 1.944,
+            "maxDownPct": 0
+          },
+          "3": {
+            "asOf": "2026-12-02",
+            "mfePct": null,
+            "maePct": null,
+            "maxUpPct": 3.496,
+            "maxDownPct": 0
+          },
+          "5": {
+            "asOf": "2026-12-04",
+            "mfePct": null,
+            "maePct": null,
+            "maxUpPct": 3.496,
+            "maxDownPct": 0
+          },
           "10": null
         }
       },
@@ -2926,8 +6192,8 @@
         "referenceDate": "2026-11-23"
       },
       "forward": {
-        "sessions": 4,
-        "lastObservedDate": "2026-11-27",
+        "sessions": 9,
+        "lastObservedDate": "2026-12-04",
         "running": {
           "mfePct": 0,
           "maePct": -4.945,
@@ -2949,7 +6215,13 @@
             "maxUpPct": 4.142,
             "maxDownPct": 0
           },
-          "5": null,
+          "5": {
+            "asOf": "2026-11-30",
+            "mfePct": 0,
+            "maePct": -4.945,
+            "maxUpPct": 4.945,
+            "maxDownPct": 0
+          },
           "10": null
         }
       },
@@ -3033,12 +6305,12 @@
         "referenceDate": "2026-11-23"
       },
       "forward": {
-        "sessions": 4,
-        "lastObservedDate": "2026-11-27",
+        "sessions": 9,
+        "lastObservedDate": "2026-12-04",
         "running": {
           "mfePct": null,
           "maePct": null,
-          "maxUpPct": 12.573,
+          "maxUpPct": 16.113,
           "maxDownPct": -12.722
         },
         "horizons": {
@@ -3056,7 +6328,13 @@
             "maxUpPct": 12.573,
             "maxDownPct": -12.722
           },
-          "5": null,
+          "5": {
+            "asOf": "2026-11-30",
+            "mfePct": null,
+            "maePct": null,
+            "maxUpPct": 12.573,
+            "maxDownPct": -12.722
+          },
           "10": null
         }
       },
@@ -3132,12 +6410,12 @@
         "referenceDate": "2026-11-23"
       },
       "forward": {
-        "sessions": 4,
-        "lastObservedDate": "2026-11-27",
+        "sessions": 9,
+        "lastObservedDate": "2026-12-04",
         "running": {
           "mfePct": null,
           "maePct": null,
-          "maxUpPct": 6.345,
+          "maxUpPct": 8.176,
           "maxDownPct": -4.4
         },
         "horizons": {
@@ -3155,7 +6433,13 @@
             "maxUpPct": 6.345,
             "maxDownPct": -4.4
           },
-          "5": null,
+          "5": {
+            "asOf": "2026-11-30",
+            "mfePct": null,
+            "maePct": null,
+            "maxUpPct": 6.345,
+            "maxDownPct": -4.4
+          },
           "10": null
         }
       },
@@ -3239,12 +6523,12 @@
         "referenceDate": "2026-11-23"
       },
       "forward": {
-        "sessions": 4,
-        "lastObservedDate": "2026-11-27",
+        "sessions": 9,
+        "lastObservedDate": "2026-12-04",
         "running": {
           "mfePct": null,
           "maePct": null,
-          "maxUpPct": 6.587,
+          "maxUpPct": 13.682,
           "maxDownPct": -8.676
         },
         "horizons": {
@@ -3262,7 +6546,13 @@
             "maxUpPct": 6.587,
             "maxDownPct": -8.676
           },
-          "5": null,
+          "5": {
+            "asOf": "2026-11-30",
+            "mfePct": null,
+            "maePct": null,
+            "maxUpPct": 8.346,
+            "maxDownPct": -8.676
+          },
           "10": null
         }
       },
@@ -3346,13 +6636,13 @@
         "referenceDate": "2026-11-23"
       },
       "forward": {
-        "sessions": 4,
-        "lastObservedDate": "2026-11-27",
+        "sessions": 9,
+        "lastObservedDate": "2026-12-04",
         "running": {
           "mfePct": null,
           "maePct": null,
           "maxUpPct": 4.9,
-          "maxDownPct": -0.213
+          "maxDownPct": -1.361
         },
         "horizons": {
           "1": {
@@ -3369,7 +6659,13 @@
             "maxUpPct": 3.933,
             "maxDownPct": -0.213
           },
-          "5": null,
+          "5": {
+            "asOf": "2026-11-30",
+            "mfePct": null,
+            "maePct": null,
+            "maxUpPct": 4.9,
+            "maxDownPct": -0.213
+          },
           "10": null
         }
       },
@@ -3454,12 +6750,12 @@
         "referenceDate": "2026-11-23"
       },
       "forward": {
-        "sessions": 4,
-        "lastObservedDate": "2026-11-27",
+        "sessions": 9,
+        "lastObservedDate": "2026-12-04",
         "running": {
-          "mfePct": 0,
+          "mfePct": 1.479,
           "maePct": -4.24,
-          "maxUpPct": 0,
+          "maxUpPct": 1.479,
           "maxDownPct": -4.24
         },
         "horizons": {
@@ -3477,7 +6773,13 @@
             "maxUpPct": 0,
             "maxDownPct": -4.24
           },
-          "5": null,
+          "5": {
+            "asOf": "2026-11-30",
+            "mfePct": 0,
+            "maePct": -4.24,
+            "maxUpPct": 0,
+            "maxDownPct": -4.24
+          },
           "10": null
         }
       },
@@ -3561,13 +6863,13 @@
         "referenceDate": "2026-11-23"
       },
       "forward": {
-        "sessions": 4,
-        "lastObservedDate": "2026-11-27",
+        "sessions": 9,
+        "lastObservedDate": "2026-12-04",
         "running": {
           "mfePct": null,
           "maePct": null,
           "maxUpPct": 10.921,
-          "maxDownPct": 0
+          "maxDownPct": -7.053
         },
         "horizons": {
           "1": {
@@ -3584,7 +6886,13 @@
             "maxUpPct": 10.525,
             "maxDownPct": 0
           },
-          "5": null,
+          "5": {
+            "asOf": "2026-11-30",
+            "mfePct": null,
+            "maePct": null,
+            "maxUpPct": 10.921,
+            "maxDownPct": 0
+          },
           "10": null
         }
       },
@@ -3660,12 +6968,12 @@
         "referenceDate": "2026-11-23"
       },
       "forward": {
-        "sessions": 4,
-        "lastObservedDate": "2026-11-27",
+        "sessions": 9,
+        "lastObservedDate": "2026-12-04",
         "running": {
           "mfePct": null,
           "maePct": null,
-          "maxUpPct": 3.143,
+          "maxUpPct": 4.54,
           "maxDownPct": -1.454
         },
         "horizons": {
@@ -3683,7 +6991,13 @@
             "maxUpPct": 1.704,
             "maxDownPct": -1.454
           },
-          "5": null,
+          "5": {
+            "asOf": "2026-11-30",
+            "mfePct": null,
+            "maePct": null,
+            "maxUpPct": 3.455,
+            "maxDownPct": -1.454
+          },
           "10": null
         }
       },
@@ -3767,12 +7081,12 @@
         "referenceDate": "2026-11-23"
       },
       "forward": {
-        "sessions": 4,
-        "lastObservedDate": "2026-11-27",
+        "sessions": 9,
+        "lastObservedDate": "2026-12-04",
         "running": {
           "mfePct": null,
           "maePct": null,
-          "maxUpPct": 5.556,
+          "maxUpPct": 6.88,
           "maxDownPct": 0
         },
         "horizons": {
@@ -3790,7 +7104,13 @@
             "maxUpPct": 4.637,
             "maxDownPct": 0
           },
-          "5": null,
+          "5": {
+            "asOf": "2026-11-30",
+            "mfePct": null,
+            "maePct": null,
+            "maxUpPct": 6.049,
+            "maxDownPct": 0
+          },
           "10": null
         }
       },
@@ -3874,12 +7194,12 @@
         "referenceDate": "2026-11-23"
       },
       "forward": {
-        "sessions": 4,
-        "lastObservedDate": "2026-11-27",
+        "sessions": 9,
+        "lastObservedDate": "2026-12-04",
         "running": {
           "mfePct": null,
           "maePct": null,
-          "maxUpPct": 7.48,
+          "maxUpPct": 13.717,
           "maxDownPct": -0.965
         },
         "horizons": {
@@ -3897,7 +7217,13 @@
             "maxUpPct": 7.48,
             "maxDownPct": -0.965
           },
-          "5": null,
+          "5": {
+            "asOf": "2026-11-30",
+            "mfePct": null,
+            "maePct": null,
+            "maxUpPct": 11.576,
+            "maxDownPct": -0.965
+          },
           "10": null
         }
       },
@@ -3981,12 +7307,12 @@
         "referenceDate": "2026-11-23"
       },
       "forward": {
-        "sessions": 4,
-        "lastObservedDate": "2026-11-27",
+        "sessions": 9,
+        "lastObservedDate": "2026-12-04",
         "running": {
           "mfePct": null,
           "maePct": null,
-          "maxUpPct": 5.546,
+          "maxUpPct": 8.665,
           "maxDownPct": -2.27
         },
         "horizons": {
@@ -4004,7 +7330,13 @@
             "maxUpPct": 5.546,
             "maxDownPct": -2.27
           },
-          "5": null,
+          "5": {
+            "asOf": "2026-11-30",
+            "mfePct": null,
+            "maePct": null,
+            "maxUpPct": 5.546,
+            "maxDownPct": -2.27
+          },
           "10": null
         }
       },
@@ -4082,8 +7414,8 @@
         "referenceDate": "2026-11-23"
       },
       "forward": {
-        "sessions": 4,
-        "lastObservedDate": "2026-11-27",
+        "sessions": 9,
+        "lastObservedDate": "2026-12-04",
         "running": {
           "mfePct": 0,
           "maePct": -7.259,
@@ -4105,7 +7437,13 @@
             "maxUpPct": 7.259,
             "maxDownPct": 0
           },
-          "5": null,
+          "5": {
+            "asOf": "2026-11-30",
+            "mfePct": 0,
+            "maePct": -7.259,
+            "maxUpPct": 7.259,
+            "maxDownPct": 0
+          },
           "10": null
         }
       },
@@ -4189,12 +7527,12 @@
         "referenceDate": "2026-11-23"
       },
       "forward": {
-        "sessions": 4,
-        "lastObservedDate": "2026-11-27",
+        "sessions": 9,
+        "lastObservedDate": "2026-12-04",
         "running": {
           "mfePct": null,
           "maePct": null,
-          "maxUpPct": 6.746,
+          "maxUpPct": 8.433,
           "maxDownPct": 0
         },
         "horizons": {
@@ -4212,7 +7550,13 @@
             "maxUpPct": 5.128,
             "maxDownPct": 0
           },
-          "5": null,
+          "5": {
+            "asOf": "2026-11-30",
+            "mfePct": null,
+            "maePct": null,
+            "maxUpPct": 7.299,
+            "maxDownPct": 0
+          },
           "10": null
         }
       },
@@ -4296,12 +7640,12 @@
         "referenceDate": "2026-11-23"
       },
       "forward": {
-        "sessions": 4,
-        "lastObservedDate": "2026-11-27",
+        "sessions": 9,
+        "lastObservedDate": "2026-12-04",
         "running": {
           "mfePct": null,
           "maePct": null,
-          "maxUpPct": 4.657,
+          "maxUpPct": 6.241,
           "maxDownPct": -0.335
         },
         "horizons": {
@@ -4319,7 +7663,13 @@
             "maxUpPct": 3.569,
             "maxDownPct": -0.335
           },
-          "5": null,
+          "5": {
+            "asOf": "2026-11-30",
+            "mfePct": null,
+            "maePct": null,
+            "maxUpPct": 5.304,
+            "maxDownPct": -0.335
+          },
           "10": null
         }
       },
@@ -4402,12 +7752,12 @@
         "referenceDate": "2026-11-23"
       },
       "forward": {
-        "sessions": 4,
-        "lastObservedDate": "2026-11-27",
+        "sessions": 9,
+        "lastObservedDate": "2026-12-04",
         "running": {
-          "mfePct": 5.04,
+          "mfePct": 6.672,
           "maePct": -0.231,
-          "maxUpPct": 5.04,
+          "maxUpPct": 6.672,
           "maxDownPct": -0.231
         },
         "horizons": {
@@ -4425,7 +7775,13 @@
             "maxUpPct": 5.04,
             "maxDownPct": -0.231
           },
-          "5": null,
+          "5": {
+            "asOf": "2026-11-30",
+            "mfePct": 5.04,
+            "maePct": -0.231,
+            "maxUpPct": 5.04,
+            "maxDownPct": -0.231
+          },
           "10": null
         }
       },
@@ -4501,12 +7857,12 @@
         "referenceDate": "2026-11-23"
       },
       "forward": {
-        "sessions": 4,
-        "lastObservedDate": "2026-11-27",
+        "sessions": 9,
+        "lastObservedDate": "2026-12-04",
         "running": {
           "mfePct": null,
           "maePct": null,
-          "maxUpPct": 6.981,
+          "maxUpPct": 8.144,
           "maxDownPct": 0
         },
         "horizons": {
@@ -4524,7 +7880,13 @@
             "maxUpPct": 5.991,
             "maxDownPct": 0
           },
-          "5": null,
+          "5": {
+            "asOf": "2026-11-30",
+            "mfePct": null,
+            "maePct": null,
+            "maxUpPct": 6.981,
+            "maxDownPct": 0
+          },
           "10": null
         }
       },
@@ -4608,12 +7970,12 @@
         "referenceDate": "2026-11-23"
       },
       "forward": {
-        "sessions": 4,
-        "lastObservedDate": "2026-11-27",
+        "sessions": 9,
+        "lastObservedDate": "2026-12-04",
         "running": {
           "mfePct": null,
           "maePct": null,
-          "maxUpPct": 13.512,
+          "maxUpPct": 16.923,
           "maxDownPct": 0
         },
         "horizons": {
@@ -4631,7 +7993,13 @@
             "maxUpPct": 8.954,
             "maxDownPct": 0
           },
-          "5": null,
+          "5": {
+            "asOf": "2026-11-30",
+            "mfePct": null,
+            "maePct": null,
+            "maxUpPct": 14.444,
+            "maxDownPct": 0
+          },
           "10": null
         }
       },
@@ -4715,13 +8083,13 @@
         "referenceDate": "2026-11-23"
       },
       "forward": {
-        "sessions": 4,
-        "lastObservedDate": "2026-11-27",
+        "sessions": 9,
+        "lastObservedDate": "2026-12-04",
         "running": {
           "mfePct": null,
           "maePct": null,
           "maxUpPct": 5.083,
-          "maxDownPct": -1.472
+          "maxDownPct": -7.923
         },
         "horizons": {
           "1": {
@@ -4738,7 +8106,13 @@
             "maxUpPct": 5.083,
             "maxDownPct": -1.472
           },
-          "5": null,
+          "5": {
+            "asOf": "2026-11-30",
+            "mfePct": null,
+            "maePct": null,
+            "maxUpPct": 5.083,
+            "maxDownPct": -1.472
+          },
           "10": null
         }
       },
@@ -4824,12 +8198,12 @@
         "referenceDate": "2026-11-23"
       },
       "forward": {
-        "sessions": 4,
-        "lastObservedDate": "2026-11-27",
+        "sessions": 9,
+        "lastObservedDate": "2026-12-04",
         "running": {
           "mfePct": 7.801,
-          "maePct": -21.224,
-          "maxUpPct": 21.224,
+          "maePct": -30.326,
+          "maxUpPct": 30.326,
           "maxDownPct": -7.801
         },
         "horizons": {
@@ -4847,7 +8221,13 @@
             "maxUpPct": 21.224,
             "maxDownPct": -7.801
           },
-          "5": null,
+          "5": {
+            "asOf": "2026-11-30",
+            "mfePct": 7.801,
+            "maePct": -21.224,
+            "maxUpPct": 21.224,
+            "maxDownPct": -7.801
+          },
           "10": null
         }
       },
@@ -4931,12 +8311,12 @@
         "referenceDate": "2026-11-23"
       },
       "forward": {
-        "sessions": 4,
-        "lastObservedDate": "2026-11-27",
+        "sessions": 9,
+        "lastObservedDate": "2026-12-04",
         "running": {
           "mfePct": null,
           "maePct": null,
-          "maxUpPct": 7.545,
+          "maxUpPct": 9.113,
           "maxDownPct": 0
         },
         "horizons": {
@@ -4954,7 +8334,13 @@
             "maxUpPct": 5.271,
             "maxDownPct": 0
           },
-          "5": null,
+          "5": {
+            "asOf": "2026-11-30",
+            "mfePct": null,
+            "maePct": null,
+            "maxUpPct": 9.008,
+            "maxDownPct": 0
+          },
           "10": null
         }
       },
@@ -5038,8 +8424,8 @@
         "referenceDate": "2026-11-23"
       },
       "forward": {
-        "sessions": 4,
-        "lastObservedDate": "2026-11-27",
+        "sessions": 9,
+        "lastObservedDate": "2026-12-04",
         "running": {
           "mfePct": null,
           "maePct": null,
@@ -5061,7 +8447,13 @@
             "maxUpPct": 36.621,
             "maxDownPct": 0
           },
-          "5": null,
+          "5": {
+            "asOf": "2026-11-30",
+            "mfePct": null,
+            "maePct": null,
+            "maxUpPct": 36.621,
+            "maxDownPct": 0
+          },
           "10": null
         }
       },
@@ -5145,13 +8537,13 @@
         "referenceDate": "2026-11-23"
       },
       "forward": {
-        "sessions": 4,
-        "lastObservedDate": "2026-11-27",
+        "sessions": 9,
+        "lastObservedDate": "2026-12-04",
         "running": {
           "mfePct": null,
           "maePct": null,
           "maxUpPct": 17.304,
-          "maxDownPct": -1.828
+          "maxDownPct": -4.477
         },
         "horizons": {
           "1": {
@@ -5168,7 +8560,13 @@
             "maxUpPct": 17.304,
             "maxDownPct": -1.828
           },
-          "5": null,
+          "5": {
+            "asOf": "2026-11-30",
+            "mfePct": null,
+            "maePct": null,
+            "maxUpPct": 17.304,
+            "maxDownPct": -1.828
+          },
           "10": null
         }
       },
@@ -5252,12 +8650,12 @@
         "referenceDate": "2026-11-23"
       },
       "forward": {
-        "sessions": 4,
-        "lastObservedDate": "2026-11-27",
+        "sessions": 9,
+        "lastObservedDate": "2026-12-04",
         "running": {
           "mfePct": null,
           "maePct": null,
-          "maxUpPct": 8.066,
+          "maxUpPct": 11.015,
           "maxDownPct": -0.117
         },
         "horizons": {
@@ -5275,7 +8673,13 @@
             "maxUpPct": 8.066,
             "maxDownPct": -0.117
           },
-          "5": null,
+          "5": {
+            "asOf": "2026-11-30",
+            "mfePct": null,
+            "maePct": null,
+            "maxUpPct": 8.762,
+            "maxDownPct": -0.117
+          },
           "10": null
         }
       },
@@ -5359,12 +8763,12 @@
         "referenceDate": "2026-11-23"
       },
       "forward": {
-        "sessions": 4,
-        "lastObservedDate": "2026-11-27",
+        "sessions": 9,
+        "lastObservedDate": "2026-12-04",
         "running": {
           "mfePct": null,
           "maePct": null,
-          "maxUpPct": 9.465,
+          "maxUpPct": 12.627,
           "maxDownPct": -0.543
         },
         "horizons": {
@@ -5382,7 +8786,13 @@
             "maxUpPct": 9.465,
             "maxDownPct": -0.543
           },
-          "5": null,
+          "5": {
+            "asOf": "2026-11-30",
+            "mfePct": null,
+            "maePct": null,
+            "maxUpPct": 9.553,
+            "maxDownPct": -0.543
+          },
           "10": null
         }
       },
@@ -5466,12 +8876,12 @@
         "referenceDate": "2026-11-23"
       },
       "forward": {
-        "sessions": 4,
-        "lastObservedDate": "2026-11-27",
+        "sessions": 9,
+        "lastObservedDate": "2026-12-04",
         "running": {
           "mfePct": null,
           "maePct": null,
-          "maxUpPct": 5.703,
+          "maxUpPct": 7.467,
           "maxDownPct": 0
         },
         "horizons": {
@@ -5489,7 +8899,13 @@
             "maxUpPct": 5.533,
             "maxDownPct": 0
           },
-          "5": null,
+          "5": {
+            "asOf": "2026-11-30",
+            "mfePct": null,
+            "maePct": null,
+            "maxUpPct": 6.658,
+            "maxDownPct": 0
+          },
           "10": null
         }
       },
@@ -5573,12 +8989,12 @@
         "referenceDate": "2026-11-23"
       },
       "forward": {
-        "sessions": 4,
-        "lastObservedDate": "2026-11-27",
+        "sessions": 9,
+        "lastObservedDate": "2026-12-04",
         "running": {
           "mfePct": null,
           "maePct": null,
-          "maxUpPct": 16.008,
+          "maxUpPct": 24.485,
           "maxDownPct": 0
         },
         "horizons": {
@@ -5596,7 +9012,13 @@
             "maxUpPct": 13.883,
             "maxDownPct": 0
           },
-          "5": null,
+          "5": {
+            "asOf": "2026-11-30",
+            "mfePct": null,
+            "maePct": null,
+            "maxUpPct": 20.583,
+            "maxDownPct": 0
+          },
           "10": null
         }
       },
@@ -5680,12 +9102,12 @@
         "referenceDate": "2026-11-23"
       },
       "forward": {
-        "sessions": 4,
-        "lastObservedDate": "2026-11-27",
+        "sessions": 9,
+        "lastObservedDate": "2026-12-04",
         "running": {
           "mfePct": null,
           "maePct": null,
-          "maxUpPct": 4.034,
+          "maxUpPct": 9.116,
           "maxDownPct": -6.097
         },
         "horizons": {
@@ -5703,7 +9125,13 @@
             "maxUpPct": 2.41,
             "maxDownPct": -6.097
           },
-          "5": null,
+          "5": {
+            "asOf": "2026-11-30",
+            "mfePct": null,
+            "maePct": null,
+            "maxUpPct": 4.526,
+            "maxDownPct": -6.097
+          },
           "10": null
         }
       },
@@ -5779,12 +9207,12 @@
         "referenceDate": "2026-11-23"
       },
       "forward": {
-        "sessions": 4,
-        "lastObservedDate": "2026-11-27",
+        "sessions": 9,
+        "lastObservedDate": "2026-12-04",
         "running": {
           "mfePct": null,
           "maePct": null,
-          "maxUpPct": 7.497,
+          "maxUpPct": 8.587,
           "maxDownPct": 0
         },
         "horizons": {
@@ -5802,7 +9230,13 @@
             "maxUpPct": 6.171,
             "maxDownPct": 0
           },
-          "5": null,
+          "5": {
+            "asOf": "2026-11-30",
+            "mfePct": null,
+            "maePct": null,
+            "maxUpPct": 7.497,
+            "maxDownPct": 0
+          },
           "10": null
         }
       },
@@ -5887,13 +9321,13 @@
         "referenceDate": "2026-11-23"
       },
       "forward": {
-        "sessions": 4,
-        "lastObservedDate": "2026-11-27",
+        "sessions": 9,
+        "lastObservedDate": "2026-12-04",
         "running": {
           "mfePct": 4.095,
-          "maePct": -1.65,
+          "maePct": -2.267,
           "maxUpPct": 4.095,
-          "maxDownPct": -1.65
+          "maxDownPct": -2.267
         },
         "horizons": {
           "1": {
@@ -5910,7 +9344,13 @@
             "maxUpPct": 4.095,
             "maxDownPct": -1.65
           },
-          "5": null,
+          "5": {
+            "asOf": "2026-11-30",
+            "mfePct": 4.095,
+            "maePct": -1.65,
+            "maxUpPct": 4.095,
+            "maxDownPct": -1.65
+          },
           "10": null
         }
       },
@@ -5994,12 +9434,12 @@
         "referenceDate": "2026-11-23"
       },
       "forward": {
-        "sessions": 4,
-        "lastObservedDate": "2026-11-27",
+        "sessions": 9,
+        "lastObservedDate": "2026-12-04",
         "running": {
           "mfePct": null,
           "maePct": null,
-          "maxUpPct": 0.784,
+          "maxUpPct": 3.775,
           "maxDownPct": -2.075
         },
         "horizons": {
@@ -6017,7 +9457,13 @@
             "maxUpPct": 0,
             "maxDownPct": -2.075
           },
-          "5": null,
+          "5": {
+            "asOf": "2026-11-30",
+            "mfePct": null,
+            "maePct": null,
+            "maxUpPct": 2.219,
+            "maxDownPct": -2.075
+          },
           "10": null
         }
       },
@@ -6093,8 +9539,8 @@
         "referenceDate": "2026-11-16"
       },
       "forward": {
-        "sessions": 9,
-        "lastObservedDate": "2026-11-27",
+        "sessions": 14,
+        "lastObservedDate": "2026-12-04",
         "running": {
           "mfePct": null,
           "maePct": null,
@@ -6123,7 +9569,13 @@
             "maxUpPct": 0.24,
             "maxDownPct": -4.41
           },
-          "10": null
+          "10": {
+            "asOf": "2026-11-30",
+            "mfePct": null,
+            "maePct": null,
+            "maxUpPct": 0.907,
+            "maxDownPct": -4.41
+          }
         }
       },
       "gates": {
@@ -6198,8 +9650,8 @@
         "referenceDate": "2026-11-16"
       },
       "forward": {
-        "sessions": 9,
-        "lastObservedDate": "2026-11-27",
+        "sessions": 14,
+        "lastObservedDate": "2026-12-04",
         "running": {
           "mfePct": null,
           "maePct": null,
@@ -6228,7 +9680,13 @@
             "maxUpPct": 3.923,
             "maxDownPct": -21.589
           },
-          "10": null
+          "10": {
+            "asOf": "2026-11-30",
+            "mfePct": null,
+            "maePct": null,
+            "maxUpPct": 3.923,
+            "maxDownPct": -30.644
+          }
         }
       },
       "gates": {
@@ -6303,8 +9761,8 @@
         "referenceDate": "2026-11-16"
       },
       "forward": {
-        "sessions": 9,
-        "lastObservedDate": "2026-11-27",
+        "sessions": 14,
+        "lastObservedDate": "2026-12-04",
         "running": {
           "mfePct": null,
           "maePct": null,
@@ -6333,7 +9791,13 @@
             "maxUpPct": 2.753,
             "maxDownPct": -8.006
           },
-          "10": null
+          "10": {
+            "asOf": "2026-11-30",
+            "mfePct": null,
+            "maePct": null,
+            "maxUpPct": 2.753,
+            "maxDownPct": -11.513
+          }
         }
       },
       "gates": {
@@ -6416,8 +9880,8 @@
         "referenceDate": "2026-11-16"
       },
       "forward": {
-        "sessions": 9,
-        "lastObservedDate": "2026-11-27",
+        "sessions": 14,
+        "lastObservedDate": "2026-12-04",
         "running": {
           "mfePct": null,
           "maePct": null,
@@ -6446,7 +9910,13 @@
             "maxUpPct": 6.412,
             "maxDownPct": -13.253
           },
-          "10": null
+          "10": {
+            "asOf": "2026-11-30",
+            "mfePct": null,
+            "maePct": null,
+            "maxUpPct": 6.412,
+            "maxDownPct": -19.887
+          }
         }
       },
       "gates": {
@@ -6529,13 +9999,13 @@
         "referenceDate": "2026-11-16"
       },
       "forward": {
-        "sessions": 9,
-        "lastObservedDate": "2026-11-27",
+        "sessions": 14,
+        "lastObservedDate": "2026-12-04",
         "running": {
           "mfePct": null,
           "maePct": null,
           "maxUpPct": 0,
-          "maxDownPct": -8.114
+          "maxDownPct": -9.055
         },
         "horizons": {
           "1": {
@@ -6559,7 +10029,13 @@
             "maxUpPct": 0,
             "maxDownPct": -8.114
           },
-          "10": null
+          "10": {
+            "asOf": "2026-11-30",
+            "mfePct": null,
+            "maePct": null,
+            "maxUpPct": 0,
+            "maxDownPct": -8.114
+          }
         }
       },
       "gates": {
@@ -6643,8 +10119,8 @@
         "referenceDate": "2026-11-16"
       },
       "forward": {
-        "sessions": 9,
-        "lastObservedDate": "2026-11-27",
+        "sessions": 14,
+        "lastObservedDate": "2026-12-04",
         "running": {
           "mfePct": 1.578,
           "maePct": -4.592,
@@ -6673,7 +10149,13 @@
             "maxUpPct": 1.578,
             "maxDownPct": -2.085
           },
-          "10": null
+          "10": {
+            "asOf": "2026-11-30",
+            "mfePct": 1.578,
+            "maePct": -4.592,
+            "maxUpPct": 1.578,
+            "maxDownPct": -4.592
+          }
         }
       },
       "gates": {
@@ -6748,13 +10230,13 @@
         "referenceDate": "2026-11-16"
       },
       "forward": {
-        "sessions": 9,
-        "lastObservedDate": "2026-11-27",
+        "sessions": 14,
+        "lastObservedDate": "2026-12-04",
         "running": {
           "mfePct": null,
           "maePct": null,
           "maxUpPct": 0.624,
-          "maxDownPct": -17.41
+          "maxDownPct": -22.934
         },
         "horizons": {
           "1": {
@@ -6778,7 +10260,13 @@
             "maxUpPct": 0.624,
             "maxDownPct": -17.41
           },
-          "10": null
+          "10": {
+            "asOf": "2026-11-30",
+            "mfePct": null,
+            "maePct": null,
+            "maxUpPct": 0.624,
+            "maxDownPct": -17.41
+          }
         }
       },
       "gates": {
@@ -6853,8 +10341,8 @@
         "referenceDate": "2026-11-16"
       },
       "forward": {
-        "sessions": 9,
-        "lastObservedDate": "2026-11-27",
+        "sessions": 14,
+        "lastObservedDate": "2026-12-04",
         "running": {
           "mfePct": null,
           "maePct": null,
@@ -6883,7 +10371,13 @@
             "maxUpPct": 0,
             "maxDownPct": -6.511
           },
-          "10": null
+          "10": {
+            "asOf": "2026-11-30",
+            "mfePct": null,
+            "maePct": null,
+            "maxUpPct": 0,
+            "maxDownPct": -6.617
+          }
         }
       },
       "gates": {
@@ -6958,8 +10452,8 @@
         "referenceDate": "2026-11-16"
       },
       "forward": {
-        "sessions": 9,
-        "lastObservedDate": "2026-11-27",
+        "sessions": 14,
+        "lastObservedDate": "2026-12-04",
         "running": {
           "mfePct": null,
           "maePct": null,
@@ -6988,7 +10482,13 @@
             "maxUpPct": 0,
             "maxDownPct": -8.363
           },
-          "10": null
+          "10": {
+            "asOf": "2026-11-30",
+            "mfePct": null,
+            "maePct": null,
+            "maxUpPct": 0,
+            "maxDownPct": -8.363
+          }
         }
       },
       "gates": {
@@ -7063,12 +10563,12 @@
         "referenceDate": "2026-11-16"
       },
       "forward": {
-        "sessions": 9,
-        "lastObservedDate": "2026-11-27",
+        "sessions": 14,
+        "lastObservedDate": "2026-12-04",
         "running": {
           "mfePct": null,
           "maePct": null,
-          "maxUpPct": 0,
+          "maxUpPct": 1.998,
           "maxDownPct": -11.171
         },
         "horizons": {
@@ -7093,7 +10593,13 @@
             "maxUpPct": 0,
             "maxDownPct": -10.667
           },
-          "10": null
+          "10": {
+            "asOf": "2026-11-30",
+            "mfePct": null,
+            "maePct": null,
+            "maxUpPct": 0.078,
+            "maxDownPct": -11.171
+          }
         }
       },
       "gates": {
@@ -7168,8 +10674,8 @@
         "referenceDate": "2026-11-16"
       },
       "forward": {
-        "sessions": 9,
-        "lastObservedDate": "2026-11-27",
+        "sessions": 14,
+        "lastObservedDate": "2026-12-04",
         "running": {
           "mfePct": null,
           "maePct": null,
@@ -7198,7 +10704,13 @@
             "maxUpPct": 0,
             "maxDownPct": -14.173
           },
-          "10": null
+          "10": {
+            "asOf": "2026-11-30",
+            "mfePct": null,
+            "maePct": null,
+            "maxUpPct": 0,
+            "maxDownPct": -15.691
+          }
         }
       },
       "gates": {
@@ -7273,8 +10785,8 @@
         "referenceDate": "2026-11-16"
       },
       "forward": {
-        "sessions": 9,
-        "lastObservedDate": "2026-11-27",
+        "sessions": 14,
+        "lastObservedDate": "2026-12-04",
         "running": {
           "mfePct": null,
           "maePct": null,
@@ -7303,7 +10815,13 @@
             "maxUpPct": 0.298,
             "maxDownPct": -5.271
           },
-          "10": null
+          "10": {
+            "asOf": "2026-11-30",
+            "mfePct": null,
+            "maePct": null,
+            "maxUpPct": 4.29,
+            "maxDownPct": -5.271
+          }
         }
       },
       "gates": {
@@ -7378,12 +10896,12 @@
         "referenceDate": "2026-11-16"
       },
       "forward": {
-        "sessions": 9,
-        "lastObservedDate": "2026-11-27",
+        "sessions": 14,
+        "lastObservedDate": "2026-12-04",
         "running": {
           "mfePct": null,
           "maePct": null,
-          "maxUpPct": 0,
+          "maxUpPct": 0.256,
           "maxDownPct": -7.646
         },
         "horizons": {
@@ -7408,7 +10926,13 @@
             "maxUpPct": 0,
             "maxDownPct": -7.646
           },
-          "10": null
+          "10": {
+            "asOf": "2026-11-30",
+            "mfePct": null,
+            "maePct": null,
+            "maxUpPct": 0,
+            "maxDownPct": -7.646
+          }
         }
       },
       "gates": {
@@ -7483,8 +11007,8 @@
         "referenceDate": "2026-11-16"
       },
       "forward": {
-        "sessions": 9,
-        "lastObservedDate": "2026-11-27",
+        "sessions": 14,
+        "lastObservedDate": "2026-12-04",
         "running": {
           "mfePct": null,
           "maePct": null,
@@ -7513,7 +11037,13 @@
             "maxUpPct": 0.095,
             "maxDownPct": -10.691
           },
-          "10": null
+          "10": {
+            "asOf": "2026-11-30",
+            "mfePct": null,
+            "maePct": null,
+            "maxUpPct": 0.095,
+            "maxDownPct": -10.691
+          }
         }
       },
       "gates": {
@@ -7597,8 +11127,8 @@
         "referenceDate": "2026-11-16"
       },
       "forward": {
-        "sessions": 9,
-        "lastObservedDate": "2026-11-27",
+        "sessions": 14,
+        "lastObservedDate": "2026-12-04",
         "running": {
           "mfePct": 2.2,
           "maePct": -7.069,
@@ -7627,7 +11157,13 @@
             "maxUpPct": 2.2,
             "maxDownPct": -7.069
           },
-          "10": null
+          "10": {
+            "asOf": "2026-11-30",
+            "mfePct": 2.2,
+            "maePct": -7.069,
+            "maxUpPct": 2.2,
+            "maxDownPct": -7.069
+          }
         }
       },
       "gates": {
@@ -7711,12 +11247,12 @@
         "referenceDate": "2026-11-16"
       },
       "forward": {
-        "sessions": 9,
-        "lastObservedDate": "2026-11-27",
+        "sessions": 14,
+        "lastObservedDate": "2026-12-04",
         "running": {
-          "mfePct": 1.221,
+          "mfePct": 2.322,
           "maePct": -5.608,
-          "maxUpPct": 1.221,
+          "maxUpPct": 2.322,
           "maxDownPct": -5.608
         },
         "horizons": {
@@ -7741,7 +11277,13 @@
             "maxUpPct": 1.077,
             "maxDownPct": -5.608
           },
-          "10": null
+          "10": {
+            "asOf": "2026-11-30",
+            "mfePct": 1.221,
+            "maePct": -5.608,
+            "maxUpPct": 1.221,
+            "maxDownPct": -5.608
+          }
         }
       },
       "gates": {
@@ -7816,12 +11358,12 @@
         "referenceDate": "2026-11-16"
       },
       "forward": {
-        "sessions": 9,
-        "lastObservedDate": "2026-11-27",
+        "sessions": 14,
+        "lastObservedDate": "2026-12-04",
         "running": {
           "mfePct": null,
           "maePct": null,
-          "maxUpPct": 0,
+          "maxUpPct": 2.191,
           "maxDownPct": -12.936
         },
         "horizons": {
@@ -7846,7 +11388,13 @@
             "maxUpPct": 0,
             "maxDownPct": -12.936
           },
-          "10": null
+          "10": {
+            "asOf": "2026-11-30",
+            "mfePct": null,
+            "maePct": null,
+            "maxUpPct": 0.025,
+            "maxDownPct": -12.936
+          }
         }
       },
       "gates": {
@@ -7921,13 +11469,13 @@
         "referenceDate": "2026-11-16"
       },
       "forward": {
-        "sessions": 9,
-        "lastObservedDate": "2026-11-27",
+        "sessions": 14,
+        "lastObservedDate": "2026-12-04",
         "running": {
           "mfePct": null,
           "maePct": null,
           "maxUpPct": 0.585,
-          "maxDownPct": -8.874
+          "maxDownPct": -14.841
         },
         "horizons": {
           "1": {
@@ -7951,7 +11499,13 @@
             "maxUpPct": 0.585,
             "maxDownPct": -8.179
           },
-          "10": null
+          "10": {
+            "asOf": "2026-11-30",
+            "mfePct": null,
+            "maePct": null,
+            "maxUpPct": 0.585,
+            "maxDownPct": -8.874
+          }
         }
       },
       "gates": {
@@ -8026,8 +11580,8 @@
         "referenceDate": "2026-11-16"
       },
       "forward": {
-        "sessions": 9,
-        "lastObservedDate": "2026-11-27",
+        "sessions": 14,
+        "lastObservedDate": "2026-12-04",
         "running": {
           "mfePct": null,
           "maePct": null,
@@ -8056,7 +11610,13 @@
             "maxUpPct": 0,
             "maxDownPct": -24.805
           },
-          "10": null
+          "10": {
+            "asOf": "2026-11-30",
+            "mfePct": null,
+            "maePct": null,
+            "maxUpPct": 0,
+            "maxDownPct": -29.574
+          }
         }
       },
       "gates": {
@@ -8139,8 +11699,8 @@
         "referenceDate": "2026-11-16"
       },
       "forward": {
-        "sessions": 9,
-        "lastObservedDate": "2026-11-27",
+        "sessions": 14,
+        "lastObservedDate": "2026-12-04",
         "running": {
           "mfePct": null,
           "maePct": null,
@@ -8169,7 +11729,13 @@
             "maxUpPct": 1.335,
             "maxDownPct": -8.994
           },
-          "10": null
+          "10": {
+            "asOf": "2026-11-30",
+            "mfePct": null,
+            "maePct": null,
+            "maxUpPct": 1.335,
+            "maxDownPct": -8.994
+          }
         }
       },
       "gates": {
@@ -8252,8 +11818,8 @@
         "referenceDate": "2026-11-16"
       },
       "forward": {
-        "sessions": 9,
-        "lastObservedDate": "2026-11-27",
+        "sessions": 14,
+        "lastObservedDate": "2026-12-04",
         "running": {
           "mfePct": null,
           "maePct": null,
@@ -8282,7 +11848,13 @@
             "maxUpPct": 0.215,
             "maxDownPct": -23.549
           },
-          "10": null
+          "10": {
+            "asOf": "2026-11-30",
+            "mfePct": null,
+            "maePct": null,
+            "maxUpPct": 5.312,
+            "maxDownPct": -23.549
+          }
         }
       },
       "gates": {
@@ -8365,13 +11937,13 @@
         "referenceDate": "2026-11-16"
       },
       "forward": {
-        "sessions": 9,
-        "lastObservedDate": "2026-11-27",
+        "sessions": 14,
+        "lastObservedDate": "2026-12-04",
         "running": {
           "mfePct": null,
           "maePct": null,
           "maxUpPct": 0,
-          "maxDownPct": -20.75
+          "maxDownPct": -22.888
         },
         "horizons": {
           "1": {
@@ -8395,7 +11967,13 @@
             "maxUpPct": 0,
             "maxDownPct": -20.023
           },
-          "10": null
+          "10": {
+            "asOf": "2026-11-30",
+            "mfePct": null,
+            "maePct": null,
+            "maxUpPct": 0,
+            "maxDownPct": -20.75
+          }
         }
       },
       "gates": {
@@ -8470,8 +12048,8 @@
         "referenceDate": "2026-11-16"
       },
       "forward": {
-        "sessions": 9,
-        "lastObservedDate": "2026-11-27",
+        "sessions": 14,
+        "lastObservedDate": "2026-12-04",
         "running": {
           "mfePct": null,
           "maePct": null,
@@ -8500,7 +12078,13 @@
             "maxUpPct": 0,
             "maxDownPct": -10.834
           },
-          "10": null
+          "10": {
+            "asOf": "2026-11-30",
+            "mfePct": null,
+            "maePct": null,
+            "maxUpPct": 0,
+            "maxDownPct": -10.834
+          }
         }
       },
       "gates": {
@@ -8587,8 +12171,8 @@
         "referenceDate": "2026-11-16"
       },
       "forward": {
-        "sessions": 9,
-        "lastObservedDate": "2026-11-27",
+        "sessions": 14,
+        "lastObservedDate": "2026-12-04",
         "running": {
           "mfePct": 0.168,
           "maePct": -12.452,
@@ -8617,7 +12201,13 @@
             "maxUpPct": 0.168,
             "maxDownPct": -12.291
           },
-          "10": null
+          "10": {
+            "asOf": "2026-11-30",
+            "mfePct": 0.168,
+            "maePct": -12.452,
+            "maxUpPct": 0.168,
+            "maxDownPct": -12.452
+          }
         }
       },
       "gates": {
@@ -8692,8 +12282,8 @@
         "referenceDate": "2026-11-16"
       },
       "forward": {
-        "sessions": 9,
-        "lastObservedDate": "2026-11-27",
+        "sessions": 14,
+        "lastObservedDate": "2026-12-04",
         "running": {
           "mfePct": null,
           "maePct": null,
@@ -8722,7 +12312,13 @@
             "maxUpPct": 0,
             "maxDownPct": -8.964
           },
-          "10": null
+          "10": {
+            "asOf": "2026-11-30",
+            "mfePct": null,
+            "maePct": null,
+            "maxUpPct": 0,
+            "maxDownPct": -8.964
+          }
         }
       },
       "gates": {
@@ -8799,12 +12395,12 @@
         "referenceDate": "2026-11-16"
       },
       "forward": {
-        "sessions": 9,
-        "lastObservedDate": "2026-11-27",
+        "sessions": 14,
+        "lastObservedDate": "2026-12-04",
         "running": {
           "mfePct": 11.76,
-          "maePct": -2.809,
-          "maxUpPct": 2.809,
+          "maePct": -10.321,
+          "maxUpPct": 10.321,
           "maxDownPct": -11.76
         },
         "horizons": {
@@ -8829,7 +12425,13 @@
             "maxUpPct": 0.866,
             "maxDownPct": -11.76
           },
-          "10": null
+          "10": {
+            "asOf": "2026-11-30",
+            "mfePct": 11.76,
+            "maePct": -6.863,
+            "maxUpPct": 6.863,
+            "maxDownPct": -11.76
+          }
         }
       },
       "gates": {
@@ -8904,8 +12506,8 @@
         "referenceDate": "2026-11-16"
       },
       "forward": {
-        "sessions": 9,
-        "lastObservedDate": "2026-11-27",
+        "sessions": 14,
+        "lastObservedDate": "2026-12-04",
         "running": {
           "mfePct": null,
           "maePct": null,
@@ -8934,7 +12536,13 @@
             "maxUpPct": 1.897,
             "maxDownPct": -20.319
           },
-          "10": null
+          "10": {
+            "asOf": "2026-11-30",
+            "mfePct": null,
+            "maePct": null,
+            "maxUpPct": 1.897,
+            "maxDownPct": -21.678
+          }
         }
       },
       "gates": {
@@ -9018,12 +12626,12 @@
         "referenceDate": "2026-11-16"
       },
       "forward": {
-        "sessions": 9,
-        "lastObservedDate": "2026-11-27",
+        "sessions": 14,
+        "lastObservedDate": "2026-12-04",
         "running": {
-          "mfePct": 1.466,
+          "mfePct": 2.494,
           "maePct": -5.878,
-          "maxUpPct": 1.466,
+          "maxUpPct": 2.494,
           "maxDownPct": -5.878
         },
         "horizons": {
@@ -9048,7 +12656,13 @@
             "maxUpPct": 1.228,
             "maxDownPct": -5.878
           },
-          "10": null
+          "10": {
+            "asOf": "2026-11-30",
+            "mfePct": 1.466,
+            "maePct": -5.878,
+            "maxUpPct": 1.466,
+            "maxDownPct": -5.878
+          }
         }
       },
       "gates": {
@@ -9132,8 +12746,8 @@
         "referenceDate": "2026-11-16"
       },
       "forward": {
-        "sessions": 9,
-        "lastObservedDate": "2026-11-27",
+        "sessions": 14,
+        "lastObservedDate": "2026-12-04",
         "running": {
           "mfePct": 3.982,
           "maePct": -3.763,
@@ -9162,7 +12776,13 @@
             "maxUpPct": 1.897,
             "maxDownPct": -3.763
           },
-          "10": null
+          "10": {
+            "asOf": "2026-11-30",
+            "mfePct": 3.982,
+            "maePct": -3.763,
+            "maxUpPct": 3.982,
+            "maxDownPct": -3.763
+          }
         }
       },
       "gates": {
@@ -9237,8 +12857,8 @@
         "referenceDate": "2026-11-16"
       },
       "forward": {
-        "sessions": 9,
-        "lastObservedDate": "2026-11-27",
+        "sessions": 14,
+        "lastObservedDate": "2026-12-04",
         "running": {
           "mfePct": null,
           "maePct": null,
@@ -9267,7 +12887,13 @@
             "maxUpPct": 0,
             "maxDownPct": -7.029
           },
-          "10": null
+          "10": {
+            "asOf": "2026-11-30",
+            "mfePct": null,
+            "maePct": null,
+            "maxUpPct": 0,
+            "maxDownPct": -8.16
+          }
         }
       },
       "gates": {
@@ -9342,8 +12968,8 @@
         "referenceDate": "2026-11-10"
       },
       "forward": {
-        "sessions": 13,
-        "lastObservedDate": "2026-11-27",
+        "sessions": 18,
+        "lastObservedDate": "2026-12-04",
         "running": {
           "mfePct": null,
           "maePct": null,
@@ -9461,8 +13087,8 @@
         "referenceDate": "2026-11-10"
       },
       "forward": {
-        "sessions": 13,
-        "lastObservedDate": "2026-11-27",
+        "sessions": 18,
+        "lastObservedDate": "2026-12-04",
         "running": {
           "mfePct": null,
           "maePct": null,
@@ -9584,8 +13210,8 @@
         "referenceDate": "2026-11-10"
       },
       "forward": {
-        "sessions": 13,
-        "lastObservedDate": "2026-11-27",
+        "sessions": 18,
+        "lastObservedDate": "2026-12-04",
         "running": {
           "mfePct": 2.975,
           "maePct": -11.602,
@@ -9703,8 +13329,8 @@
         "referenceDate": "2026-11-10"
       },
       "forward": {
-        "sessions": 13,
-        "lastObservedDate": "2026-11-27",
+        "sessions": 18,
+        "lastObservedDate": "2026-12-04",
         "running": {
           "mfePct": null,
           "maePct": null,
@@ -9822,13 +13448,13 @@
         "referenceDate": "2026-11-10"
       },
       "forward": {
-        "sessions": 13,
-        "lastObservedDate": "2026-11-27",
+        "sessions": 18,
+        "lastObservedDate": "2026-12-04",
         "running": {
           "mfePct": null,
           "maePct": null,
           "maxUpPct": 1.029,
-          "maxDownPct": -7.26
+          "maxDownPct": -8.21
         },
         "horizons": {
           "1": {
@@ -9942,8 +13568,8 @@
         "referenceDate": "2026-11-10"
       },
       "forward": {
-        "sessions": 13,
-        "lastObservedDate": "2026-11-27",
+        "sessions": 18,
+        "lastObservedDate": "2026-12-04",
         "running": {
           "mfePct": 5.392,
           "maePct": -1.009,
@@ -10053,13 +13679,13 @@
         "referenceDate": "2026-11-10"
       },
       "forward": {
-        "sessions": 13,
-        "lastObservedDate": "2026-11-27",
+        "sessions": 18,
+        "lastObservedDate": "2026-12-04",
         "running": {
           "mfePct": null,
           "maePct": null,
           "maxUpPct": 2.354,
-          "maxDownPct": -16.295
+          "maxDownPct": -21.894
         },
         "horizons": {
           "1": {
@@ -10164,8 +13790,8 @@
         "referenceDate": "2026-11-10"
       },
       "forward": {
-        "sessions": 13,
-        "lastObservedDate": "2026-11-27",
+        "sessions": 18,
+        "lastObservedDate": "2026-12-04",
         "running": {
           "mfePct": null,
           "maePct": null,
@@ -10275,8 +13901,8 @@
         "referenceDate": "2026-11-10"
       },
       "forward": {
-        "sessions": 13,
-        "lastObservedDate": "2026-11-27",
+        "sessions": 18,
+        "lastObservedDate": "2026-12-04",
         "running": {
           "mfePct": null,
           "maePct": null,
@@ -10394,8 +14020,8 @@
         "referenceDate": "2026-11-10"
       },
       "forward": {
-        "sessions": 13,
-        "lastObservedDate": "2026-11-27",
+        "sessions": 18,
+        "lastObservedDate": "2026-12-04",
         "running": {
           "mfePct": null,
           "maePct": null,
@@ -10513,8 +14139,8 @@
         "referenceDate": "2026-11-10"
       },
       "forward": {
-        "sessions": 13,
-        "lastObservedDate": "2026-11-27",
+        "sessions": 18,
+        "lastObservedDate": "2026-12-04",
         "running": {
           "mfePct": null,
           "maePct": null,
@@ -10624,8 +14250,8 @@
         "referenceDate": "2026-11-10"
       },
       "forward": {
-        "sessions": 13,
-        "lastObservedDate": "2026-11-27",
+        "sessions": 18,
+        "lastObservedDate": "2026-12-04",
         "running": {
           "mfePct": null,
           "maePct": null,
@@ -10743,8 +14369,8 @@
         "referenceDate": "2026-11-10"
       },
       "forward": {
-        "sessions": 13,
-        "lastObservedDate": "2026-11-27",
+        "sessions": 18,
+        "lastObservedDate": "2026-12-04",
         "running": {
           "mfePct": null,
           "maePct": null,
@@ -10854,8 +14480,8 @@
         "referenceDate": "2026-11-10"
       },
       "forward": {
-        "sessions": 13,
-        "lastObservedDate": "2026-11-27",
+        "sessions": 18,
+        "lastObservedDate": "2026-12-04",
         "running": {
           "mfePct": null,
           "maePct": null,
@@ -10974,8 +14600,8 @@
         "referenceDate": "2026-11-10"
       },
       "forward": {
-        "sessions": 13,
-        "lastObservedDate": "2026-11-27",
+        "sessions": 18,
+        "lastObservedDate": "2026-12-04",
         "running": {
           "mfePct": 4.483,
           "maePct": -4.992,
@@ -11094,12 +14720,12 @@
         "referenceDate": "2026-11-10"
       },
       "forward": {
-        "sessions": 13,
-        "lastObservedDate": "2026-11-27",
+        "sessions": 18,
+        "lastObservedDate": "2026-12-04",
         "running": {
-          "mfePct": 2.051,
+          "mfePct": 3.161,
           "maePct": -4.834,
-          "maxUpPct": 2.051,
+          "maxUpPct": 3.161,
           "maxDownPct": -4.834
         },
         "horizons": {
@@ -11205,12 +14831,12 @@
         "referenceDate": "2026-11-10"
       },
       "forward": {
-        "sessions": 13,
-        "lastObservedDate": "2026-11-27",
+        "sessions": 18,
+        "lastObservedDate": "2026-12-04",
         "running": {
           "mfePct": null,
           "maePct": null,
-          "maxUpPct": 1.104,
+          "maxUpPct": 2.242,
           "maxDownPct": -12.893
         },
         "horizons": {
@@ -11316,13 +14942,13 @@
         "referenceDate": "2026-11-10"
       },
       "forward": {
-        "sessions": 13,
-        "lastObservedDate": "2026-11-27",
+        "sessions": 18,
+        "lastObservedDate": "2026-12-04",
         "running": {
           "mfePct": null,
           "maePct": null,
           "maxUpPct": 0,
-          "maxDownPct": -12.434
+          "maxDownPct": -18.168
         },
         "horizons": {
           "1": {
@@ -11435,8 +15061,8 @@
         "referenceDate": "2026-11-10"
       },
       "forward": {
-        "sessions": 13,
-        "lastObservedDate": "2026-11-27",
+        "sessions": 18,
+        "lastObservedDate": "2026-12-04",
         "running": {
           "mfePct": null,
           "maePct": null,
@@ -11554,8 +15180,8 @@
         "referenceDate": "2026-11-10"
       },
       "forward": {
-        "sessions": 13,
-        "lastObservedDate": "2026-11-27",
+        "sessions": 18,
+        "lastObservedDate": "2026-12-04",
         "running": {
           "mfePct": null,
           "maePct": null,
@@ -11677,8 +15303,8 @@
         "referenceDate": "2026-11-10"
       },
       "forward": {
-        "sessions": 13,
-        "lastObservedDate": "2026-11-27",
+        "sessions": 18,
+        "lastObservedDate": "2026-12-04",
         "running": {
           "mfePct": null,
           "maePct": null,
@@ -11796,13 +15422,13 @@
         "referenceDate": "2026-11-10"
       },
       "forward": {
-        "sessions": 13,
-        "lastObservedDate": "2026-11-27",
+        "sessions": 18,
+        "lastObservedDate": "2026-12-04",
         "running": {
           "mfePct": null,
           "maePct": null,
           "maxUpPct": 9.166,
-          "maxDownPct": -17.072
+          "maxDownPct": -19.309
         },
         "horizons": {
           "1": {
@@ -11915,8 +15541,8 @@
         "referenceDate": "2026-11-10"
       },
       "forward": {
-        "sessions": 13,
-        "lastObservedDate": "2026-11-27",
+        "sessions": 18,
+        "lastObservedDate": "2026-12-04",
         "running": {
           "mfePct": null,
           "maePct": null,
@@ -12034,8 +15660,8 @@
         "referenceDate": "2026-11-10"
       },
       "forward": {
-        "sessions": 13,
-        "lastObservedDate": "2026-11-27",
+        "sessions": 18,
+        "lastObservedDate": "2026-12-04",
         "running": {
           "mfePct": null,
           "maePct": null,
@@ -12153,8 +15779,8 @@
         "referenceDate": "2026-11-10"
       },
       "forward": {
-        "sessions": 13,
-        "lastObservedDate": "2026-11-27",
+        "sessions": 18,
+        "lastObservedDate": "2026-12-04",
         "running": {
           "mfePct": null,
           "maePct": null,
@@ -12264,12 +15890,12 @@
         "referenceDate": "2026-11-10"
       },
       "forward": {
-        "sessions": 13,
-        "lastObservedDate": "2026-11-27",
+        "sessions": 18,
+        "lastObservedDate": "2026-12-04",
         "running": {
           "mfePct": null,
           "maePct": null,
-          "maxUpPct": 6.97,
+          "maxUpPct": 13.873,
           "maxDownPct": -8.919
         },
         "horizons": {
@@ -12375,8 +16001,8 @@
         "referenceDate": "2026-11-10"
       },
       "forward": {
-        "sessions": 13,
-        "lastObservedDate": "2026-11-27",
+        "sessions": 18,
+        "lastObservedDate": "2026-12-04",
         "running": {
           "mfePct": null,
           "maePct": null,
@@ -12495,12 +16121,12 @@
         "referenceDate": "2026-11-10"
       },
       "forward": {
-        "sessions": 13,
-        "lastObservedDate": "2026-11-27",
+        "sessions": 18,
+        "lastObservedDate": "2026-12-04",
         "running": {
-          "mfePct": 2.331,
+          "mfePct": 3.368,
           "maePct": -5.075,
-          "maxUpPct": 2.331,
+          "maxUpPct": 3.368,
           "maxDownPct": -5.075
         },
         "horizons": {
@@ -12615,8 +16241,8 @@
         "referenceDate": "2026-11-10"
       },
       "forward": {
-        "sessions": 13,
-        "lastObservedDate": "2026-11-27",
+        "sessions": 18,
+        "lastObservedDate": "2026-12-04",
         "running": {
           "mfePct": 5.992,
           "maePct": -1.902,
@@ -12726,8 +16352,8 @@
         "referenceDate": "2026-11-10"
       },
       "forward": {
-        "sessions": 13,
-        "lastObservedDate": "2026-11-27",
+        "sessions": 18,
+        "lastObservedDate": "2026-12-04",
         "running": {
           "mfePct": null,
           "maePct": null,
@@ -12806,8 +16432,8 @@
         "referenceDate": "2026-10-13"
       },
       "forward": {
-        "sessions": 33,
-        "lastObservedDate": "2026-11-27",
+        "sessions": 38,
+        "lastObservedDate": "2026-12-04",
         "running": {
           "mfePct": null,
           "maePct": null,
@@ -12918,8 +16544,8 @@
         "referenceDate": "2026-10-13"
       },
       "forward": {
-        "sessions": 33,
-        "lastObservedDate": "2026-11-27",
+        "sessions": 38,
+        "lastObservedDate": "2026-12-04",
         "running": {
           "mfePct": null,
           "maePct": null,
@@ -12998,8 +16624,8 @@
         "referenceDate": "2026-10-13"
       },
       "forward": {
-        "sessions": 33,
-        "lastObservedDate": "2026-11-27",
+        "sessions": 38,
+        "lastObservedDate": "2026-12-04",
         "running": {
           "mfePct": null,
           "maePct": null,
@@ -13110,8 +16736,8 @@
         "referenceDate": "2026-10-13"
       },
       "forward": {
-        "sessions": 33,
-        "lastObservedDate": "2026-11-27",
+        "sessions": 38,
+        "lastObservedDate": "2026-12-04",
         "running": {
           "mfePct": null,
           "maePct": null,
@@ -13190,8 +16816,8 @@
         "referenceDate": "2026-10-13"
       },
       "forward": {
-        "sessions": 33,
-        "lastObservedDate": "2026-11-27",
+        "sessions": 38,
+        "lastObservedDate": "2026-12-04",
         "running": {
           "mfePct": null,
           "maePct": null,
@@ -13302,8 +16928,8 @@
         "referenceDate": "2026-10-13"
       },
       "forward": {
-        "sessions": 33,
-        "lastObservedDate": "2026-11-27",
+        "sessions": 38,
+        "lastObservedDate": "2026-12-04",
         "running": {
           "mfePct": null,
           "maePct": null,
@@ -13382,8 +17008,8 @@
         "referenceDate": "2026-10-13"
       },
       "forward": {
-        "sessions": 33,
-        "lastObservedDate": "2026-11-27",
+        "sessions": 38,
+        "lastObservedDate": "2026-12-04",
         "running": {
           "mfePct": null,
           "maePct": null,
@@ -13494,8 +17120,8 @@
         "referenceDate": "2026-10-13"
       },
       "forward": {
-        "sessions": 33,
-        "lastObservedDate": "2026-11-27",
+        "sessions": 38,
+        "lastObservedDate": "2026-12-04",
         "running": {
           "mfePct": null,
           "maePct": null,
@@ -13577,13 +17203,13 @@
         "referenceDate": "2026-10-13"
       },
       "forward": {
-        "sessions": 33,
-        "lastObservedDate": "2026-11-27",
+        "sessions": 38,
+        "lastObservedDate": "2026-12-04",
         "running": {
           "mfePct": 0,
-          "maePct": -27.665,
+          "maePct": -28.406,
           "maxUpPct": 0,
-          "maxDownPct": -27.665
+          "maxDownPct": -28.406
         },
         "horizons": {
           "1": {
@@ -13698,13 +17324,13 @@
         "referenceDate": "2026-10-13"
       },
       "forward": {
-        "sessions": 33,
-        "lastObservedDate": "2026-11-27",
+        "sessions": 38,
+        "lastObservedDate": "2026-12-04",
         "running": {
           "mfePct": 0,
-          "maePct": -27.665,
+          "maePct": -28.406,
           "maxUpPct": 0,
-          "maxDownPct": -27.665
+          "maxDownPct": -28.406
         },
         "horizons": {
           "1": {
@@ -13779,8 +17405,8 @@
         "referenceDate": "2026-10-13"
       },
       "forward": {
-        "sessions": 33,
-        "lastObservedDate": "2026-11-27",
+        "sessions": 38,
+        "lastObservedDate": "2026-12-04",
         "running": {
           "mfePct": 18.334,
           "maePct": 0,
@@ -13903,8 +17529,8 @@
         "referenceDate": "2026-10-13"
       },
       "forward": {
-        "sessions": 33,
-        "lastObservedDate": "2026-11-27",
+        "sessions": 38,
+        "lastObservedDate": "2026-12-04",
         "running": {
           "mfePct": 18.334,
           "maePct": 0,
@@ -13983,13 +17609,13 @@
         "referenceDate": "2026-10-13"
       },
       "forward": {
-        "sessions": 33,
-        "lastObservedDate": "2026-11-27",
+        "sessions": 38,
+        "lastObservedDate": "2026-12-04",
         "running": {
           "mfePct": null,
           "maePct": null,
           "maxUpPct": 30.571,
-          "maxDownPct": -6.934
+          "maxDownPct": -13.16
         },
         "horizons": {
           "1": {
@@ -14095,13 +17721,13 @@
         "referenceDate": "2026-10-13"
       },
       "forward": {
-        "sessions": 33,
-        "lastObservedDate": "2026-11-27",
+        "sessions": 38,
+        "lastObservedDate": "2026-12-04",
         "running": {
           "mfePct": null,
           "maePct": null,
           "maxUpPct": 30.571,
-          "maxDownPct": -6.934
+          "maxDownPct": -13.16
         },
         "horizons": {
           "1": {
@@ -14175,8 +17801,8 @@
         "referenceDate": "2026-10-13"
       },
       "forward": {
-        "sessions": 33,
-        "lastObservedDate": "2026-11-27",
+        "sessions": 38,
+        "lastObservedDate": "2026-12-04",
         "running": {
           "mfePct": null,
           "maePct": null,
@@ -14287,8 +17913,8 @@
         "referenceDate": "2026-10-13"
       },
       "forward": {
-        "sessions": 33,
-        "lastObservedDate": "2026-11-27",
+        "sessions": 38,
+        "lastObservedDate": "2026-12-04",
         "running": {
           "mfePct": null,
           "maePct": null,
@@ -14367,8 +17993,8 @@
         "referenceDate": "2026-10-13"
       },
       "forward": {
-        "sessions": 33,
-        "lastObservedDate": "2026-11-27",
+        "sessions": 38,
+        "lastObservedDate": "2026-12-04",
         "running": {
           "mfePct": null,
           "maePct": null,
@@ -14486,8 +18112,8 @@
         "referenceDate": "2026-10-13"
       },
       "forward": {
-        "sessions": 33,
-        "lastObservedDate": "2026-11-27",
+        "sessions": 38,
+        "lastObservedDate": "2026-12-04",
         "running": {
           "mfePct": 0,
           "maePct": -10.751,
@@ -14566,8 +18192,8 @@
         "referenceDate": "2026-10-13"
       },
       "forward": {
-        "sessions": 33,
-        "lastObservedDate": "2026-11-27",
+        "sessions": 38,
+        "lastObservedDate": "2026-12-04",
         "running": {
           "mfePct": null,
           "maePct": null,
@@ -14678,8 +18304,8 @@
         "referenceDate": "2026-10-13"
       },
       "forward": {
-        "sessions": 33,
-        "lastObservedDate": "2026-11-27",
+        "sessions": 38,
+        "lastObservedDate": "2026-12-04",
         "running": {
           "mfePct": null,
           "maePct": null,
@@ -14758,8 +18384,8 @@
         "referenceDate": "2026-10-13"
       },
       "forward": {
-        "sessions": 33,
-        "lastObservedDate": "2026-11-27",
+        "sessions": 38,
+        "lastObservedDate": "2026-12-04",
         "running": {
           "mfePct": null,
           "maePct": null,
@@ -14870,8 +18496,8 @@
         "referenceDate": "2026-10-13"
       },
       "forward": {
-        "sessions": 33,
-        "lastObservedDate": "2026-11-27",
+        "sessions": 38,
+        "lastObservedDate": "2026-12-04",
         "running": {
           "mfePct": null,
           "maePct": null,
@@ -14952,8 +18578,8 @@
         "referenceDate": "2026-10-13"
       },
       "forward": {
-        "sessions": 33,
-        "lastObservedDate": "2026-11-27",
+        "sessions": 38,
+        "lastObservedDate": "2026-12-04",
         "running": {
           "mfePct": 15.683,
           "maePct": -5.888,
@@ -15066,8 +18692,8 @@
         "referenceDate": "2026-10-13"
       },
       "forward": {
-        "sessions": 33,
-        "lastObservedDate": "2026-11-27",
+        "sessions": 38,
+        "lastObservedDate": "2026-12-04",
         "running": {
           "mfePct": 15.683,
           "maePct": -5.888,
@@ -15146,8 +18772,8 @@
         "referenceDate": "2026-10-13"
       },
       "forward": {
-        "sessions": 33,
-        "lastObservedDate": "2026-11-27",
+        "sessions": 38,
+        "lastObservedDate": "2026-12-04",
         "running": {
           "mfePct": null,
           "maePct": null,
@@ -15258,8 +18884,8 @@
         "referenceDate": "2026-10-13"
       },
       "forward": {
-        "sessions": 33,
-        "lastObservedDate": "2026-11-27",
+        "sessions": 38,
+        "lastObservedDate": "2026-12-04",
         "running": {
           "mfePct": null,
           "maePct": null,
@@ -15341,8 +18967,8 @@
         "referenceDate": "2026-10-13"
       },
       "forward": {
-        "sessions": 33,
-        "lastObservedDate": "2026-11-27",
+        "sessions": 38,
+        "lastObservedDate": "2026-12-04",
         "running": {
           "mfePct": 0,
           "maePct": -15.335,
@@ -15462,8 +19088,8 @@
         "referenceDate": "2026-10-13"
       },
       "forward": {
-        "sessions": 33,
-        "lastObservedDate": "2026-11-27",
+        "sessions": 38,
+        "lastObservedDate": "2026-12-04",
         "running": {
           "mfePct": 0,
           "maePct": -15.335,
@@ -15542,8 +19168,8 @@
         "referenceDate": "2026-10-13"
       },
       "forward": {
-        "sessions": 33,
-        "lastObservedDate": "2026-11-27",
+        "sessions": 38,
+        "lastObservedDate": "2026-12-04",
         "running": {
           "mfePct": null,
           "maePct": null,
@@ -15654,8 +19280,8 @@
         "referenceDate": "2026-10-13"
       },
       "forward": {
-        "sessions": 33,
-        "lastObservedDate": "2026-11-27",
+        "sessions": 38,
+        "lastObservedDate": "2026-12-04",
         "running": {
           "mfePct": null,
           "maePct": null,
@@ -15734,8 +19360,8 @@
         "referenceDate": "2026-10-13"
       },
       "forward": {
-        "sessions": 33,
-        "lastObservedDate": "2026-11-27",
+        "sessions": 38,
+        "lastObservedDate": "2026-12-04",
         "running": {
           "mfePct": null,
           "maePct": null,
@@ -15855,8 +19481,8 @@
         "referenceDate": "2026-10-13"
       },
       "forward": {
-        "sessions": 33,
-        "lastObservedDate": "2026-11-27",
+        "sessions": 38,
+        "lastObservedDate": "2026-12-04",
         "running": {
           "mfePct": 21.843,
           "maePct": 0,
@@ -15935,8 +19561,8 @@
         "referenceDate": "2026-10-13"
       },
       "forward": {
-        "sessions": 33,
-        "lastObservedDate": "2026-11-27",
+        "sessions": 38,
+        "lastObservedDate": "2026-12-04",
         "running": {
           "mfePct": null,
           "maePct": null,
@@ -16047,8 +19673,8 @@
         "referenceDate": "2026-10-13"
       },
       "forward": {
-        "sessions": 33,
-        "lastObservedDate": "2026-11-27",
+        "sessions": 38,
+        "lastObservedDate": "2026-12-04",
         "running": {
           "mfePct": null,
           "maePct": null,
@@ -16127,13 +19753,13 @@
         "referenceDate": "2026-10-13"
       },
       "forward": {
-        "sessions": 33,
-        "lastObservedDate": "2026-11-27",
+        "sessions": 38,
+        "lastObservedDate": "2026-12-04",
         "running": {
           "mfePct": null,
           "maePct": null,
           "maxUpPct": 13.549,
-          "maxDownPct": -3.054
+          "maxDownPct": -9.402
         },
         "horizons": {
           "1": {
@@ -16248,13 +19874,13 @@
         "referenceDate": "2026-10-13"
       },
       "forward": {
-        "sessions": 33,
-        "lastObservedDate": "2026-11-27",
+        "sessions": 38,
+        "lastObservedDate": "2026-12-04",
         "running": {
           "mfePct": 13.549,
-          "maePct": -3.054,
+          "maePct": -9.402,
           "maxUpPct": 13.549,
-          "maxDownPct": -3.054
+          "maxDownPct": -9.402
         },
         "horizons": {
           "1": {
@@ -16328,8 +19954,8 @@
         "referenceDate": "2026-10-13"
       },
       "forward": {
-        "sessions": 33,
-        "lastObservedDate": "2026-11-27",
+        "sessions": 38,
+        "lastObservedDate": "2026-12-04",
         "running": {
           "mfePct": null,
           "maePct": null,
@@ -16440,8 +20066,8 @@
         "referenceDate": "2026-10-13"
       },
       "forward": {
-        "sessions": 33,
-        "lastObservedDate": "2026-11-27",
+        "sessions": 38,
+        "lastObservedDate": "2026-12-04",
         "running": {
           "mfePct": null,
           "maePct": null,
@@ -16520,8 +20146,8 @@
         "referenceDate": "2026-10-13"
       },
       "forward": {
-        "sessions": 33,
-        "lastObservedDate": "2026-11-27",
+        "sessions": 38,
+        "lastObservedDate": "2026-12-04",
         "running": {
           "mfePct": null,
           "maePct": null,
@@ -16632,8 +20258,8 @@
         "referenceDate": "2026-10-13"
       },
       "forward": {
-        "sessions": 33,
-        "lastObservedDate": "2026-11-27",
+        "sessions": 38,
+        "lastObservedDate": "2026-12-04",
         "running": {
           "mfePct": null,
           "maePct": null,
@@ -16712,8 +20338,8 @@
         "referenceDate": "2026-10-13"
       },
       "forward": {
-        "sessions": 33,
-        "lastObservedDate": "2026-11-27",
+        "sessions": 38,
+        "lastObservedDate": "2026-12-04",
         "running": {
           "mfePct": null,
           "maePct": null,
@@ -16824,8 +20450,8 @@
         "referenceDate": "2026-10-13"
       },
       "forward": {
-        "sessions": 33,
-        "lastObservedDate": "2026-11-27",
+        "sessions": 38,
+        "lastObservedDate": "2026-12-04",
         "running": {
           "mfePct": null,
           "maePct": null,
@@ -16904,13 +20530,13 @@
         "referenceDate": "2026-10-13"
       },
       "forward": {
-        "sessions": 33,
-        "lastObservedDate": "2026-11-27",
+        "sessions": 38,
+        "lastObservedDate": "2026-12-04",
         "running": {
           "mfePct": null,
           "maePct": null,
           "maxUpPct": 0,
-          "maxDownPct": -35.191
+          "maxDownPct": -36.939
         },
         "horizons": {
           "1": {
@@ -17016,13 +20642,13 @@
         "referenceDate": "2026-10-13"
       },
       "forward": {
-        "sessions": 33,
-        "lastObservedDate": "2026-11-27",
+        "sessions": 38,
+        "lastObservedDate": "2026-12-04",
         "running": {
           "mfePct": null,
           "maePct": null,
           "maxUpPct": 0,
-          "maxDownPct": -35.191
+          "maxDownPct": -36.939
         },
         "horizons": {
           "1": {
@@ -17096,8 +20722,8 @@
         "referenceDate": "2026-10-13"
       },
       "forward": {
-        "sessions": 33,
-        "lastObservedDate": "2026-11-27",
+        "sessions": 38,
+        "lastObservedDate": "2026-12-04",
         "running": {
           "mfePct": null,
           "maePct": null,
@@ -17208,8 +20834,8 @@
         "referenceDate": "2026-10-13"
       },
       "forward": {
-        "sessions": 33,
-        "lastObservedDate": "2026-11-27",
+        "sessions": 38,
+        "lastObservedDate": "2026-12-04",
         "running": {
           "mfePct": null,
           "maePct": null,
@@ -17288,8 +20914,8 @@
         "referenceDate": "2026-10-13"
       },
       "forward": {
-        "sessions": 33,
-        "lastObservedDate": "2026-11-27",
+        "sessions": 38,
+        "lastObservedDate": "2026-12-04",
         "running": {
           "mfePct": null,
           "maePct": null,
@@ -17400,8 +21026,8 @@
         "referenceDate": "2026-10-13"
       },
       "forward": {
-        "sessions": 33,
-        "lastObservedDate": "2026-11-27",
+        "sessions": 38,
+        "lastObservedDate": "2026-12-04",
         "running": {
           "mfePct": null,
           "maePct": null,
@@ -17480,8 +21106,8 @@
         "referenceDate": "2026-10-13"
       },
       "forward": {
-        "sessions": 33,
-        "lastObservedDate": "2026-11-27",
+        "sessions": 38,
+        "lastObservedDate": "2026-12-04",
         "running": {
           "mfePct": null,
           "maePct": null,
@@ -17601,8 +21227,8 @@
         "referenceDate": "2026-10-13"
       },
       "forward": {
-        "sessions": 33,
-        "lastObservedDate": "2026-11-27",
+        "sessions": 38,
+        "lastObservedDate": "2026-12-04",
         "running": {
           "mfePct": 0.81,
           "maePct": -11.099,
@@ -17681,12 +21307,12 @@
         "referenceDate": "2026-10-13"
       },
       "forward": {
-        "sessions": 33,
-        "lastObservedDate": "2026-11-27",
+        "sessions": 38,
+        "lastObservedDate": "2026-12-04",
         "running": {
           "mfePct": null,
           "maePct": null,
-          "maxUpPct": 26.479,
+          "maxUpPct": 31.445,
           "maxDownPct": 0
         },
         "horizons": {
@@ -17801,12 +21427,12 @@
         "referenceDate": "2026-10-13"
       },
       "forward": {
-        "sessions": 33,
-        "lastObservedDate": "2026-11-27",
+        "sessions": 38,
+        "lastObservedDate": "2026-12-04",
         "running": {
           "mfePct": null,
           "maePct": null,
-          "maxUpPct": 26.479,
+          "maxUpPct": 31.445,
           "maxDownPct": 0
         },
         "horizons": {
@@ -17881,8 +21507,8 @@
         "referenceDate": "2026-10-13"
       },
       "forward": {
-        "sessions": 33,
-        "lastObservedDate": "2026-11-27",
+        "sessions": 38,
+        "lastObservedDate": "2026-12-04",
         "running": {
           "mfePct": null,
           "maePct": null,
@@ -17993,8 +21619,8 @@
         "referenceDate": "2026-10-13"
       },
       "forward": {
-        "sessions": 33,
-        "lastObservedDate": "2026-11-27",
+        "sessions": 38,
+        "lastObservedDate": "2026-12-04",
         "running": {
           "mfePct": null,
           "maePct": null,
@@ -18075,8 +21701,8 @@
         "referenceDate": "2026-10-13"
       },
       "forward": {
-        "sessions": 33,
-        "lastObservedDate": "2026-11-27",
+        "sessions": 38,
+        "lastObservedDate": "2026-12-04",
         "running": {
           "mfePct": 0,
           "maePct": -23.039,
@@ -18196,8 +21822,8 @@
         "referenceDate": "2026-10-13"
       },
       "forward": {
-        "sessions": 33,
-        "lastObservedDate": "2026-11-27",
+        "sessions": 38,
+        "lastObservedDate": "2026-12-04",
         "running": {
           "mfePct": 23.039,
           "maePct": 0,
@@ -18277,8 +21903,8 @@
         "referenceDate": "2026-10-13"
       },
       "forward": {
-        "sessions": 33,
-        "lastObservedDate": "2026-11-27",
+        "sessions": 38,
+        "lastObservedDate": "2026-12-04",
         "running": {
           "mfePct": 14.809,
           "maePct": -3.276,
@@ -18399,8 +22025,8 @@
         "referenceDate": "2026-10-13"
       },
       "forward": {
-        "sessions": 33,
-        "lastObservedDate": "2026-11-27",
+        "sessions": 38,
+        "lastObservedDate": "2026-12-04",
         "running": {
           "mfePct": 14.809,
           "maePct": -3.276,
@@ -18479,8 +22105,8 @@
         "referenceDate": "2026-10-13"
       },
       "forward": {
-        "sessions": 33,
-        "lastObservedDate": "2026-11-27",
+        "sessions": 38,
+        "lastObservedDate": "2026-12-04",
         "running": {
           "mfePct": null,
           "maePct": null,
@@ -18591,8 +22217,8 @@
         "referenceDate": "2026-10-13"
       },
       "forward": {
-        "sessions": 33,
-        "lastObservedDate": "2026-11-27",
+        "sessions": 38,
+        "lastObservedDate": "2026-12-04",
         "running": {
           "mfePct": null,
           "maePct": null,
