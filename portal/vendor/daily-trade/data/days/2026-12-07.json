@@ -1,0 +1,206 @@
+{
+ "schema": "traderhome_daily_report_v1",
+ "date": "2026-12-07",
+ "morning": {
+  "date": "2026-12-07",
+  "headline": "历史早间快照（非实时、不可执行）。行情数据日及缓存状态见下方。",
+  "stance": {
+   "label": "历史快照",
+   "summary": "仅供回看，不发布交易候选、触发或仓位建议。"
+  },
+  "riskCap": null,
+  "freshness": [
+   {
+    "name": "场外指数",
+    "date": "2026-12-04",
+    "state": "来源过期（3 自然日）",
+    "ageDays": 3
+   },
+   {
+    "name": "趋势冷热",
+    "date": "2026-12-04",
+    "state": "偏旧（3 自然日）",
+    "ageDays": 3
+   },
+   {
+    "name": "s1",
+    "date": "2026-09-12",
+    "state": "偏旧（86 自然日）",
+    "ageDays": 86
+   },
+   {
+    "name": "s1冲浪筛选",
+    "date": "2026-09-12",
+    "state": "偏旧（86 自然日）",
+    "ageDays": 86
+   },
+   {
+    "name": "13买点",
+    "date": "2026-11-11",
+    "state": "本次扫描失败·历史审计（26 自然日）",
+    "ageDays": 26
+   },
+   {
+    "name": "NQ/ES期权报价/IV",
+    "date": "2026-08-04",
+    "state": "偏旧（125 自然日）",
+    "ageDays": 125
+   },
+   {
+    "name": "美股/ETF期权面",
+    "date": "2026-12-04",
+    "state": "可用（3 自然日）",
+    "ageDays": 3
+   },
+   {
+    "name": "s1 3/5日强制流量排查",
+    "date": "2026-12-07",
+    "state": "最新（0 自然日）",
+    "ageDays": 0
+   },
+   {
+    "name": "BTC/ETH期权面",
+    "date": "2026-12-07",
+    "state": "最新（0 自然日）",
+    "ageDays": 0
+   },
+   {
+    "name": "市场风险三开关",
+    "date": "2026-12-02",
+    "state": "部分覆盖（5 自然日）",
+    "ageDays": 5
+   },
+   {
+    "name": "CME 具名产品日终量/OI",
+    "date": "2026-12-04",
+    "state": "日终汇总·滞后（初步或最终见来源）",
+    "ageDays": 3
+   }
+  ],
+  "classes": [
+   {
+    "name": "美股",
+    "temp": "平",
+    "phase": null,
+    "date": "2026-12-04"
+   },
+   {
+    "name": "美国ETF",
+    "temp": "平",
+    "phase": null,
+    "date": "2026-12-04"
+   },
+   {
+    "name": "商品期货",
+    "temp": "平",
+    "phase": null,
+    "date": "2026-12-04"
+   },
+   {
+    "name": "ETF基金",
+    "temp": "平",
+    "phase": null,
+    "date": "2026-12-04"
+   },
+   {
+    "name": "A股",
+    "temp": "平",
+    "phase": null,
+    "date": "2026-12-04"
+   },
+   {
+    "name": "加密币",
+    "temp": "凉",
+    "phase": "小寒",
+    "date": "2026-12-05"
+   }
+  ],
+  "buys": [],
+  "sells": [],
+  "divergences": [],
+  "unconfirmed": [],
+  "surf": [],
+  "buyPoints": [],
+  "buyPointScanNote": "扫描未完成，旧结果不作为当期信号。",
+  "buyPointErrors": 1,
+  "risk": {
+   "conclusion": null,
+   "questions": [
+    {
+     "question": "现在在哪？（定位洗盘区）",
+     "state": "缺失"
+    },
+    {
+     "question": "油够不够？（检查准备金与流动性）",
+     "state": "红色候选"
+    },
+    {
+     "question": "铃响没响？（检查资本开支二阶导）",
+     "state": "缺失"
+    }
+   ],
+   "liquidity": [
+    {
+     "name": "银行准备金余额",
+     "value": "$2.905T",
+     "date": "2026-12-02 / weekly",
+     "state": "绿色"
+    },
+    {
+     "name": "SOFR - IORB",
+     "value": "+3.0 bp",
+     "date": "2026-12-03 / daily",
+     "state": "黄色观察"
+    },
+    {
+     "name": "美国财政部一般账户（TGA）",
+     "value": "$0.945T",
+     "date": "2026-12-02 / weekly",
+     "state": "绿色"
+    },
+    {
+     "name": "临时回购操作总额代理",
+     "value": "$1M",
+     "date": "2026-12-04 / daily",
+     "state": "需纽约联储确认"
+    }
+   ],
+   "slowMissing": 7,
+   "slowTotal": 7
+  },
+  "crypto": [
+   {
+    "symbol": "BTC",
+    "spot": 46231.54,
+    "dvol": 85.33,
+    "hv30": 68.43,
+    "ivHv": 1.25,
+    "volPc": 0.61,
+    "oiPc": 0.76,
+    "tenor": "11.26D 2026-12-18",
+    "atmIv": 98.13,
+    "rr25": -16.37
+   },
+   {
+    "symbol": "ETH",
+    "spot": 1434.72,
+    "dvol": 89.45,
+    "hv30": 66.78,
+    "ivHv": 1.34,
+    "volPc": 0.54,
+    "oiPc": 0.57,
+    "tenor": "11.26D 2026-12-18",
+    "atmIv": 89.85,
+    "rr25": -21.19
+   }
+  ],
+  "changes": [],
+  "gaps": []
+ },
+ "archival": {
+  "stage": "morning",
+  "marketDataDatesPreserved": true,
+  "generatedAt": "2026-12-07T01:49:43.832Z",
+  "executionAllowed": false
+ }
+}

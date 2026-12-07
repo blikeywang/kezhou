@@ -29,6 +29,17 @@ export function mountLongTerm(selectAsset){
    if(r.bar)st.append(tag('small',r.bar.date+' · 低 '+num(r.bar.low)+' / 高 '+num(r.bar.high)));
    else if(r.lastAvailable)st.append(tag('small','最近可用日 K：'+r.lastAvailable));
    if(r.lastTouch&&r.lastTouch.date!==r.bar?.date)st.append(tag('small','上次触价：'+r.lastTouch.date));
+   const report=(Array.isArray(e.authorObservations)?e.authorObservations:[]).find(o=>o.asset===r.id&&o.level===r.value&&o.reportedOn===e.date&&o.source===e.source);
+   if(report?.authorPriceStatus==='reported_touched'&&report.authorImprovementStatus==='not_met'){
+    st.append(tag('small',e.date+' 原页：作者称已触价；爆破改善条件尚未满足。'));
+    const b=report.independentClosedBar;
+    if(b?.basis==='separate_closed_bar_before_report_not_site_cache'&&b.provider===r.priceRef?.provider&&b.symbol===r.priceRef?.symbol&&b.zone==='UTC'&&b.currency===r.priceRef?.currency&&
+       typeof b.date==='string'&&/^\d{4}-\d{2}-\d{2}$/.test(b.date)&&b.date<=e.date&&Number.isFinite(b.low)&&Number.isFinite(b.high)&&b.low>0&&b.low<=r.value&&r.value<=b.high){
+     const note=tag('small','独立核对（非图表缓存）：'+b.symbol+' · '+b.date+' UTC · 低 '+num(b.low)+' / 高 '+num(b.high)+' '+b.currency+'。');
+     try{const u=new URL(b.source);if(u.origin==='https://data-api.binance.vision'&&u.pathname==='/api/v3/klines'&&!u.username&&!u.password){const link=tag('a','币安日 K');link.href=u.href;link.target='_blank';link.rel='noopener noreferrer';note.append(document.createTextNode(' '),link);}}catch{/* Evidence remains readable without a link. */}
+     st.append(note);
+    }
+   }
    const note=tr.insertCell();note.dataset.label='提醒';note.append(tag('span',r.event?'双条件首次确认 · '+r.event.date:!result.active?'未启用 · 判据待说明':'尚无已确认双条件',r.event?'lt-confirm':''));
    if(r.candidate)note.append(tag('small','当日负转正仅为跨缺页候选'));
    else if(r.nodes.length)note.append(tag('small','最近确认负转正：'+r.nodes.at(-1).date));

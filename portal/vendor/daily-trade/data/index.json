@@ -1,9 +1,69 @@
 {
  "schema": "traderhome_daily_index_v1",
- "exportedAt": "2026-12-04T06:14:58.644Z",
- "sourceStamp": "2026-12-02:b419bfeea2cf7940",
- "latest": "2026-12-02",
+ "exportedAt": "2026-12-07T07:44:10.711Z",
+ "sourceStamp": "2026-12-07:61f6669f78e8e4f6",
+ "latest": "2026-12-07",
  "days": [
+  {
+   "date": "2026-12-07",
+   "stance": "历史快照",
+   "riskCap": null,
+   "headline": "历史早间快照（非实时、不可执行）。行情数据日及缓存状态见下方。",
+   "counts": {
+    "buy": 0,
+    "sell": 0,
+    "divergence": 0,
+    "unconfirmed": 0,
+    "buyPoints": 0,
+    "surfConfirmed": 0
+   },
+   "freshness": {
+    "fresh": 2,
+    "total": 11
+   },
+   "hasMorning": true,
+   "hasEvening": false
+  },
+  {
+   "date": "2026-12-05",
+   "stance": "历史快照",
+   "riskCap": null,
+   "headline": "历史早间快照（非实时、不可执行）。行情数据日及缓存状态见下方。",
+   "counts": {
+    "buy": 0,
+    "sell": 0,
+    "divergence": 0,
+    "unconfirmed": 0,
+    "buyPoints": 0,
+    "surfConfirmed": 0
+   },
+   "freshness": {
+    "fresh": 1,
+    "total": 11
+   },
+   "hasMorning": true,
+   "hasEvening": false
+  },
+  {
+   "date": "2026-12-04",
+   "stance": "历史快照",
+   "riskCap": null,
+   "headline": "历史早间快照（非实时、不可执行）。行情数据日及缓存状态见下方。",
+   "counts": {
+    "buy": 0,
+    "sell": 0,
+    "divergence": 0,
+    "unconfirmed": 0,
+    "buyPoints": 0,
+    "surfConfirmed": 0
+   },
+   "freshness": {
+    "fresh": 1,
+    "total": 11
+   },
+   "hasMorning": true,
+   "hasEvening": false
+  },
   {
    "date": "2026-12-02",
    "stance": null,
