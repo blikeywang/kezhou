@@ -5,6 +5,7 @@ workflow_dispatch is used rather than relying on the best-effort cron queue.
 This clock only asks the existing read-only publisher to run; it never trades.
 """
 import argparse
+import datetime
 import json
 import os
 import re
@@ -48,6 +49,19 @@ def dispatch(repository, workflow, inputs=None):
 
 
 BUSY_STATUSES = ("queued", "in_progress", "waiting", "pending", "requested")
+# pages.yml jobs time out after 8 + 50 minutes, so a run still "busy" after an
+# hour is a GitHub-side ghost (seen 2026-12-07: a run stuck in "queued" that
+# could not be cancelled). Such runs must not block publishing forever.
+STALE_AFTER_SECONDS = 60 * 60
+
+
+def _is_live(run, now):
+    try:
+        created = datetime.datetime.strptime(run["created_at"], "%Y-%m-%dT%H:%M:%SZ")
+    except (KeyError, TypeError, ValueError):
+        return True
+    age = now - created.replace(tzinfo=datetime.timezone.utc).timestamp()
+    return age < STALE_AFTER_SECONDS
 
 
 def publisher_busy(repository, workflow="pages.yml"):
@@ -57,7 +71,8 @@ def publisher_busy(repository, workflow="pages.yml"):
     dispatch every ten minutes only piles more runs behind the stuck one and
     each of them later fails with "Timeout reached" (one failure e-mail per
     run). Skipping the tick lets the running deployment finish; the next tick
-    publishes the newest snapshot anyway. Lookup errors never block publishing.
+    publishes the newest snapshot anyway. Lookup errors never block publishing,
+    and neither do runs older than STALE_AFTER_SECONDS.
     """
     if not _valid_repository(repository):
         raise ValueError("Invalid repository")
@@ -68,7 +83,7 @@ def publisher_busy(repository, workflow="pages.yml"):
         return False
     for status in BUSY_STATUSES:
         request = urllib.request.Request(
-            f"https://api.github.com/repos/{repository}/actions/workflows/{workflow}/runs?status={status}&per_page=1",
+            f"https://api.github.com/repos/{repository}/actions/workflows/{workflow}/runs?status={status}&per_page=20",
             headers={"Authorization": "Bearer " + token, "Accept": "application/vnd.github+json",
                      "X-GitHub-Api-Version": "2022-11-28"},
             method="GET")
@@ -77,7 +92,8 @@ def publisher_busy(repository, workflow="pages.yml"):
                 payload = json.loads(response.read().decode() or "{}")
         except (urllib.error.URLError, ValueError, TimeoutError):
             return False
-        if int(payload.get("total_count") or 0) > 0:
+        now = time.time()
+        if any(_is_live(run, now) for run in payload.get("workflow_runs") or []):
             return True
     return False
 
