@@ -1,15 +1,23 @@
+import json
 import os
+import time
 import unittest
 from unittest.mock import patch, MagicMock
 from publication_clock import dispatch, next_tick, publisher_busy
 
 
-def _opener_with(counts):
-    """Fake opener answering total_count per requested status."""
+def _stamp(age_seconds):
+    return time.strftime("%Y-%m-%dT%H:%M:%SZ", time.gmtime(time.time() - age_seconds))
+
+
+def _opener_with(counts, age_seconds=60):
+    """Fake opener answering N runs of the given age per requested status."""
     def open_(request, timeout=0):
         status = request.full_url.split("status=")[1].split("&")[0]
+        n = counts.get(status, 0)
+        runs = [{"status": status, "created_at": _stamp(age_seconds)} for _ in range(n)]
         response = MagicMock()
-        response.__enter__.return_value.read.return_value = ('{"total_count": %d}' % counts.get(status, 0)).encode()
+        response.__enter__.return_value.read.return_value = json.dumps({"total_count": n, "workflow_runs": runs}).encode()
         return response
     opener = MagicMock()
     opener.open.side_effect = open_
@@ -44,6 +52,12 @@ class PublicationClockTests(unittest.TestCase):
         with patch.dict(os.environ, {"GH_TOKEN": "fixture"}), patch("urllib.request.build_opener", return_value=_opener_with({"in_progress": 1})):
             self.assertTrue(publisher_busy("blikeywang/kezhou"))
         with patch.dict(os.environ, {"GH_TOKEN": "fixture"}), patch("urllib.request.build_opener", return_value=_opener_with({"queued": 2})):
+            self.assertTrue(publisher_busy("blikeywang/kezhou"))
+
+    def test_stale_ghost_run_does_not_block(self):
+        with patch.dict(os.environ, {"GH_TOKEN": "fixture"}), patch("urllib.request.build_opener", return_value=_opener_with({"queued": 1}, age_seconds=7 * 3600)):
+            self.assertFalse(publisher_busy("blikeywang/kezhou"))
+        with patch.dict(os.environ, {"GH_TOKEN": "fixture"}), patch("urllib.request.build_opener", return_value=_opener_with({"queued": 1}, age_seconds=30 * 60)):
             self.assertTrue(publisher_busy("blikeywang/kezhou"))
 
     def test_idle_publisher_or_lookup_error_never_blocks(self):
