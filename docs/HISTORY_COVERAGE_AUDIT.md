@@ -1,6 +1,6 @@
 # Historical Data Coverage Audit
 
-Generated: 2026-12-08T02:13:20Z
+Generated: 2026-12-08T11:16:13Z
 
 Fresh data is not proof of complete lifetime history. No series is certified as fully verified.
 Network genesis is not a market-price start. Provider firstTradeDate is not independent IPO evidence.
@@ -12,132 +12,132 @@ US ADRs, SPAC predecessors, when-issued trades and corporate reorganizations may
 
 | Symbol | Series | Actual first | Actual last | Bars | Verified lifecycle reference | Start status | Suspected gaps | OHLC-invalid bars |
 |---|---|---|---|---:|---|---|---:|---:|
-| BTC | base: Binance 4h | 2017-08-17 | 2026-12-07 | 20383 | [2009-01-03 (network)](https://github.com/bitcoin/bips/blob/master/bip-0085.mediawiki) | network-not-price | 16 | 0 |
+| BTC | base: Binance 4h | 2017-08-17 | 2026-12-08 | 20385 | [2009-01-03 (network)](https://github.com/bitcoin/bips/blob/master/bip-0085.mediawiki) | network-not-price | 16 | 0 |
 | BTC | primary: Binance 1d | 2017-08-17 | 2026-12-07 | 3400 | [2009-01-03 (network)](https://github.com/bitcoin/bips/blob/master/bip-0085.mediawiki) | network-not-price | 0 | 0 |
 | BTC | usd: Coin Metrics 1d | 2010-07-18 | 2026-12-07 | 5987 | [2009-01-03 (network)](https://github.com/bitcoin/bips/blob/master/bip-0085.mediawiki) | network-not-price | 0 | n/a (close-only) |
-| ETH | base: Binance 4h | 2017-08-17 | 2026-12-07 | 20383 | [2015-07-30 (network)](https://blog.ethereum.org/2015/07/30/ethereum-launches) | network-not-price | 16 | 0 |
+| ETH | base: Binance 4h | 2017-08-17 | 2026-12-08 | 20385 | [2015-07-30 (network)](https://blog.ethereum.org/2015/07/30/ethereum-launches) | network-not-price | 16 | 0 |
 | ETH | primary: Binance 1d | 2017-08-17 | 2026-12-07 | 3400 | [2015-07-30 (network)](https://blog.ethereum.org/2015/07/30/ethereum-launches) | network-not-price | 0 | 0 |
 | ETH | usd: Coin Metrics 1d | 2015-08-08 | 2026-12-07 | 4140 | [2015-07-30 (network)](https://blog.ethereum.org/2015/07/30/ethereum-launches) | network-not-price | 0 | n/a (close-only) |
-| SOL | base: Binance 4h | 2020-08-11 | 2026-12-07 | 13859 | unverified | unverified | 0 | 0 |
+| SOL | base: Binance 4h | 2020-08-11 | 2026-12-08 | 13861 | unverified | unverified | 0 | 0 |
 | SOL | primary: Binance 1d | 2020-08-11 | 2026-12-07 | 2310 | unverified | unverified | 0 | 0 |
 | SOL | usd: Coin Metrics 1d | 2020-04-10 | 2026-12-07 | 2433 | unverified | unverified | 0 | n/a (close-only) |
-| BNB | base: Binance 4h | 2017-11-06 | 2026-12-07 | 19898 | unverified | unverified | 16 | 0 |
+| BNB | base: Binance 4h | 2017-11-06 | 2026-12-08 | 19900 | unverified | unverified | 16 | 0 |
 | BNB | primary: Binance 1d | 2017-11-06 | 2026-12-07 | 3319 | unverified | unverified | 0 | 0 |
 | BNB | usd: Coin Metrics 1d | 2017-07-15 | 2026-12-07 | 3433 | unverified | unverified | 0 | n/a (close-only) |
-| XRP | base: Binance 4h | 2018-05-04 | 2026-12-07 | 18829 | unverified | unverified | 9 | 0 |
+| XRP | base: Binance 4h | 2018-05-04 | 2026-12-08 | 18831 | unverified | unverified | 9 | 0 |
 | XRP | primary: Binance 1d | 2018-05-04 | 2026-12-07 | 3140 | unverified | unverified | 0 | 0 |
 | XRP | usd: Coin Metrics 1d | 2014-08-15 | 2026-12-07 | 4498 | unverified | unverified | 0 | n/a (close-only) |
-| DOGE | base: Binance 4h | 2019-07-05 | 2026-12-07 | 16273 | unverified | unverified | 2 | 0 |
+| DOGE | base: Binance 4h | 2019-07-05 | 2026-12-08 | 16275 | unverified | unverified | 2 | 0 |
 | DOGE | primary: Binance 1d | 2019-07-05 | 2026-12-07 | 2713 | unverified | unverified | 0 | 0 |
 | DOGE | usd: Coin Metrics 1d | 2014-01-23 | 2026-12-07 | 4702 | unverified | unverified | 0 | n/a (close-only) |
-| ADA | base: Binance 4h | 2018-04-17 | 2026-12-07 | 18932 | unverified | unverified | 9 | 0 |
+| ADA | base: Binance 4h | 2018-04-17 | 2026-12-08 | 18934 | unverified | unverified | 9 | 0 |
 | ADA | primary: Binance 1d | 2018-04-17 | 2026-12-07 | 3157 | unverified | unverified | 0 | 0 |
 | ADA | usd: Coin Metrics 1d | 2017-12-01 | 2026-12-07 | 3294 | unverified | unverified | 0 | n/a (close-only) |
-| AVAX | base: Binance 4h | 2020-09-22 | 2026-12-07 | 13607 | unverified | unverified | 0 | 0 |
+| AVAX | base: Binance 4h | 2020-09-22 | 2026-12-08 | 13609 | unverified | unverified | 0 | 0 |
 | AVAX | primary: Binance 1d | 2020-09-22 | 2026-12-07 | 2268 | unverified | unverified | 0 | 0 |
 | AVAX | usd: Coin Metrics 1d | 2020-09-23 | 2026-12-07 | 2267 | unverified | unverified | 0 | n/a (close-only) |
-| LINK | base: Binance 4h | 2019-01-16 | 2026-12-07 | 17291 | unverified | unverified | 5 | 0 |
+| LINK | base: Binance 4h | 2019-01-16 | 2026-12-08 | 17293 | unverified | unverified | 5 | 0 |
 | LINK | primary: Binance 1d | 2019-01-16 | 2026-12-07 | 2883 | unverified | unverified | 0 | 0 |
 | LINK | usd: Coin Metrics 1d | 2017-09-29 | 2026-12-07 | 3357 | unverified | unverified | 0 | n/a (close-only) |
-| LTC | base: Binance 4h | 2017-12-13 | 2026-12-07 | 19676 | unverified | unverified | 16 | 0 |
+| LTC | base: Binance 4h | 2017-12-13 | 2026-12-08 | 19678 | unverified | unverified | 16 | 0 |
 | LTC | primary: Binance 1d | 2017-12-13 | 2026-12-07 | 3282 | unverified | unverified | 0 | 0 |
 | LTC | usd: Coin Metrics 1d | 2013-04-01 | 2026-12-07 | 4999 | unverified | unverified | 0 | n/a (close-only) |
-| AAPL | base: Yahoo Finance 1d | 1980-12-12 | 2026-12-04 | 11588 | [1980-12-12 (ipo)](https://investor.apple.com/faq./default.aspx) | start-reached | 0 | 0 |
-| AAPL | primary: Yahoo Finance 1d | 1980-12-12 | 2026-12-04 | 11588 | [1980-12-12 (ipo)](https://investor.apple.com/faq./default.aspx) | start-reached | 0 | 0 |
-| NVDA | base: Yahoo Finance 1d | 1999-01-22 | 2026-12-04 | 7011 | [1999-01-22 (ipo)](https://investor.nvidia.com/investor-resources/faqs/default.aspx?sh_print=yes) | start-reached | 0 | 0 |
-| NVDA | primary: Yahoo Finance 1d | 1999-01-22 | 2026-12-04 | 7011 | [1999-01-22 (ipo)](https://investor.nvidia.com/investor-resources/faqs/default.aspx?sh_print=yes) | start-reached | 0 | 0 |
-| MSFT | base: Yahoo Finance 1d | 1986-03-13 | 2026-12-04 | 10262 | [1986-03-13 (ipo)](https://www.microsoft.com/en-us/investor/faq) | start-reached | 0 | 0 |
-| MSFT | primary: Yahoo Finance 1d | 1986-03-13 | 2026-12-04 | 10262 | [1986-03-13 (ipo)](https://www.microsoft.com/en-us/investor/faq) | start-reached | 0 | 0 |
-| AMZN | base: Yahoo Finance 1d | 1997-05-15 | 2026-12-04 | 7436 | [1997-05-15 (ipo)](https://ir.aboutamazon.com/faqs/default.aspx) | start-reached | 0 | 0 |
-| AMZN | primary: Yahoo Finance 1d | 1997-05-15 | 2026-12-04 | 7436 | [1997-05-15 (ipo)](https://ir.aboutamazon.com/faqs/default.aspx) | start-reached | 0 | 0 |
-| GOOGL | base: Yahoo Finance 1d | 2004-08-19 | 2026-12-04 | 5610 | unverified | unverified | 0 | 0 |
-| GOOGL | primary: Yahoo Finance 1d | 2004-08-19 | 2026-12-04 | 5610 | unverified | unverified | 0 | 0 |
-| META | base: Yahoo Finance 1d | 2012-05-18 | 2026-12-04 | 3658 | unverified | unverified | 0 | 0 |
-| META | primary: Yahoo Finance 1d | 2012-05-18 | 2026-12-04 | 3658 | unverified | unverified | 0 | 0 |
-| TSLA | base: Yahoo Finance 1d | 2010-06-29 | 2026-12-04 | 4135 | unverified | unverified | 0 | 0 |
-| TSLA | primary: Yahoo Finance 1d | 2010-06-29 | 2026-12-04 | 4135 | unverified | unverified | 0 | 0 |
-| AMD | base: Yahoo Finance 1d | 1980-03-17 | 2026-12-04 | 11776 | [1972-09-27 (ipo)](https://ir.amd.com/contacts-faq/faq) | missing-early | 0 | 0 |
-| AMD | primary: Yahoo Finance 1d | 1980-03-17 | 2026-12-04 | 11776 | [1972-09-27 (ipo)](https://ir.amd.com/contacts-faq/faq) | missing-early | 0 | 0 |
-| AVGO | base: Yahoo Finance 1d | 2009-08-06 | 2026-12-04 | 4360 | unverified | unverified | 0 | 0 |
-| AVGO | primary: Yahoo Finance 1d | 2009-08-06 | 2026-12-04 | 4360 | unverified | unverified | 0 | 0 |
-| MU | base: Yahoo Finance 1d | 1984-06-01 | 2026-12-04 | 10711 | unverified | unverified | 0 | 0 |
-| MU | primary: Yahoo Finance 1d | 1984-06-01 | 2026-12-04 | 10711 | unverified | unverified | 0 | 0 |
-| PLTR | base: Yahoo Finance 1d | 2020-09-30 | 2026-12-04 | 1553 | unverified | unverified | 0 | 0 |
-| PLTR | primary: Yahoo Finance 1d | 2020-09-30 | 2026-12-04 | 1553 | unverified | unverified | 0 | 0 |
-| NFLX | base: Yahoo Finance 1d | 2002-05-23 | 2026-12-04 | 6174 | unverified | unverified | 0 | 0 |
-| NFLX | primary: Yahoo Finance 1d | 2002-05-23 | 2026-12-04 | 6174 | unverified | unverified | 0 | 0 |
-| JPM | base: Yahoo Finance 1d | 1980-03-17 | 2026-12-04 | 11776 | unverified | unverified | 0 | 0 |
-| JPM | primary: Yahoo Finance 1d | 1980-03-17 | 2026-12-04 | 11776 | unverified | unverified | 0 | 0 |
-| GS | base: Yahoo Finance 1d | 1999-05-04 | 2026-12-04 | 6941 | unverified | unverified | 0 | 0 |
-| GS | primary: Yahoo Finance 1d | 1999-05-04 | 2026-12-04 | 6941 | unverified | unverified | 0 | 0 |
-| BAC | base: Yahoo Finance 1d | 1973-02-21 | 2026-12-04 | 13562 | unverified | unverified | 0 | 0 |
-| BAC | primary: Yahoo Finance 1d | 1973-02-21 | 2026-12-04 | 13562 | unverified | unverified | 0 | 0 |
-| COIN | base: Yahoo Finance 1d | 2021-04-14 | 2026-12-04 | 1419 | unverified | unverified | 0 | 0 |
-| COIN | primary: Yahoo Finance 1d | 2021-04-14 | 2026-12-04 | 1419 | unverified | unverified | 0 | 0 |
-| MSTR | base: Yahoo Finance 1d | 1998-06-11 | 2026-12-04 | 7166 | unverified | unverified | 0 | 0 |
-| MSTR | primary: Yahoo Finance 1d | 1998-06-11 | 2026-12-04 | 7166 | unverified | unverified | 0 | 0 |
-| TSM | base: Yahoo Finance 1d | 1997-10-09 | 2026-12-04 | 7334 | [1997-10-08 (adr)](https://investor.tsmc.com/english/faq) | missing-early | 0 | 0 |
-| TSM | primary: Yahoo Finance 1d | 1997-10-09 | 2026-12-04 | 7334 | [1997-10-08 (adr)](https://investor.tsmc.com/english/faq) | missing-early | 0 | 0 |
-| ARM | base: Yahoo Finance 1d | 2023-09-14 | 2026-12-04 | 810 | unverified | unverified | 0 | 0 |
-| ARM | primary: Yahoo Finance 1d | 2023-09-14 | 2026-12-04 | 810 | unverified | unverified | 0 | 0 |
-| ASML | base: Yahoo Finance 1d | 1995-03-15 | 2026-12-04 | 7985 | unverified | unverified | 0 | 0 |
-| ASML | primary: Yahoo Finance 1d | 1995-03-15 | 2026-12-04 | 7985 | unverified | unverified | 0 | 0 |
-| QCOM | base: Yahoo Finance 1d | 1991-12-13 | 2026-12-04 | 8806 | unverified | unverified | 0 | 0 |
-| QCOM | primary: Yahoo Finance 1d | 1991-12-13 | 2026-12-04 | 8806 | unverified | unverified | 0 | 0 |
-| INTC | base: Yahoo Finance 1d | 1980-03-17 | 2026-12-04 | 11776 | [1971-10-13 (ipo)](https://www.intc.com/stock-info/faq) | missing-early | 0 | 0 |
-| INTC | primary: Yahoo Finance 1d | 1980-03-17 | 2026-12-04 | 11776 | [1971-10-13 (ipo)](https://www.intc.com/stock-info/faq) | missing-early | 0 | 0 |
-| AMAT | base: Yahoo Finance 1d | 1980-03-17 | 2026-12-04 | 11776 | [1972-10-05 (ipo)](https://ir.appliedmaterials.com/shareholder-services/investor-faqs/) | missing-early | 0 | 0 |
-| AMAT | primary: Yahoo Finance 1d | 1980-03-17 | 2026-12-04 | 11776 | [1972-10-05 (ipo)](https://ir.appliedmaterials.com/shareholder-services/investor-faqs/) | missing-early | 0 | 0 |
-| SMCI | base: Yahoo Finance 1d | 2007-03-29 | 2026-12-04 | 4954 | unverified | unverified | 0 | 0 |
-| SMCI | primary: Yahoo Finance 1d | 2007-03-29 | 2026-12-04 | 4954 | unverified | unverified | 0 | 0 |
-| ORCL | base: Yahoo Finance 1d | 1986-03-12 | 2026-12-04 | 10263 | [1986-03-12 (ipo)](https://investor.oracle.com/faq/default.aspx) | start-reached | 0 | 0 |
-| ORCL | primary: Yahoo Finance 1d | 1986-03-12 | 2026-12-04 | 10263 | [1986-03-12 (ipo)](https://investor.oracle.com/faq/default.aspx) | start-reached | 0 | 0 |
-| CRM | base: Yahoo Finance 1d | 2004-06-23 | 2026-12-04 | 5650 | unverified | unverified | 0 | 0 |
-| CRM | primary: Yahoo Finance 1d | 2004-06-23 | 2026-12-04 | 5650 | unverified | unverified | 0 | 0 |
-| ADBE | base: Yahoo Finance 1d | 1986-08-13 | 2026-12-04 | 10156 | [1986-08-20 (ipo)](https://www.adobe.com/investor-relations/faq.html) | before-reference | 0 | 0 |
-| ADBE | primary: Yahoo Finance 1d | 1986-08-13 | 2026-12-04 | 10156 | [1986-08-20 (ipo)](https://www.adobe.com/investor-relations/faq.html) | before-reference | 0 | 0 |
-| NOW | base: Yahoo Finance 1d | 2012-06-29 | 2026-12-04 | 3629 | unverified | unverified | 0 | 0 |
-| NOW | primary: Yahoo Finance 1d | 2012-06-29 | 2026-12-04 | 3629 | unverified | unverified | 0 | 0 |
-| CRWD | base: Yahoo Finance 1d | 2019-06-12 | 2026-12-04 | 1882 | unverified | unverified | 0 | 0 |
-| CRWD | primary: Yahoo Finance 1d | 2019-06-12 | 2026-12-04 | 1882 | unverified | unverified | 0 | 0 |
-| PANW | base: Yahoo Finance 1d | 2012-07-20 | 2026-12-04 | 3615 | unverified | unverified | 0 | 0 |
-| PANW | primary: Yahoo Finance 1d | 2012-07-20 | 2026-12-04 | 3615 | unverified | unverified | 0 | 0 |
-| NET | base: Yahoo Finance 1d | 2019-09-13 | 2026-12-04 | 1817 | unverified | unverified | 0 | 0 |
-| NET | primary: Yahoo Finance 1d | 2019-09-13 | 2026-12-04 | 1817 | unverified | unverified | 0 | 0 |
-| SNOW | base: Yahoo Finance 1d | 2020-09-16 | 2026-12-04 | 1563 | unverified | unverified | 0 | 0 |
-| SNOW | primary: Yahoo Finance 1d | 2020-09-16 | 2026-12-04 | 1563 | unverified | unverified | 0 | 0 |
-| DDOG | base: Yahoo Finance 1d | 2019-09-19 | 2026-12-04 | 1813 | unverified | unverified | 0 | 0 |
-| DDOG | primary: Yahoo Finance 1d | 2019-09-19 | 2026-12-04 | 1813 | unverified | unverified | 0 | 0 |
-| UBER | base: Yahoo Finance 1d | 2019-05-10 | 2026-12-04 | 1904 | unverified | unverified | 0 | 0 |
-| UBER | primary: Yahoo Finance 1d | 2019-05-10 | 2026-12-04 | 1904 | unverified | unverified | 0 | 0 |
-| ABNB | base: Yahoo Finance 1d | 2020-12-10 | 2026-12-04 | 1503 | unverified | unverified | 0 | 0 |
-| ABNB | primary: Yahoo Finance 1d | 2020-12-10 | 2026-12-04 | 1503 | unverified | unverified | 0 | 0 |
-| SHOP | base: Yahoo Finance 1d | 2015-05-20 | 2026-12-04 | 2904 | unverified | unverified | 0 | 0 |
-| SHOP | primary: Yahoo Finance 1d | 2015-05-20 | 2026-12-04 | 2904 | unverified | unverified | 0 | 0 |
-| SPOT | base: Yahoo Finance 1d | 2018-04-03 | 2026-12-04 | 2182 | unverified | unverified | 0 | 0 |
-| SPOT | primary: Yahoo Finance 1d | 2018-04-03 | 2026-12-04 | 2182 | unverified | unverified | 0 | 0 |
-| PYPL | base: Yahoo Finance 1d | 2015-07-06 | 2026-12-04 | 2873 | unverified | unverified | 0 | 0 |
-| PYPL | primary: Yahoo Finance 1d | 2015-07-06 | 2026-12-04 | 2873 | unverified | unverified | 0 | 0 |
-| HOOD | base: Yahoo Finance 1d | 2021-07-29 | 2026-12-04 | 1345 | unverified | unverified | 0 | 0 |
-| HOOD | primary: Yahoo Finance 1d | 2021-07-29 | 2026-12-04 | 1345 | unverified | unverified | 0 | 0 |
-| SOFI | base: Yahoo Finance 1d | 2021-01-04 | 2026-12-04 | 1488 | [2021-06-01 (operating-ticker)](https://www.nasdaqtrader.com/TraderNews.aspx?id=dtn2021-21) | before-reference | 0 | 0 |
-| SOFI | primary: Yahoo Finance 1d | 2021-01-04 | 2026-12-04 | 1488 | [2021-06-01 (operating-ticker)](https://www.nasdaqtrader.com/TraderNews.aspx?id=dtn2021-21) | before-reference | 0 | 0 |
-| RDDT | base: Yahoo Finance 1d | 2024-03-21 | 2026-12-04 | 680 | unverified | unverified | 0 | 0 |
-| RDDT | primary: Yahoo Finance 1d | 2024-03-21 | 2026-12-04 | 680 | unverified | unverified | 0 | 0 |
-| RKLB | base: Yahoo Finance 1d | 2020-11-24 | 2026-12-04 | 1514 | [2021-08-25 (operating-ticker)](https://investors.rocketlabcorp.com/static-files/8dfd352c-0070-4ffd-9c5e-966bf4cdcc21) | before-reference | 0 | 0 |
-| RKLB | primary: Yahoo Finance 1d | 2020-11-24 | 2026-12-04 | 1514 | [2021-08-25 (operating-ticker)](https://investors.rocketlabcorp.com/static-files/8dfd352c-0070-4ffd-9c5e-966bf4cdcc21) | before-reference | 0 | 0 |
-| ASTS | base: Yahoo Finance 1d | 2019-11-01 | 2026-12-04 | 1782 | [2021-04-07 (operating-ticker)](https://www.nasdaqtrader.com/TraderNews.aspx?id=ECA2021-59) | before-reference | 0 | 0 |
-| ASTS | primary: Yahoo Finance 1d | 2019-11-01 | 2026-12-04 | 1782 | [2021-04-07 (operating-ticker)](https://www.nasdaqtrader.com/TraderNews.aspx?id=ECA2021-59) | before-reference | 0 | 0 |
-| IONQ | base: Yahoo Finance 1d | 2021-01-04 | 2026-12-04 | 1488 | [2021-10-01 (operating-ticker)](https://www.ionq.com/news/october-01-2021-ionq-listed-on-nyse) | before-reference | 0 | 0 |
-| IONQ | primary: Yahoo Finance 1d | 2021-01-04 | 2026-12-04 | 1488 | [2021-10-01 (operating-ticker)](https://www.ionq.com/news/october-01-2021-ionq-listed-on-nyse) | before-reference | 0 | 0 |
-| APP | base: Yahoo Finance 1d | 2021-04-15 | 2026-12-04 | 1418 | unverified | unverified | 0 | 0 |
-| APP | primary: Yahoo Finance 1d | 2021-04-15 | 2026-12-04 | 1418 | unverified | unverified | 0 | 0 |
-| DUOL | base: Yahoo Finance 1d | 2021-07-28 | 2026-12-04 | 1346 | unverified | unverified | 0 | 0 |
-| DUOL | primary: Yahoo Finance 1d | 2021-07-28 | 2026-12-04 | 1346 | unverified | unverified | 0 | 0 |
-| BABA | base: Yahoo Finance 1d | 2014-09-19 | 2026-12-04 | 3071 | unverified | unverified | 0 | 0 |
-| BABA | primary: Yahoo Finance 1d | 2014-09-19 | 2026-12-04 | 3071 | unverified | unverified | 0 | 0 |
-| PDD | base: Yahoo Finance 1d | 2018-07-26 | 2026-12-04 | 2102 | unverified | unverified | 0 | 0 |
-| PDD | primary: Yahoo Finance 1d | 2018-07-26 | 2026-12-04 | 2102 | unverified | unverified | 0 | 0 |
+| AAPL | base: Yahoo Finance 1d | 1980-12-12 | 2026-12-07 | 11589 | [1980-12-12 (ipo)](https://investor.apple.com/faq./default.aspx) | start-reached | 0 | 0 |
+| AAPL | primary: Yahoo Finance 1d | 1980-12-12 | 2026-12-07 | 11589 | [1980-12-12 (ipo)](https://investor.apple.com/faq./default.aspx) | start-reached | 0 | 0 |
+| NVDA | base: Yahoo Finance 1d | 1999-01-22 | 2026-12-07 | 7012 | [1999-01-22 (ipo)](https://investor.nvidia.com/investor-resources/faqs/default.aspx?sh_print=yes) | start-reached | 0 | 0 |
+| NVDA | primary: Yahoo Finance 1d | 1999-01-22 | 2026-12-07 | 7012 | [1999-01-22 (ipo)](https://investor.nvidia.com/investor-resources/faqs/default.aspx?sh_print=yes) | start-reached | 0 | 0 |
+| MSFT | base: Yahoo Finance 1d | 1986-03-13 | 2026-12-07 | 10263 | [1986-03-13 (ipo)](https://www.microsoft.com/en-us/investor/faq) | start-reached | 0 | 0 |
+| MSFT | primary: Yahoo Finance 1d | 1986-03-13 | 2026-12-07 | 10263 | [1986-03-13 (ipo)](https://www.microsoft.com/en-us/investor/faq) | start-reached | 0 | 0 |
+| AMZN | base: Yahoo Finance 1d | 1997-05-15 | 2026-12-07 | 7437 | [1997-05-15 (ipo)](https://ir.aboutamazon.com/faqs/default.aspx) | start-reached | 0 | 0 |
+| AMZN | primary: Yahoo Finance 1d | 1997-05-15 | 2026-12-07 | 7437 | [1997-05-15 (ipo)](https://ir.aboutamazon.com/faqs/default.aspx) | start-reached | 0 | 0 |
+| GOOGL | base: Yahoo Finance 1d | 2004-08-19 | 2026-12-07 | 5611 | unverified | unverified | 0 | 0 |
+| GOOGL | primary: Yahoo Finance 1d | 2004-08-19 | 2026-12-07 | 5611 | unverified | unverified | 0 | 0 |
+| META | base: Yahoo Finance 1d | 2012-05-18 | 2026-12-07 | 3659 | unverified | unverified | 0 | 0 |
+| META | primary: Yahoo Finance 1d | 2012-05-18 | 2026-12-07 | 3659 | unverified | unverified | 0 | 0 |
+| TSLA | base: Yahoo Finance 1d | 2010-06-29 | 2026-12-07 | 4136 | unverified | unverified | 0 | 0 |
+| TSLA | primary: Yahoo Finance 1d | 2010-06-29 | 2026-12-07 | 4136 | unverified | unverified | 0 | 0 |
+| AMD | base: Yahoo Finance 1d | 1980-03-17 | 2026-12-07 | 11777 | [1972-09-27 (ipo)](https://ir.amd.com/contacts-faq/faq) | missing-early | 0 | 0 |
+| AMD | primary: Yahoo Finance 1d | 1980-03-17 | 2026-12-07 | 11777 | [1972-09-27 (ipo)](https://ir.amd.com/contacts-faq/faq) | missing-early | 0 | 0 |
+| AVGO | base: Yahoo Finance 1d | 2009-08-06 | 2026-12-07 | 4361 | unverified | unverified | 0 | 0 |
+| AVGO | primary: Yahoo Finance 1d | 2009-08-06 | 2026-12-07 | 4361 | unverified | unverified | 0 | 0 |
+| MU | base: Yahoo Finance 1d | 1984-06-01 | 2026-12-07 | 10712 | unverified | unverified | 0 | 0 |
+| MU | primary: Yahoo Finance 1d | 1984-06-01 | 2026-12-07 | 10712 | unverified | unverified | 0 | 0 |
+| PLTR | base: Yahoo Finance 1d | 2020-09-30 | 2026-12-07 | 1554 | unverified | unverified | 0 | 0 |
+| PLTR | primary: Yahoo Finance 1d | 2020-09-30 | 2026-12-07 | 1554 | unverified | unverified | 0 | 0 |
+| NFLX | base: Yahoo Finance 1d | 2002-05-23 | 2026-12-07 | 6175 | unverified | unverified | 0 | 0 |
+| NFLX | primary: Yahoo Finance 1d | 2002-05-23 | 2026-12-07 | 6175 | unverified | unverified | 0 | 0 |
+| JPM | base: Yahoo Finance 1d | 1980-03-17 | 2026-12-07 | 11777 | unverified | unverified | 0 | 0 |
+| JPM | primary: Yahoo Finance 1d | 1980-03-17 | 2026-12-07 | 11777 | unverified | unverified | 0 | 0 |
+| GS | base: Yahoo Finance 1d | 1999-05-04 | 2026-12-07 | 6942 | unverified | unverified | 0 | 0 |
+| GS | primary: Yahoo Finance 1d | 1999-05-04 | 2026-12-07 | 6942 | unverified | unverified | 0 | 0 |
+| BAC | base: Yahoo Finance 1d | 1973-02-21 | 2026-12-07 | 13563 | unverified | unverified | 0 | 0 |
+| BAC | primary: Yahoo Finance 1d | 1973-02-21 | 2026-12-07 | 13563 | unverified | unverified | 0 | 0 |
+| COIN | base: Yahoo Finance 1d | 2021-04-14 | 2026-12-07 | 1420 | unverified | unverified | 0 | 0 |
+| COIN | primary: Yahoo Finance 1d | 2021-04-14 | 2026-12-07 | 1420 | unverified | unverified | 0 | 0 |
+| MSTR | base: Yahoo Finance 1d | 1998-06-11 | 2026-12-07 | 7167 | unverified | unverified | 0 | 0 |
+| MSTR | primary: Yahoo Finance 1d | 1998-06-11 | 2026-12-07 | 7167 | unverified | unverified | 0 | 0 |
+| TSM | base: Yahoo Finance 1d | 1997-10-09 | 2026-12-07 | 7335 | [1997-10-08 (adr)](https://investor.tsmc.com/english/faq) | missing-early | 0 | 0 |
+| TSM | primary: Yahoo Finance 1d | 1997-10-09 | 2026-12-07 | 7335 | [1997-10-08 (adr)](https://investor.tsmc.com/english/faq) | missing-early | 0 | 0 |
+| ARM | base: Yahoo Finance 1d | 2023-09-14 | 2026-12-07 | 811 | unverified | unverified | 0 | 0 |
+| ARM | primary: Yahoo Finance 1d | 2023-09-14 | 2026-12-07 | 811 | unverified | unverified | 0 | 0 |
+| ASML | base: Yahoo Finance 1d | 1995-03-15 | 2026-12-07 | 7986 | unverified | unverified | 0 | 0 |
+| ASML | primary: Yahoo Finance 1d | 1995-03-15 | 2026-12-07 | 7986 | unverified | unverified | 0 | 0 |
+| QCOM | base: Yahoo Finance 1d | 1991-12-13 | 2026-12-07 | 8807 | unverified | unverified | 0 | 0 |
+| QCOM | primary: Yahoo Finance 1d | 1991-12-13 | 2026-12-07 | 8807 | unverified | unverified | 0 | 0 |
+| INTC | base: Yahoo Finance 1d | 1980-03-17 | 2026-12-07 | 11777 | [1971-10-13 (ipo)](https://www.intc.com/stock-info/faq) | missing-early | 0 | 0 |
+| INTC | primary: Yahoo Finance 1d | 1980-03-17 | 2026-12-07 | 11777 | [1971-10-13 (ipo)](https://www.intc.com/stock-info/faq) | missing-early | 0 | 0 |
+| AMAT | base: Yahoo Finance 1d | 1980-03-17 | 2026-12-07 | 11777 | [1972-10-05 (ipo)](https://ir.appliedmaterials.com/shareholder-services/investor-faqs/) | missing-early | 0 | 0 |
+| AMAT | primary: Yahoo Finance 1d | 1980-03-17 | 2026-12-07 | 11777 | [1972-10-05 (ipo)](https://ir.appliedmaterials.com/shareholder-services/investor-faqs/) | missing-early | 0 | 0 |
+| SMCI | base: Yahoo Finance 1d | 2007-03-29 | 2026-12-07 | 4955 | unverified | unverified | 0 | 0 |
+| SMCI | primary: Yahoo Finance 1d | 2007-03-29 | 2026-12-07 | 4955 | unverified | unverified | 0 | 0 |
+| ORCL | base: Yahoo Finance 1d | 1986-03-12 | 2026-12-07 | 10264 | [1986-03-12 (ipo)](https://investor.oracle.com/faq/default.aspx) | start-reached | 0 | 0 |
+| ORCL | primary: Yahoo Finance 1d | 1986-03-12 | 2026-12-07 | 10264 | [1986-03-12 (ipo)](https://investor.oracle.com/faq/default.aspx) | start-reached | 0 | 0 |
+| CRM | base: Yahoo Finance 1d | 2004-06-23 | 2026-12-07 | 5651 | unverified | unverified | 0 | 0 |
+| CRM | primary: Yahoo Finance 1d | 2004-06-23 | 2026-12-07 | 5651 | unverified | unverified | 0 | 0 |
+| ADBE | base: Yahoo Finance 1d | 1986-08-13 | 2026-12-07 | 10157 | [1986-08-20 (ipo)](https://www.adobe.com/investor-relations/faq.html) | before-reference | 0 | 0 |
+| ADBE | primary: Yahoo Finance 1d | 1986-08-13 | 2026-12-07 | 10157 | [1986-08-20 (ipo)](https://www.adobe.com/investor-relations/faq.html) | before-reference | 0 | 0 |
+| NOW | base: Yahoo Finance 1d | 2012-06-29 | 2026-12-07 | 3630 | unverified | unverified | 0 | 0 |
+| NOW | primary: Yahoo Finance 1d | 2012-06-29 | 2026-12-07 | 3630 | unverified | unverified | 0 | 0 |
+| CRWD | base: Yahoo Finance 1d | 2019-06-12 | 2026-12-07 | 1883 | unverified | unverified | 0 | 0 |
+| CRWD | primary: Yahoo Finance 1d | 2019-06-12 | 2026-12-07 | 1883 | unverified | unverified | 0 | 0 |
+| PANW | base: Yahoo Finance 1d | 2012-07-20 | 2026-12-07 | 3616 | unverified | unverified | 0 | 0 |
+| PANW | primary: Yahoo Finance 1d | 2012-07-20 | 2026-12-07 | 3616 | unverified | unverified | 0 | 0 |
+| NET | base: Yahoo Finance 1d | 2019-09-13 | 2026-12-07 | 1818 | unverified | unverified | 0 | 0 |
+| NET | primary: Yahoo Finance 1d | 2019-09-13 | 2026-12-07 | 1818 | unverified | unverified | 0 | 0 |
+| SNOW | base: Yahoo Finance 1d | 2020-09-16 | 2026-12-07 | 1564 | unverified | unverified | 0 | 0 |
+| SNOW | primary: Yahoo Finance 1d | 2020-09-16 | 2026-12-07 | 1564 | unverified | unverified | 0 | 0 |
+| DDOG | base: Yahoo Finance 1d | 2019-09-19 | 2026-12-07 | 1814 | unverified | unverified | 0 | 0 |
+| DDOG | primary: Yahoo Finance 1d | 2019-09-19 | 2026-12-07 | 1814 | unverified | unverified | 0 | 0 |
+| UBER | base: Yahoo Finance 1d | 2019-05-10 | 2026-12-07 | 1905 | unverified | unverified | 0 | 0 |
+| UBER | primary: Yahoo Finance 1d | 2019-05-10 | 2026-12-07 | 1905 | unverified | unverified | 0 | 0 |
+| ABNB | base: Yahoo Finance 1d | 2020-12-10 | 2026-12-07 | 1504 | unverified | unverified | 0 | 0 |
+| ABNB | primary: Yahoo Finance 1d | 2020-12-10 | 2026-12-07 | 1504 | unverified | unverified | 0 | 0 |
+| SHOP | base: Yahoo Finance 1d | 2015-05-20 | 2026-12-07 | 2905 | unverified | unverified | 0 | 0 |
+| SHOP | primary: Yahoo Finance 1d | 2015-05-20 | 2026-12-07 | 2905 | unverified | unverified | 0 | 0 |
+| SPOT | base: Yahoo Finance 1d | 2018-04-03 | 2026-12-07 | 2183 | unverified | unverified | 0 | 0 |
+| SPOT | primary: Yahoo Finance 1d | 2018-04-03 | 2026-12-07 | 2183 | unverified | unverified | 0 | 0 |
+| PYPL | base: Yahoo Finance 1d | 2015-07-06 | 2026-12-07 | 2874 | unverified | unverified | 0 | 0 |
+| PYPL | primary: Yahoo Finance 1d | 2015-07-06 | 2026-12-07 | 2874 | unverified | unverified | 0 | 0 |
+| HOOD | base: Yahoo Finance 1d | 2021-07-29 | 2026-12-07 | 1346 | unverified | unverified | 0 | 0 |
+| HOOD | primary: Yahoo Finance 1d | 2021-07-29 | 2026-12-07 | 1346 | unverified | unverified | 0 | 0 |
+| SOFI | base: Yahoo Finance 1d | 2021-01-04 | 2026-12-07 | 1489 | [2021-06-01 (operating-ticker)](https://www.nasdaqtrader.com/TraderNews.aspx?id=dtn2021-21) | before-reference | 0 | 0 |
+| SOFI | primary: Yahoo Finance 1d | 2021-01-04 | 2026-12-07 | 1489 | [2021-06-01 (operating-ticker)](https://www.nasdaqtrader.com/TraderNews.aspx?id=dtn2021-21) | before-reference | 0 | 0 |
+| RDDT | base: Yahoo Finance 1d | 2024-03-21 | 2026-12-07 | 681 | unverified | unverified | 0 | 0 |
+| RDDT | primary: Yahoo Finance 1d | 2024-03-21 | 2026-12-07 | 681 | unverified | unverified | 0 | 0 |
+| RKLB | base: Yahoo Finance 1d | 2020-11-24 | 2026-12-07 | 1515 | [2021-08-25 (operating-ticker)](https://investors.rocketlabcorp.com/static-files/8dfd352c-0070-4ffd-9c5e-966bf4cdcc21) | before-reference | 0 | 0 |
+| RKLB | primary: Yahoo Finance 1d | 2020-11-24 | 2026-12-07 | 1515 | [2021-08-25 (operating-ticker)](https://investors.rocketlabcorp.com/static-files/8dfd352c-0070-4ffd-9c5e-966bf4cdcc21) | before-reference | 0 | 0 |
+| ASTS | base: Yahoo Finance 1d | 2019-11-01 | 2026-12-07 | 1783 | [2021-04-07 (operating-ticker)](https://www.nasdaqtrader.com/TraderNews.aspx?id=ECA2021-59) | before-reference | 0 | 0 |
+| ASTS | primary: Yahoo Finance 1d | 2019-11-01 | 2026-12-07 | 1783 | [2021-04-07 (operating-ticker)](https://www.nasdaqtrader.com/TraderNews.aspx?id=ECA2021-59) | before-reference | 0 | 0 |
+| IONQ | base: Yahoo Finance 1d | 2021-01-04 | 2026-12-07 | 1489 | [2021-10-01 (operating-ticker)](https://www.ionq.com/news/october-01-2021-ionq-listed-on-nyse) | before-reference | 0 | 0 |
+| IONQ | primary: Yahoo Finance 1d | 2021-01-04 | 2026-12-07 | 1489 | [2021-10-01 (operating-ticker)](https://www.ionq.com/news/october-01-2021-ionq-listed-on-nyse) | before-reference | 0 | 0 |
+| APP | base: Yahoo Finance 1d | 2021-04-15 | 2026-12-07 | 1419 | unverified | unverified | 0 | 0 |
+| APP | primary: Yahoo Finance 1d | 2021-04-15 | 2026-12-07 | 1419 | unverified | unverified | 0 | 0 |
+| DUOL | base: Yahoo Finance 1d | 2021-07-28 | 2026-12-07 | 1347 | unverified | unverified | 0 | 0 |
+| DUOL | primary: Yahoo Finance 1d | 2021-07-28 | 2026-12-07 | 1347 | unverified | unverified | 0 | 0 |
+| BABA | base: Yahoo Finance 1d | 2014-09-19 | 2026-12-07 | 3072 | unverified | unverified | 0 | 0 |
+| BABA | primary: Yahoo Finance 1d | 2014-09-19 | 2026-12-07 | 3072 | unverified | unverified | 0 | 0 |
+| PDD | base: Yahoo Finance 1d | 2018-07-26 | 2026-12-07 | 2103 | unverified | unverified | 0 | 0 |
+| PDD | primary: Yahoo Finance 1d | 2018-07-26 | 2026-12-07 | 2103 | unverified | unverified | 0 | 0 |
 | NDX | base: Yahoo Finance 1d | 1985-10-01 | 2026-12-07 | 10376 | unverified | unverified | 0 | 0 |
 | NDX | primary: Yahoo Finance 1d | 1985-10-01 | 2026-12-07 | 10376 | unverified | unverified | 0 | 0 |
 | SPX | base: Yahoo Finance 1d | 1927-12-30 | 2026-12-07 | 24851 | unverified | unverified | 0 | 0 |
@@ -146,38 +146,38 @@ US ADRs, SPAC predecessors, when-issued trades and corporate reorganizations may
 | DJI | primary: Yahoo Finance 1d | 1992-01-02 | 2026-12-07 | 8795 | unverified | unverified | 0 | 0 |
 | RUT | base: Yahoo Finance 1d | 1987-09-10 | 2026-12-07 | 9885 | unverified | unverified | 0 | 0 |
 | RUT | primary: Yahoo Finance 1d | 1987-09-10 | 2026-12-07 | 9885 | unverified | unverified | 0 | 0 |
-| QQQ | base: Yahoo Finance 1d | 1999-03-10 | 2026-12-04 | 6979 | unverified | unverified | 0 | 0 |
-| QQQ | primary: Yahoo Finance 1d | 1999-03-10 | 2026-12-04 | 6979 | unverified | unverified | 0 | 0 |
-| SPY | base: Yahoo Finance 1d | 1993-01-29 | 2026-12-04 | 8521 | unverified | unverified | 0 | 0 |
-| SPY | primary: Yahoo Finance 1d | 1993-01-29 | 2026-12-04 | 8521 | unverified | unverified | 0 | 0 |
-| IWM | base: Yahoo Finance 1d | 2000-05-26 | 2026-12-04 | 6671 | unverified | unverified | 0 | 0 |
-| IWM | primary: Yahoo Finance 1d | 2000-05-26 | 2026-12-04 | 6671 | unverified | unverified | 0 | 0 |
-| DIA | base: Yahoo Finance 1d | 1998-01-20 | 2026-12-04 | 7265 | unverified | unverified | 0 | 0 |
-| DIA | primary: Yahoo Finance 1d | 1998-01-20 | 2026-12-04 | 7265 | unverified | unverified | 0 | 0 |
-| NQ | base: Yahoo Finance 1d | 2000-09-18 | 2026-12-04 | 6619 | [1999-06-21 (product)](https://www.cmegroup.com/media-room/historical-first-trade-dates.html) | missing-early | not audited | 24 |
-| NQ | primary: Yahoo Finance 1d | 2000-09-18 | 2026-12-04 | 6619 | [1999-06-21 (product)](https://www.cmegroup.com/media-room/historical-first-trade-dates.html) | missing-early | not audited | 24 |
-| ES | base: Yahoo Finance 1d | 2000-09-18 | 2026-12-04 | 6619 | [1997-09-09 (product)](https://www.cmegroup.com/media-room/historical-first-trade-dates.html) | missing-early | not audited | 10 |
-| ES | primary: Yahoo Finance 1d | 2000-09-18 | 2026-12-04 | 6619 | [1997-09-09 (product)](https://www.cmegroup.com/media-room/historical-first-trade-dates.html) | missing-early | not audited | 10 |
-| YM | base: Yahoo Finance 1d | 2002-04-05 | 2026-12-04 | 6210 | unverified | unverified | not audited | 7 |
-| YM | primary: Yahoo Finance 1d | 2002-04-05 | 2026-12-04 | 6210 | unverified | unverified | not audited | 7 |
-| RTY | base: Yahoo Finance 1d | 2017-07-10 | 2026-12-04 | 2369 | unverified | unverified | not audited | 0 |
-| RTY | primary: Yahoo Finance 1d | 2017-07-10 | 2026-12-04 | 2369 | unverified | unverified | not audited | 0 |
-| GC | base: Yahoo Finance 1d | 2000-08-30 | 2026-12-04 | 6592 | unverified | unverified | not audited | 441 |
-| GC | primary: Yahoo Finance 1d | 2000-08-30 | 2026-12-04 | 6592 | unverified | unverified | not audited | 441 |
-| SI | base: Yahoo Finance 1d | 2000-08-30 | 2026-12-04 | 6593 | unverified | unverified | not audited | 243 |
-| SI | primary: Yahoo Finance 1d | 2000-08-30 | 2026-12-04 | 6593 | unverified | unverified | not audited | 243 |
-| GLD | base: Yahoo Finance 1d | 2004-11-18 | 2026-12-04 | 5546 | unverified | unverified | 0 | 0 |
-| GLD | primary: Yahoo Finance 1d | 2004-11-18 | 2026-12-04 | 5546 | unverified | unverified | 0 | 0 |
-| SLV | base: Yahoo Finance 1d | 2006-04-28 | 2026-12-04 | 5184 | unverified | unverified | 0 | 0 |
-| SLV | primary: Yahoo Finance 1d | 2006-04-28 | 2026-12-04 | 5184 | unverified | unverified | 0 | 0 |
-| USO | base: Yahoo Finance 1d | 2006-04-10 | 2026-12-04 | 5197 | unverified | unverified | 0 | 0 |
-| USO | primary: Yahoo Finance 1d | 2006-04-10 | 2026-12-04 | 5197 | unverified | unverified | 0 | 0 |
-| UNG | base: Yahoo Finance 1d | 2007-04-18 | 2026-12-04 | 4941 | unverified | unverified | 0 | 0 |
-| UNG | primary: Yahoo Finance 1d | 2007-04-18 | 2026-12-04 | 4941 | unverified | unverified | 0 | 0 |
-| DBC | base: Yahoo Finance 1d | 2006-02-06 | 2026-12-04 | 5241 | unverified | unverified | 0 | 0 |
-| DBC | primary: Yahoo Finance 1d | 2006-02-06 | 2026-12-04 | 5241 | unverified | unverified | 0 | 0 |
-| CPER | base: Yahoo Finance 1d | 2011-11-15 | 2026-12-04 | 3785 | unverified | unverified | 0 | 0 |
-| CPER | primary: Yahoo Finance 1d | 2011-11-15 | 2026-12-04 | 3785 | unverified | unverified | 0 | 0 |
+| QQQ | base: Yahoo Finance 1d | 1999-03-10 | 2026-12-07 | 6980 | unverified | unverified | 0 | 0 |
+| QQQ | primary: Yahoo Finance 1d | 1999-03-10 | 2026-12-07 | 6980 | unverified | unverified | 0 | 0 |
+| SPY | base: Yahoo Finance 1d | 1993-01-29 | 2026-12-07 | 8522 | unverified | unverified | 0 | 0 |
+| SPY | primary: Yahoo Finance 1d | 1993-01-29 | 2026-12-07 | 8522 | unverified | unverified | 0 | 0 |
+| IWM | base: Yahoo Finance 1d | 2000-05-26 | 2026-12-07 | 6672 | unverified | unverified | 0 | 0 |
+| IWM | primary: Yahoo Finance 1d | 2000-05-26 | 2026-12-07 | 6672 | unverified | unverified | 0 | 0 |
+| DIA | base: Yahoo Finance 1d | 1998-01-20 | 2026-12-07 | 7266 | unverified | unverified | 0 | 0 |
+| DIA | primary: Yahoo Finance 1d | 1998-01-20 | 2026-12-07 | 7266 | unverified | unverified | 0 | 0 |
+| NQ | base: Yahoo Finance 1d | 2000-09-18 | 2026-12-07 | 6620 | [1999-06-21 (product)](https://www.cmegroup.com/media-room/historical-first-trade-dates.html) | missing-early | not audited | 24 |
+| NQ | primary: Yahoo Finance 1d | 2000-09-18 | 2026-12-07 | 6620 | [1999-06-21 (product)](https://www.cmegroup.com/media-room/historical-first-trade-dates.html) | missing-early | not audited | 24 |
+| ES | base: Yahoo Finance 1d | 2000-09-18 | 2026-12-07 | 6620 | [1997-09-09 (product)](https://www.cmegroup.com/media-room/historical-first-trade-dates.html) | missing-early | not audited | 10 |
+| ES | primary: Yahoo Finance 1d | 2000-09-18 | 2026-12-07 | 6620 | [1997-09-09 (product)](https://www.cmegroup.com/media-room/historical-first-trade-dates.html) | missing-early | not audited | 10 |
+| YM | base: Yahoo Finance 1d | 2002-04-05 | 2026-12-07 | 6211 | unverified | unverified | not audited | 7 |
+| YM | primary: Yahoo Finance 1d | 2002-04-05 | 2026-12-07 | 6211 | unverified | unverified | not audited | 7 |
+| RTY | base: Yahoo Finance 1d | 2017-07-10 | 2026-12-07 | 2370 | unverified | unverified | not audited | 0 |
+| RTY | primary: Yahoo Finance 1d | 2017-07-10 | 2026-12-07 | 2370 | unverified | unverified | not audited | 0 |
+| GC | base: Yahoo Finance 1d | 2000-08-30 | 2026-12-07 | 6593 | unverified | unverified | not audited | 441 |
+| GC | primary: Yahoo Finance 1d | 2000-08-30 | 2026-12-07 | 6593 | unverified | unverified | not audited | 441 |
+| SI | base: Yahoo Finance 1d | 2000-08-30 | 2026-12-07 | 6594 | unverified | unverified | not audited | 243 |
+| SI | primary: Yahoo Finance 1d | 2000-08-30 | 2026-12-07 | 6594 | unverified | unverified | not audited | 243 |
+| GLD | base: Yahoo Finance 1d | 2004-11-18 | 2026-12-07 | 5547 | unverified | unverified | 0 | 0 |
+| GLD | primary: Yahoo Finance 1d | 2004-11-18 | 2026-12-07 | 5547 | unverified | unverified | 0 | 0 |
+| SLV | base: Yahoo Finance 1d | 2006-04-28 | 2026-12-07 | 5185 | unverified | unverified | 0 | 0 |
+| SLV | primary: Yahoo Finance 1d | 2006-04-28 | 2026-12-07 | 5185 | unverified | unverified | 0 | 0 |
+| USO | base: Yahoo Finance 1d | 2006-04-10 | 2026-12-07 | 5198 | unverified | unverified | 0 | 0 |
+| USO | primary: Yahoo Finance 1d | 2006-04-10 | 2026-12-07 | 5198 | unverified | unverified | 0 | 0 |
+| UNG | base: Yahoo Finance 1d | 2007-04-18 | 2026-12-07 | 4942 | unverified | unverified | 0 | 0 |
+| UNG | primary: Yahoo Finance 1d | 2007-04-18 | 2026-12-07 | 4942 | unverified | unverified | 0 | 0 |
+| DBC | base: Yahoo Finance 1d | 2006-02-06 | 2026-12-07 | 5242 | unverified | unverified | 0 | 0 |
+| DBC | primary: Yahoo Finance 1d | 2006-02-06 | 2026-12-07 | 5242 | unverified | unverified | 0 | 0 |
+| CPER | base: Yahoo Finance 1d | 2011-11-15 | 2026-12-07 | 3786 | unverified | unverified | 0 | 0 |
+| CPER | primary: Yahoo Finance 1d | 2011-11-15 | 2026-12-07 | 3786 | unverified | unverified | 0 | 0 |
 
 ## Gap Samples
 
