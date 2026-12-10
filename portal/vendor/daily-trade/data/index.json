@@ -1,9 +1,19 @@
 {
  "schema": "traderhome_daily_index_v1",
- "exportedAt": "2026-12-07T07:47:33.900Z",
- "sourceStamp": "2026-12-07:9e905ab3875fee97",
- "latest": "2026-12-07",
+ "exportedAt": "2026-12-10T13:41:26.613Z",
+ "sourceStamp": "2026-12-10:f732779215f239ff",
+ "latest": "2026-12-10",
  "days": [
+  {
+   "date": "2026-12-10",
+   "stance": null,
+   "riskCap": null,
+   "headline": "历史晚间快照（非实时、不可执行）",
+   "counts": null,
+   "freshness": null,
+   "hasMorning": false,
+   "hasEvening": true
+  },
   {
    "date": "2026-12-07",
    "stance": "历史快照",
@@ -1436,28 +1446,17 @@
   }
  ],
  "archiveImport": {
-  "mode": "existing_reports_only",
+  "mode": "validated_evening_only",
   "dates": [
-   "2026-11-11",
-   "2026-11-12",
-   "2026-11-13",
-   "2026-11-14",
-   "2026-11-15",
-   "2026-11-16",
-   "2026-11-17",
-   "2026-11-18",
-   "2026-11-19"
+   "2026-12-10"
   ],
-  "preservedExistingDays": 60,
+  "preservedExistingDays": 74,
+  "stampBasis": "public_evening_git_blob",
   "preserved": [
-   "latest-extras.json",
-   "trend-heatmap.json"
-  ],
-  "sanitizedDiagnostic": {
-   "date": "2026-11-13",
-   "field": "morning.gaps[10]",
-   "reason": "local runtime path removed; scan-failure warning retained"
-  },
-  "stampBasis": "archive-only sanitized day payloads, not a refresh of source datasets"
+   "prior report rows",
+   "historical day files",
+   "latest extras",
+   "heatmap"
+  ]
  }
 }
