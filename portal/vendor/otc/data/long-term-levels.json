@@ -1771,6 +1771,495 @@
           }
         }
       ]
+    },
+    {
+      "date": "2026-12-08",
+      "source": "https://serious-club-96d.notion.site/430019fe17e080f889f7dc7bc17777e1",
+      "knownAt": "2026-12-10T16:55:12+08:00",
+      "sourceEditedAt": "2026-12-08T14:04:19.025Z",
+      "horizon": "超过一年",
+      "levels": [
+        {
+          "id": "黄金Xau",
+          "label": "黄金",
+          "value": 2910,
+          "since": "2026-11-23",
+          "priceRef": null
+        },
+        {
+          "id": "白银Xag",
+          "label": "白银",
+          "value": 27,
+          "since": "2026-11-23",
+          "priceRef": null
+        },
+        {
+          "id": "美股纳指OTC",
+          "label": "纳斯达克指数",
+          "value": 20950,
+          "since": "2026-11-23",
+          "priceRef": null
+        },
+        {
+          "id": "BTC",
+          "label": "BTC",
+          "value": 45600,
+          "since": "2026-11-23",
+          "priceRef": {
+            "provider": "binance",
+            "symbol": "BTCUSDT",
+            "currency": "USDT",
+            "zone": "UTC"
+          }
+        },
+        {
+          "id": "ETH",
+          "label": "ETH",
+          "value": 1017,
+          "since": "2026-11-23",
+          "priceRef": {
+            "provider": "binance",
+            "symbol": "ETHUSDT",
+            "currency": "USDT",
+            "zone": "UTC"
+          }
+        },
+        {
+          "id": "zec",
+          "label": "ZEC",
+          "value": 391,
+          "since": "2026-11-23",
+          "priceRef": {
+            "provider": "binance",
+            "symbol": "ZECUSDT",
+            "currency": "USDT",
+            "zone": "UTC"
+          }
+        },
+        {
+          "id": "SOL",
+          "label": "SOL",
+          "value": 45,
+          "since": "2026-11-28",
+          "priceRef": {
+            "provider": "binance",
+            "symbol": "SOLUSDT",
+            "currency": "USDT",
+            "zone": "UTC"
+          }
+        },
+        {
+          "id": "hype",
+          "label": "HYPE",
+          "value": 49,
+          "since": "2026-11-24",
+          "priceRef": {
+            "provider": "binance",
+            "symbol": "HYPEUSDT",
+            "currency": "USDT",
+            "zone": "UTC"
+          }
+        },
+        {
+          "id": "Axti",
+          "label": "AXTI",
+          "value": 12.7,
+          "since": "2026-11-23",
+          "priceRef": {
+            "provider": "yahoo",
+            "symbol": "AXTI",
+            "currency": "USD",
+            "zone": "America/New_York"
+          }
+        },
+        {
+          "id": "Mu",
+          "label": "MU",
+          "value": 315,
+          "since": "2026-11-23",
+          "priceRef": {
+            "provider": "yahoo",
+            "symbol": "MU",
+            "currency": "USD",
+            "zone": "America/New_York"
+          }
+        },
+        {
+          "id": "hood",
+          "label": "HOOD",
+          "value": 44.3,
+          "since": "2026-11-23",
+          "priceRef": {
+            "provider": "yahoo",
+            "symbol": "HOOD",
+            "currency": "USD",
+            "zone": "America/New_York"
+          }
+        },
+        {
+          "id": "TSM",
+          "label": "TSM",
+          "value": 259.5,
+          "since": "2026-11-23",
+          "priceRef": {
+            "provider": "yahoo",
+            "symbol": "TSM",
+            "currency": "USD",
+            "zone": "America/New_York"
+          }
+        }
+      ],
+      "authorObservations": [
+        {
+          "asset": "BTC",
+          "level": 45600,
+          "reportedOn": "2026-12-08",
+          "reportedTouchDate": null,
+          "source": "https://serious-club-96d.notion.site/430019fe17e080f889f7dc7bc17777e1",
+          "authorPriceStatus": "reported_touched",
+          "authorImprovementStatus": "not_met",
+          "authorComparisonBasis": null,
+          "independentClosedBar": {
+            "provider": "binance",
+            "symbol": "BTCUSDT",
+            "zone": "UTC",
+            "currency": "USDT",
+            "date": "2026-12-04",
+            "low": 42000.0,
+            "high": 53637.54,
+            "source": "https://data-api.binance.vision/api/v3/klines?symbol=BTCUSDT&interval=1d&startTime=1795478400000&endTime=1796515199999&limit=12",
+            "checkedAt": "2026-12-07T02:43:03+00:00",
+            "basis": "separate_closed_bar_before_report_not_site_cache"
+          }
+        }
+      ]
+    },
+    {
+      "date": "2026-12-09",
+      "source": "https://serious-club-96d.notion.site/431019fe17e08001ab8fc5eb365589e9",
+      "knownAt": "2026-12-10T21:41:32+08:00",
+      "sourceEditedAt": "2026-12-09T13:24:08.338Z",
+      "horizon": "超过一年",
+      "levels": [
+        {
+          "id": "黄金Xau",
+          "label": "黄金",
+          "value": 2910,
+          "since": "2026-11-23",
+          "priceRef": null
+        },
+        {
+          "id": "白银Xag",
+          "label": "白银",
+          "value": 27,
+          "since": "2026-11-23",
+          "priceRef": null
+        },
+        {
+          "id": "美股纳指OTC",
+          "label": "纳斯达克指数",
+          "value": 20950,
+          "since": "2026-11-23",
+          "priceRef": null
+        },
+        {
+          "id": "BTC",
+          "label": "BTC",
+          "value": 45600,
+          "since": "2026-11-23",
+          "priceRef": {
+            "provider": "binance",
+            "symbol": "BTCUSDT",
+            "currency": "USDT",
+            "zone": "UTC"
+          }
+        },
+        {
+          "id": "ETH",
+          "label": "ETH",
+          "value": 1017,
+          "since": "2026-11-23",
+          "priceRef": {
+            "provider": "binance",
+            "symbol": "ETHUSDT",
+            "currency": "USDT",
+            "zone": "UTC"
+          }
+        },
+        {
+          "id": "zec",
+          "label": "ZEC",
+          "value": 391,
+          "since": "2026-11-23",
+          "priceRef": {
+            "provider": "binance",
+            "symbol": "ZECUSDT",
+            "currency": "USDT",
+            "zone": "UTC"
+          }
+        },
+        {
+          "id": "SOL",
+          "label": "SOL",
+          "value": 45,
+          "since": "2026-11-28",
+          "priceRef": {
+            "provider": "binance",
+            "symbol": "SOLUSDT",
+            "currency": "USDT",
+            "zone": "UTC"
+          }
+        },
+        {
+          "id": "hype",
+          "label": "HYPE",
+          "value": 49,
+          "since": "2026-11-24",
+          "priceRef": {
+            "provider": "binance",
+            "symbol": "HYPEUSDT",
+            "currency": "USDT",
+            "zone": "UTC"
+          }
+        },
+        {
+          "id": "Axti",
+          "label": "AXTI",
+          "value": 12.7,
+          "since": "2026-11-23",
+          "priceRef": {
+            "provider": "yahoo",
+            "symbol": "AXTI",
+            "currency": "USD",
+            "zone": "America/New_York"
+          }
+        },
+        {
+          "id": "Mu",
+          "label": "MU",
+          "value": 315,
+          "since": "2026-11-23",
+          "priceRef": {
+            "provider": "yahoo",
+            "symbol": "MU",
+            "currency": "USD",
+            "zone": "America/New_York"
+          }
+        },
+        {
+          "id": "hood",
+          "label": "HOOD",
+          "value": 44.3,
+          "since": "2026-11-23",
+          "priceRef": {
+            "provider": "yahoo",
+            "symbol": "HOOD",
+            "currency": "USD",
+            "zone": "America/New_York"
+          }
+        },
+        {
+          "id": "TSM",
+          "label": "TSM",
+          "value": 259.5,
+          "since": "2026-11-23",
+          "priceRef": {
+            "provider": "yahoo",
+            "symbol": "TSM",
+            "currency": "USD",
+            "zone": "America/New_York"
+          }
+        }
+      ],
+      "authorObservations": [
+        {
+          "asset": "BTC",
+          "level": 45600,
+          "reportedOn": "2026-12-09",
+          "reportedTouchDate": null,
+          "source": "https://serious-club-96d.notion.site/431019fe17e08001ab8fc5eb365589e9",
+          "authorPriceStatus": "reported_touched",
+          "authorImprovementStatus": "reported_met",
+          "authorComparisonBasis": null,
+          "independentClosedBar": {
+            "provider": "binance",
+            "symbol": "BTCUSDT",
+            "zone": "UTC",
+            "currency": "USDT",
+            "date": "2026-12-04",
+            "low": 42000.0,
+            "high": 53637.54,
+            "source": "https://data-api.binance.vision/api/v3/klines?symbol=BTCUSDT&interval=1d&startTime=1795478400000&endTime=1796515199999&limit=12",
+            "checkedAt": "2026-12-07T02:43:03+00:00",
+            "basis": "separate_closed_bar_before_report_not_site_cache"
+          },
+          "authorDualConditionStatus": "reported_met",
+          "reportedFor": "BTC",
+          "reportedImprovementDate": null,
+          "sourceText": "已触达双条件",
+          "independentDualConditionConfirmed": false
+        }
+      ]
+    },
+    {
+      "date": "2026-12-10",
+      "source": "https://serious-club-96d.notion.site/432019fe17e0806bb1ded92cb0594fa6",
+      "knownAt": "2026-12-11T08:06:44+08:00",
+      "sourceEditedAt": "2026-12-10T16:22:02.325Z",
+      "horizon": "超过一年",
+      "levels": [
+        {
+          "id": "黄金Xau",
+          "label": "黄金",
+          "value": 2910,
+          "since": "2026-11-23",
+          "priceRef": null
+        },
+        {
+          "id": "白银Xag",
+          "label": "白银",
+          "value": 27,
+          "since": "2026-11-23",
+          "priceRef": null
+        },
+        {
+          "id": "美股纳指OTC",
+          "label": "纳斯达克指数",
+          "value": 20950,
+          "since": "2026-11-23",
+          "priceRef": null
+        },
+        {
+          "id": "BTC",
+          "label": "BTC",
+          "value": 45600,
+          "since": "2026-11-23",
+          "priceRef": {
+            "provider": "binance",
+            "symbol": "BTCUSDT",
+            "currency": "USDT",
+            "zone": "UTC"
+          }
+        },
+        {
+          "id": "ETH",
+          "label": "ETH",
+          "value": 1017,
+          "since": "2026-11-23",
+          "priceRef": {
+            "provider": "binance",
+            "symbol": "ETHUSDT",
+            "currency": "USDT",
+            "zone": "UTC"
+          }
+        },
+        {
+          "id": "zec",
+          "label": "ZEC",
+          "value": 391,
+          "since": "2026-11-23",
+          "priceRef": {
+            "provider": "binance",
+            "symbol": "ZECUSDT",
+            "currency": "USDT",
+            "zone": "UTC"
+          }
+        },
+        {
+          "id": "SOL",
+          "label": "SOL",
+          "value": 45,
+          "since": "2026-11-28",
+          "priceRef": {
+            "provider": "binance",
+            "symbol": "SOLUSDT",
+            "currency": "USDT",
+            "zone": "UTC"
+          }
+        },
+        {
+          "id": "hype",
+          "label": "HYPE",
+          "value": 49,
+          "since": "2026-11-24",
+          "priceRef": {
+            "provider": "binance",
+            "symbol": "HYPEUSDT",
+            "currency": "USDT",
+            "zone": "UTC"
+          }
+        },
+        {
+          "id": "Axti",
+          "label": "AXTI",
+          "value": 12.7,
+          "since": "2026-11-23",
+          "priceRef": {
+            "provider": "yahoo",
+            "symbol": "AXTI",
+            "currency": "USD",
+            "zone": "America/New_York"
+          }
+        },
+        {
+          "id": "Mu",
+          "label": "MU",
+          "value": 315,
+          "since": "2026-11-23",
+          "priceRef": {
+            "provider": "yahoo",
+            "symbol": "MU",
+            "currency": "USD",
+            "zone": "America/New_York"
+          }
+        },
+        {
+          "id": "hood",
+          "label": "HOOD",
+          "value": 44.3,
+          "since": "2026-11-23",
+          "priceRef": {
+            "provider": "yahoo",
+            "symbol": "HOOD",
+            "currency": "USD",
+            "zone": "America/New_York"
+          }
+        },
+        {
+          "id": "TSM",
+          "label": "TSM",
+          "value": 259.5,
+          "since": "2026-11-23",
+          "priceRef": {
+            "provider": "yahoo",
+            "symbol": "TSM",
+            "currency": "USD",
+            "zone": "America/New_York"
+          }
+        }
+      ],
+      "authorObservations": [
+        {
+          "asset": "BTC",
+          "level": 45600,
+          "reportedOn": "2026-12-10",
+          "source": "https://serious-club-96d.notion.site/432019fe17e0806bb1ded92cb0594fa6",
+          "sourceText": "已触达条件",
+          "authorConditionStatus": "reported_unspecified",
+          "authorPriceStatus": "unspecified",
+          "authorImprovementStatus": "unspecified",
+          "authorDualConditionStatus": "unspecified",
+          "authorComparisonBasis": null,
+          "reportedTouchDate": null,
+          "independentDualConditionConfirmed": false,
+          "previousExplicitReport": {
+            "date": "2026-12-09",
+            "source": "https://serious-club-96d.notion.site/431019fe17e08001ab8fc5eb365589e9",
+            "sourceText": "已触达双条件"
+          },
+          "duplicateEvent": false
+        }
+      ]
     }
   ],
   "rules": [

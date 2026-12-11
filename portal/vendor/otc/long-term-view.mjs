@@ -18,7 +18,7 @@ export function mountLongTerm(selectAsset){
   const e=result.edition;v.textContent=e.date+' 版 · '+result.rows.length+' 个价位';
   const touched=result.rows.filter(r=>r.priceState==='touched').length;
   const covered=result.rows.filter(r=>r.bar).length;
-  summary.textContent=(result.active?'已按有来源的判据核查。':'节点改善口径待作者说明：仅标记触价，不发双条件提醒。')+' 观察截至 '+asOf+'；'+(covered?'当日可核对 '+covered+'/'+result.rows.length+' 项，其中触价 '+touched+' 项。':'当日暂无可判定触价的完整日 K。');
+  summary.textContent=(result.active?'已按有来源的判据核查。':'节点改善口径待作者说明：系统只核对触价，不自动判定双条件。')+' 观察截至 '+asOf+'；'+(covered?'当日可核对 '+covered+'/'+result.rows.length+' 项，其中触价 '+touched+' 项。':'当日暂无可判定触价的完整日 K。');
   const table=tag('table',null,'lt-table');table.setAttribute('aria-label','远期谢林点及验证状态');const h=table.createTHead().insertRow();for(const x of ['标的 / 行情口径','远期点位','触价核对','双条件提醒']){const th=tag('th',x);th.scope='col';h.append(th);}
   const body=table.createTBody();for(const r of result.rows){
    const tr=body.insertRow();const name=tr.insertCell();const pick=tag('button',r.label,'lt-pick');pick.type='button';pick.setAttribute('aria-label','在日线图查看'+r.label);pick.onclick=()=>{selectAsset(r.id);$('assetSelect').focus();};name.append(pick);
@@ -41,6 +41,16 @@ export function mountLongTerm(selectAsset){
     }
    }
    const note=tr.insertCell();note.dataset.label='提醒';note.append(tag('span',r.event?'双条件首次确认 · '+r.event.date:!result.active?'未启用 · 判据待说明':'尚无已确认双条件',r.event?'lt-confirm':''));
+   if(report?.authorPriceStatus==='reported_touched'&&report.authorImprovementStatus==='reported_met'&&report.authorDualConditionStatus==='reported_met'){
+    const byAuthor=tag('small');byAuthor.append(tag('strong',e.date+' 原页：作者标注「已触达双条件」。'));
+    note.append(byAuthor,tag('small','这是作者对该标的的判定，不是系统独立确认的触发事件。'));
+   }
+   if(report?.authorConditionStatus==='reported_unspecified'&&report.authorDualConditionStatus==='unspecified'){
+    const byAuthor=tag('small');byAuthor.append(tag('strong',e.date+' 原页：「已触达条件」，未说明是哪一项。'));note.append(byAuthor);
+    const prior=report.previousExplicitReport;
+    const earlier=prior&&book.editions.find(p=>p.date===prior.date&&p.date<e.date&&p.source===prior.source);
+    if(earlier?.authorObservations?.some(o=>o.asset===r.id&&o.level===r.value&&o.source===earlier.source&&o.reportedOn===earlier.date&&o.authorDualConditionStatus==='reported_met'))note.append(tag('small',earlier.date+' 作者曾明确标注「已触达双条件」；本期不另记触发，也不据此撤销前日报告。'));
+   }
    if(r.candidate)note.append(tag('small','当日负转正仅为跨缺页候选'));
    else if(r.nodes.length)note.append(tag('small','最近确认负转正：'+r.nodes.at(-1).date));
   }
