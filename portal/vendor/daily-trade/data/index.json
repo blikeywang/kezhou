@@ -1,9 +1,29 @@
 {
  "schema": "traderhome_daily_index_v1",
- "exportedAt": "2026-12-10T13:41:26.613Z",
- "sourceStamp": "2026-12-10:f732779215f239ff",
- "latest": "2026-12-10",
+ "exportedAt": "2026-12-11T00:22:25.579Z",
+ "sourceStamp": "2026-12-11:cd212e8a76b5dc6b",
+ "latest": "2026-12-11",
  "days": [
+  {
+   "date": "2026-12-11",
+   "stance": "历史快照",
+   "riskCap": null,
+   "headline": "历史早间快照（非实时、不可执行）。各数据日期及缺口见下方。",
+   "counts": {
+    "buy": 0,
+    "sell": 0,
+    "divergence": 0,
+    "unconfirmed": 0,
+    "buyPoints": 0,
+    "surfConfirmed": 0
+   },
+   "freshness": {
+    "fresh": 2,
+    "total": 11
+   },
+   "hasMorning": true,
+   "hasEvening": false
+  },
   {
    "date": "2026-12-10",
    "stance": null,
@@ -32,7 +52,7 @@
     "total": 11
    },
    "hasMorning": true,
-   "hasEvening": false
+   "hasEvening": true
   },
   {
    "date": "2026-12-05",
@@ -89,6 +109,26 @@
    "stance": null,
    "riskCap": null,
    "headline": null,
+   "counts": null,
+   "freshness": null,
+   "hasMorning": false,
+   "hasEvening": true
+  },
+  {
+   "date": "2026-11-29",
+   "stance": null,
+   "riskCap": null,
+   "headline": "历史晚间快照（非实时、不可执行）",
+   "counts": null,
+   "freshness": null,
+   "hasMorning": false,
+   "hasEvening": true
+  },
+  {
+   "date": "2026-11-27",
+   "stance": null,
+   "riskCap": null,
+   "headline": "历史晚间快照（非实时、不可执行）",
    "counts": null,
    "freshness": null,
    "hasMorning": false,
@@ -1446,15 +1486,17 @@
   }
  ],
  "archiveImport": {
-  "mode": "validated_evening_only",
+  "mode": "validated_morning_and_historical_evening_backfill",
   "dates": [
-   "2026-12-10"
+   "2026-11-27",
+   "2026-11-29",
+   "2026-12-07",
+   "2026-12-11"
   ],
-  "preservedExistingDays": 74,
-  "stampBasis": "public_evening_git_blob",
+  "preservedExistingDays": 75,
+  "stampBasis": "latest_public_day_git_blob",
   "preserved": [
-   "prior report rows",
-   "historical day files",
+   "prior report content",
    "latest extras",
    "heatmap"
   ]
