@@ -1,7 +1,7 @@
 {
  "schema": "traderhome_daily_index_v1",
- "exportedAt": "2026-12-11T00:22:25.579Z",
- "sourceStamp": "2026-12-11:cd212e8a76b5dc6b",
+ "exportedAt": "2026-12-12T02:54:22.771Z",
+ "sourceStamp": "2026-12-11:842ea9d42f34d809",
  "latest": "2026-12-11",
  "days": [
   {
@@ -22,7 +22,7 @@
     "total": 11
    },
    "hasMorning": true,
-   "hasEvening": false
+   "hasEvening": true
   },
   {
    "date": "2026-12-10",

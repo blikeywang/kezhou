@@ -148,5 +148,56 @@
   "marketDataDatesPreserved": true,
   "generatedAt": "2026-12-11T00:21:12.000Z",
   "executionAllowed": false
+ },
+ "evening": {
+  "date": "2026-12-11",
+  "collected": "2026-12-11 19:33",
+  "offline": false,
+  "classes": [
+   {
+    "name": "A股",
+    "date": "2026-12-11",
+    "temp": "平",
+    "phase": null,
+    "change": "不变"
+   },
+   {
+    "name": "ETF基金",
+    "date": "2026-12-11",
+    "temp": "平",
+    "phase": null,
+    "change": "不变"
+   },
+   {
+    "name": "美股",
+    "date": "2026-12-10",
+    "temp": "凉",
+    "phase": null,
+    "change": "平 → 凉"
+   },
+   {
+    "name": "商品期货",
+    "date": "2026-12-11",
+    "temp": "凉",
+    "phase": null,
+    "change": "平 → 凉"
+   },
+   {
+    "name": "加密币",
+    "date": "2026-12-10",
+    "temp": "凉",
+    "phase": null,
+    "change": "平/立春 → 凉"
+   },
+   {
+    "name": "美国ETF",
+    "date": "2026-12-10",
+    "temp": "凉",
+    "phase": null,
+    "change": "平 → 凉"
+   }
+  ],
+  "warmToHot": [],
+  "s1": []
  }
 }
