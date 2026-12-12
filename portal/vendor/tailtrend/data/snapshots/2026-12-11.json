@@ -1,0 +1,4741 @@
+{
+  "schema": "traderhome_tailtrend_snapshot_v1",
+  "version": 3,
+  "frameworkVersion": "0.3.1",
+  "dataAsOf": "2026-12-11",
+  "tradingDate": "2026-12-11",
+  "runAt": "2026-12-12T03:41:36.985Z",
+  "asOf": "2026-12-12T03:41:36.985Z",
+  "engineVersion": "48f07b7102529207b6c3e8f630fba809fffd5916",
+  "engineDirty": false,
+  "engineSourceHash": "52ba29622d20f10b502e5c455c91fb4401e6c5cfe7d9cb3a0db4e1287b2240e8",
+  "paramsHash": "51eef8b0961306a43386dd29a282ff25392becab2c32cf42fab32a587d848228",
+  "mode": "complete",
+  "source": "Longbridge Securities",
+  "sourceMethod": "daily OHLCV · forward adjusted · regular session · 360 bars",
+  "signalTimeframe": "daily_close",
+  "universe": {
+    "version": "us-liquid-research-v1",
+    "description": "TailTrend Lab 初始影子观察池；指数 ETF 仅用于市场背景，其余为高流动性美股与 SPXC 个案。",
+    "requested": 30,
+    "published": 30,
+    "symbols": [
+      "SPY.US",
+      "QQQ.US",
+      "IWM.US",
+      "DIA.US",
+      "AAPL.US",
+      "MSFT.US",
+      "NVDA.US",
+      "AVGO.US",
+      "AMD.US",
+      "MU.US",
+      "GOOGL.US",
+      "META.US",
+      "AMZN.US",
+      "NFLX.US",
+      "TSLA.US",
+      "CRM.US",
+      "ORCL.US",
+      "JPM.US",
+      "BAC.US",
+      "GS.US",
+      "V.US",
+      "MA.US",
+      "LLY.US",
+      "UNH.US",
+      "WMT.US",
+      "COST.US",
+      "HD.US",
+      "XOM.US",
+      "CVX.US",
+      "SPXC.US"
+    ]
+  },
+  "summary": {
+    "records": 30,
+    "actionable": 0,
+    "blocked": 5,
+    "bucketCounts": {
+      "TREND_ACCEPTED_WATCH": 1,
+      "BREAKOUT_FAILURE_WATCH": 1,
+      "BREAKDOWN_RISK": 1,
+      "EVENT_QUARANTINE": 2,
+      "EDGE_OBSERVE": 17,
+      "NO_TRADE_MIDDLE": 8
+    },
+    "stateCounts": {
+      "TREND_ACCEPTED": 1,
+      "UPPER_TAIL_REJECTED": 1,
+      "LOWER_TAIL_BREAKDOWN": 1,
+      "EVENT_QUARANTINE": 2,
+      "DOWNTREND_COVER_ZONE": 5,
+      "LOWER_TAIL_FALLING": 9,
+      "UPPER_TAIL_DECISION": 3,
+      "RANGE_MIDDLE": 8
+    }
+  },
+  "transitions": [
+    {
+      "symbol": "COST.US",
+      "from": "TREND_ACCEPTED",
+      "to": "UPPER_TAIL_REJECTED",
+      "at": "2026-12-11",
+      "reason": "盘中触及上尾后，收盘退回 1066.293 下方"
+    },
+    {
+      "symbol": "CRM.US",
+      "from": "LOWER_TAIL_FALLING",
+      "to": "LOWER_TAIL_BREAKDOWN",
+      "at": "2026-12-11",
+      "reason": "收盘低于下沿破位线 164.656"
+    },
+    {
+      "symbol": "CVX.US",
+      "from": "RANGE_MIDDLE",
+      "to": "EVENT_QUARANTINE",
+      "at": "2026-12-11",
+      "reason": "开盘缺口 1.88 ATR，超过 1.5 ATR 隔离线"
+    },
+    {
+      "symbol": "XOM.US",
+      "from": "LOWER_TAIL_RECLAIMED",
+      "to": "EVENT_QUARANTINE",
+      "at": "2026-12-11",
+      "reason": "开盘缺口 1.72 ATR，超过 1.5 ATR 隔离线"
+    },
+    {
+      "symbol": "BAC.US",
+      "from": "LOWER_TAIL_FALLING",
+      "to": "DOWNTREND_COVER_ZONE",
+      "at": "2026-12-11",
+      "reason": "此前发生下沿破位，当前回到下尾附近并较前收盘改善"
+    },
+    {
+      "symbol": "GOOGL.US",
+      "from": "RANGE_MIDDLE",
+      "to": "LOWER_TAIL_FALLING",
+      "at": "2026-12-11",
+      "reason": "冻结下沿 282.792；结构稳定 0/5 日"
+    },
+    {
+      "symbol": "GS.US",
+      "from": "LOWER_TAIL_FALLING",
+      "to": "DOWNTREND_COVER_ZONE",
+      "at": "2026-12-11",
+      "reason": "此前发生下沿破位，当前回到下尾附近并较前收盘改善"
+    },
+    {
+      "symbol": "ORCL.US",
+      "from": "LOWER_TAIL_FALLING",
+      "to": "DOWNTREND_COVER_ZONE",
+      "at": "2026-12-11",
+      "reason": "此前发生下沿破位，当前回到下尾附近并较前收盘改善"
+    },
+    {
+      "symbol": "AMD.US",
+      "from": "RANGE_MIDDLE",
+      "to": "LOWER_TAIL_FALLING",
+      "at": "2026-12-11",
+      "reason": "冻结下沿 428.024；结构稳定 4/5 日"
+    },
+    {
+      "symbol": "DIA.US",
+      "from": "RANGE_MIDDLE",
+      "to": "LOWER_TAIL_FALLING",
+      "at": "2026-12-11",
+      "reason": "冻结下沿 490.722；结构稳定 1/5 日"
+    },
+    {
+      "symbol": "NVDA.US",
+      "from": "LOWER_TAIL_FALLING",
+      "to": "DOWNTREND_COVER_ZONE",
+      "at": "2026-12-11",
+      "reason": "此前发生下沿破位，当前回到下尾附近并较前收盘改善"
+    },
+    {
+      "symbol": "QQQ.US",
+      "from": "RANGE_MIDDLE",
+      "to": "LOWER_TAIL_FALLING",
+      "at": "2026-12-11",
+      "reason": "冻结下沿 637.555；结构稳定 2/5 日"
+    },
+    {
+      "symbol": "SPY.US",
+      "from": "RANGE_MIDDLE",
+      "to": "DOWNTREND_COVER_ZONE",
+      "at": "2026-12-11",
+      "reason": "此前发生下沿破位，当前回到下尾附近并较前收盘改善"
+    },
+    {
+      "symbol": "TSLA.US",
+      "from": "TREND_ACCEPTED",
+      "to": "LOWER_TAIL_FALLING",
+      "at": "2026-12-11",
+      "reason": "冻结下沿 356.619；结构稳定 2/5 日"
+    },
+    {
+      "symbol": "LLY.US",
+      "from": "TREND_ACCEPTED",
+      "to": "RANGE_MIDDLE",
+      "at": "2026-12-11",
+      "reason": "收盘位于下尾上界 1198.932 与上尾下界 1406.171 之间"
+    }
+  ],
+  "health": {
+    "fresh": 30,
+    "cached": 0,
+    "stale": 0,
+    "error": 0,
+    "missing": [],
+    "errors": []
+  },
+  "dataQuality": {
+    "fresh": 30,
+    "cached": 0,
+    "stale": 0,
+    "missing": 0,
+    "errors": []
+  },
+  "privacy": {
+    "rawBarsPublished": false,
+    "accountDataPublished": false,
+    "brokerCredentialsPublished": false,
+    "automaticOrders": false
+  },
+  "researchStatus": "shadow_test_not_validated",
+  "records": [
+    {
+      "schemaVersion": "0.3.1",
+      "symbol": "WMT.US",
+      "ticker": "WMT",
+      "name": "Walmart",
+      "sector": "Consumer Staples",
+      "cluster": "Defensive Consumer",
+      "market": "US",
+      "tradingDate": "2026-12-11",
+      "state": "TREND_ACCEPTED",
+      "bucket": "TREND_ACCEPTED_WATCH",
+      "label": "趋势已接受",
+      "action": "纯趋势仓候选；过度伸展则等待",
+      "newPositionAllowed": false,
+      "entryEligibility": {
+        "structuralState": "TREND_ACCEPTED",
+        "tailEntryLimit": null,
+        "tailEntryExpired": false,
+        "policy": "CURRENT_LOCATION_AND_NEAREST_FIRST_ZONE"
+      },
+      "candidateModule": "pure_trend",
+      "riskModule": null,
+      "shortQualified": null,
+      "priority": 68,
+      "priorityBreakdown": [
+        {
+          "label": "状态基础",
+          "points": 62,
+          "reason": "突破已满足收盘接受规则"
+        },
+        {
+          "label": "周线环境",
+          "points": 18,
+          "reason": "周线与趋势同向"
+        },
+        {
+          "label": "收盘保持",
+          "points": 10,
+          "reason": "2 个确认收盘"
+        },
+        {
+          "label": "过度伸展",
+          "points": -22,
+          "reason": "距旧边界超过 1 ATR"
+        }
+      ],
+      "stateReason": [
+        "2/2 个确认收盘留在冻结缓冲线 116.969 外"
+      ],
+      "nextCondition": {
+        "targetState": "TRAILING_EXIT",
+        "label": "趋势退出线",
+        "condition": "日线收盘跌破 10 日低点 123.253",
+        "distanceAtr": 0.34
+      },
+      "signalDirection": "LONG",
+      "comparisonStates": {
+        "pct": "TREND_ACCEPTED",
+        "atr": "TREND_ACCEPTED"
+      },
+      "dataStatus": "FRESH",
+      "bars": 360,
+      "close": 124.17,
+      "atr": 2.685,
+      "atrPct": 2.16,
+      "hv20": 18.6,
+      "hvPercentile": 10,
+      "weeklyRegime": "UP",
+      "rangePositionPct": 70.6,
+      "distanceToLowerTailAtr": 5.6,
+      "distanceToUpperTailAtr": 1.04,
+      "gapAtr": 0.16,
+      "volumeRatio": 0.82,
+      "averageTurnover20": 3025301395,
+      "liquidityBand": "HIGH",
+      "eventDate": null,
+      "daysToEvent": null,
+      "holdingRule": null,
+      "eventRiskPolicy": null,
+      "stateMemory": {
+        "version": 1,
+        "lower": null,
+        "upper": null,
+        "trend": {
+          "boundary": 116.356,
+          "threshold": 116.9690686225886,
+          "atrAtLock": 2.4522744903544145,
+          "lockedAt": "2026-10-15",
+          "lockedBy": "TREND_ACCEPTED",
+          "ageSessions": 40,
+          "holdCloses": 2,
+          "acceptedAt": "2026-10-16"
+        }
+      },
+      "stateMemorySource": "COLD_REPLAY",
+      "locked": {
+        "lowerBoundary": null,
+        "upperBoundary": null,
+        "atrAtLock": null,
+        "lockedAt": null,
+        "lockedBy": null,
+        "lowerStableSessions": null
+      },
+      "signalBoundary": {
+        "side": "UPPER",
+        "boundary": 116.356,
+        "threshold": 116.969,
+        "atrAtLock": 2.452,
+        "lockedAt": "2026-10-15",
+        "reasonCode": "TREND_PERSISTS"
+      },
+      "tailMap": {
+        "provider": "rolling_range",
+        "version": "2026-12-11:60:20",
+        "lookback": 60,
+        "fraction": 0.2,
+        "rangeLow": 103.183,
+        "lowerTailTop": 109.131,
+        "midpoint": 118.054,
+        "upperTailBottom": 126.976,
+        "rangeHigh": 132.924
+      },
+      "atrTailMap": {
+        "state": "TREND_ACCEPTED",
+        "bucket": "TREND_ACCEPTED_WATCH",
+        "k": 1.5,
+        "lowerTailTop": 107.211,
+        "upperTailBottom": 128.896,
+        "shadowOnly": true
+      },
+      "breakout": {
+        "boundary": 116.356,
+        "threshold": 116.969,
+        "atrAtLock": 2.452,
+        "lockedAt": "2026-10-15",
+        "holdCloses": 2,
+        "extensionAtr": 3.19,
+        "overextended": true
+      },
+      "management": {
+        "entryReference": 124.17,
+        "hardStop": 115.685,
+        "firstZone": null,
+        "secondZone": null,
+        "trailingExit": 123.253,
+        "exitMethod": "日线收盘跌破10日低点退出；下一高周期尾部仅减仓1/3"
+      },
+      "blockers": [
+        "距旧边界超过 1 ATR，等待回踩或新平衡"
+      ],
+      "role": "research",
+      "event": null,
+      "refreshedAt": "2026-12-12T03:41:36.985Z",
+      "source": "Longbridge Securities",
+      "prevState": "TREND_ACCEPTED",
+      "previousObservationDate": "2026-12-04",
+      "transitionReason": [
+        "2/2 个确认收盘留在冻结缓冲线 116.969 外"
+      ],
+      "riskFactors": {
+        "mDrawdown": null,
+        "mHv": 1,
+        "mWeekly": 1,
+        "groupAWithoutAccount": 1,
+        "headroomPortfolioPct": null,
+        "headroomClusterPct": null,
+        "headroomLiquidityPct": null,
+        "circuitBreaker": null,
+        "finalRiskPct": null,
+        "bindingConstraint": "ACCOUNT_INPUT_REQUIRED"
+      },
+      "change": {
+        "comparisonDate": "2026-12-04",
+        "from": "TREND_ACCEPTED",
+        "to": "TREND_ACCEPTED",
+        "changed": false,
+        "reason": "2/2 个确认收盘留在冻结缓冲线 116.969 外"
+      }
+    },
+    {
+      "schemaVersion": "0.3.1",
+      "symbol": "COST.US",
+      "ticker": "COST",
+      "name": "Costco Wholesale",
+      "sector": "Consumer Staples",
+      "cluster": "Defensive Consumer",
+      "market": "US",
+      "tradingDate": "2026-12-11",
+      "state": "UPPER_TAIL_REJECTED",
+      "bucket": "BREAKOUT_FAILURE_WATCH",
+      "label": "上沿拒绝",
+      "action": "仅美股进入独立小风险做空复核",
+      "newPositionAllowed": false,
+      "entryEligibility": {
+        "structuralState": "UPPER_TAIL_REJECTED",
+        "tailEntryLimit": null,
+        "tailEntryExpired": false,
+        "policy": "CURRENT_LOCATION_AND_NEAREST_FIRST_ZONE"
+      },
+      "candidateModule": "us_short",
+      "riskModule": null,
+      "shortQualified": false,
+      "priority": 55,
+      "priorityBreakdown": [
+        {
+          "label": "状态基础",
+          "points": 55,
+          "reason": "上尾触及后收盘拒绝"
+        }
+      ],
+      "stateReason": [
+        "盘中触及上尾后，收盘退回 1066.293 下方"
+      ],
+      "nextCondition": {
+        "targetState": "RANGE_MIDDLE",
+        "label": "均值回归管理",
+        "condition": "先观察中轴 988.059；做空仍需独立资格核验",
+        "distanceAtr": 3.31
+      },
+      "signalDirection": "SHORT",
+      "comparisonStates": {
+        "pct": "UPPER_TAIL_REJECTED",
+        "atr": "RANGE_MIDDLE"
+      },
+      "dataStatus": "FRESH",
+      "bars": 360,
+      "close": 1048.88,
+      "atr": 18.391,
+      "atrPct": 1.75,
+      "hv20": 17.1,
+      "hvPercentile": 22,
+      "weeklyRegime": "UP",
+      "rangePositionPct": 73.3,
+      "distanceToLowerTailAtr": 7.56,
+      "distanceToUpperTailAtr": 0.95,
+      "gapAtr": 0.17,
+      "volumeRatio": 0.97,
+      "averageTurnover20": 2780051999,
+      "liquidityBand": "HIGH",
+      "eventDate": null,
+      "daysToEvent": null,
+      "holdingRule": null,
+      "eventRiskPolicy": null,
+      "stateMemory": {
+        "version": 1,
+        "lower": null,
+        "upper": null,
+        "trend": null
+      },
+      "stateMemorySource": "COLD_REPLAY",
+      "locked": {
+        "lowerBoundary": null,
+        "upperBoundary": null,
+        "atrAtLock": null,
+        "lockedAt": null,
+        "lockedBy": null,
+        "lowerStableSessions": null
+      },
+      "signalBoundary": null,
+      "tailMap": {
+        "provider": "rolling_range",
+        "version": "2026-12-11:60:20",
+        "lookback": 60,
+        "fraction": 0.2,
+        "rangeLow": 857.667,
+        "lowerTailTop": 909.824,
+        "midpoint": 988.059,
+        "upperTailBottom": 1066.293,
+        "rangeHigh": 1118.45
+      },
+      "atrTailMap": {
+        "state": "RANGE_MIDDLE",
+        "bucket": "NO_TRADE_MIDDLE",
+        "k": 1.5,
+        "lowerTailTop": 885.253,
+        "upperTailBottom": 1090.864,
+        "shadowOnly": true
+      },
+      "breakout": null,
+      "management": {
+        "entryReference": 1048.88,
+        "hardStop": 1123.048,
+        "firstZone": 988.059,
+        "secondZone": 909.824,
+        "exitMethod": "仅美股且借券、事件与账户权限全部复核后才可研究"
+      },
+      "blockers": [
+        "借券、成本与账户做空权限尚未核验"
+      ],
+      "role": "research",
+      "event": null,
+      "refreshedAt": "2026-12-12T03:41:36.985Z",
+      "source": "Longbridge Securities",
+      "prevState": "TREND_ACCEPTED",
+      "previousObservationDate": "2026-12-04",
+      "transitionReason": [
+        "盘中触及上尾后，收盘退回 1066.293 下方"
+      ],
+      "riskFactors": {
+        "mDrawdown": null,
+        "mHv": 1,
+        "mWeekly": 0.5,
+        "groupAWithoutAccount": 0.5,
+        "headroomPortfolioPct": null,
+        "headroomClusterPct": null,
+        "headroomLiquidityPct": null,
+        "circuitBreaker": null,
+        "finalRiskPct": null,
+        "bindingConstraint": "ACCOUNT_INPUT_REQUIRED"
+      },
+      "change": {
+        "comparisonDate": "2026-12-04",
+        "from": "TREND_ACCEPTED",
+        "to": "UPPER_TAIL_REJECTED",
+        "changed": true,
+        "reason": "盘中触及上尾后，收盘退回 1066.293 下方"
+      }
+    },
+    {
+      "schemaVersion": "0.3.1",
+      "symbol": "CRM.US",
+      "ticker": "CRM",
+      "name": "Salesforce",
+      "sector": "Technology",
+      "cluster": "Enterprise Software",
+      "market": "US",
+      "tradingDate": "2026-12-11",
+      "state": "LOWER_TAIL_BREAKDOWN",
+      "bucket": "BREAKDOWN_RISK",
+      "label": "下沿破位",
+      "action": "先处理多头；美股另评估趋势空头",
+      "newPositionAllowed": false,
+      "entryEligibility": {
+        "structuralState": "LOWER_TAIL_BREAKDOWN",
+        "tailEntryLimit": null,
+        "tailEntryExpired": false,
+        "policy": "CURRENT_LOCATION_AND_NEAREST_FIRST_ZONE"
+      },
+      "candidateModule": "us_short",
+      "riskModule": null,
+      "shortQualified": false,
+      "priority": 76,
+      "priorityBreakdown": [
+        {
+          "label": "状态基础",
+          "points": 58,
+          "reason": "收盘跌破下沿缓冲"
+        },
+        {
+          "label": "周线环境",
+          "points": 18,
+          "reason": "周线向下"
+        }
+      ],
+      "stateReason": [
+        "收盘低于下沿破位线 164.656"
+      ],
+      "nextCondition": {
+        "targetState": "DOWNTREND_COVER_ZONE",
+        "label": "空头回补观察",
+        "condition": "重新靠近或收复下尾上界 183.964",
+        "distanceAtr": 2.21
+      },
+      "signalDirection": "SHORT",
+      "comparisonStates": {
+        "pct": "LOWER_TAIL_BREAKDOWN",
+        "atr": "LOWER_TAIL_BREAKDOWN"
+      },
+      "dataStatus": "FRESH",
+      "bars": 360,
+      "close": 164.55,
+      "atr": 8.776,
+      "atrPct": 5.33,
+      "hv20": 50.2,
+      "hvPercentile": 75,
+      "weeklyRegime": "DOWN",
+      "rangePositionPct": -2.7,
+      "distanceToLowerTailAtr": -2.21,
+      "distanceToUpperTailAtr": 8.06,
+      "gapAtr": 0.27,
+      "volumeRatio": 1.13,
+      "averageTurnover20": 1738941989,
+      "liquidityBand": "HIGH",
+      "eventDate": null,
+      "daysToEvent": null,
+      "holdingRule": null,
+      "eventRiskPolicy": null,
+      "stateMemory": {
+        "version": 1,
+        "lower": {
+          "boundary": 183.964,
+          "rangeLow": 166.85,
+          "rangeHigh": 252.42,
+          "atrAtLock": 8.939061324190288,
+          "lockedAt": "2026-12-10",
+          "lockedBy": "STRUCTURE_RESET",
+          "ageSessions": 1,
+          "stableSessions": 0,
+          "trackedLow": 163.75
+        },
+        "upper": null,
+        "trend": null
+      },
+      "stateMemorySource": "COLD_REPLAY",
+      "locked": {
+        "lowerBoundary": 183.964,
+        "upperBoundary": null,
+        "atrAtLock": 8.939,
+        "lockedAt": "2026-12-10",
+        "lockedBy": "STRUCTURE_RESET",
+        "lowerStableSessions": 0
+      },
+      "signalBoundary": {
+        "side": "LOWER",
+        "boundary": 183.964,
+        "structuralLow": 166.85,
+        "atrAtLock": 8.939,
+        "lockedAt": "2026-12-10",
+        "stableSessions": 0,
+        "reasonCode": "CURRENT_RANGE_BREAKDOWN"
+      },
+      "tailMap": {
+        "provider": "rolling_range",
+        "version": "2026-12-11:60:20",
+        "lookback": 60,
+        "fraction": 0.2,
+        "rangeLow": 166.85,
+        "lowerTailTop": 183.964,
+        "midpoint": 209.635,
+        "upperTailBottom": 235.306,
+        "rangeHigh": 252.42
+      },
+      "atrTailMap": {
+        "state": "LOWER_TAIL_BREAKDOWN",
+        "bucket": "BREAKDOWN_RISK",
+        "k": 1.5,
+        "lowerTailTop": 180.013,
+        "upperTailBottom": 239.257,
+        "shadowOnly": true
+      },
+      "breakout": null,
+      "management": {
+        "entryReference": 164.55,
+        "hardStop": 169.044,
+        "firstZone": null,
+        "secondZone": null,
+        "exitMethod": "先处理原多头；趋势空头只限美股独立复核"
+      },
+      "blockers": [
+        "借券、成本与账户做空权限尚未核验"
+      ],
+      "role": "research",
+      "event": null,
+      "refreshedAt": "2026-12-12T03:41:36.985Z",
+      "source": "Longbridge Securities",
+      "prevState": "LOWER_TAIL_FALLING",
+      "previousObservationDate": "2026-12-04",
+      "transitionReason": [
+        "收盘低于下沿破位线 164.656"
+      ],
+      "riskFactors": {
+        "mDrawdown": null,
+        "mHv": 0.75,
+        "mWeekly": 1,
+        "groupAWithoutAccount": 0.75,
+        "headroomPortfolioPct": null,
+        "headroomClusterPct": null,
+        "headroomLiquidityPct": null,
+        "circuitBreaker": null,
+        "finalRiskPct": null,
+        "bindingConstraint": "ACCOUNT_INPUT_REQUIRED"
+      },
+      "change": {
+        "comparisonDate": "2026-12-04",
+        "from": "LOWER_TAIL_FALLING",
+        "to": "LOWER_TAIL_BREAKDOWN",
+        "changed": true,
+        "reason": "收盘低于下沿破位线 164.656"
+      }
+    },
+    {
+      "schemaVersion": "0.3.1",
+      "symbol": "CVX.US",
+      "ticker": "CVX",
+      "name": "Chevron",
+      "sector": "Energy",
+      "cluster": "Integrated Energy",
+      "market": "US",
+      "tradingDate": "2026-12-11",
+      "state": "EVENT_QUARANTINE",
+      "bucket": "EVENT_QUARANTINE",
+      "label": "事件隔离",
+      "action": "普通 ATR 仓位公式停用",
+      "newPositionAllowed": false,
+      "entryEligibility": {
+        "structuralState": "EVENT_QUARANTINE",
+        "tailEntryLimit": null,
+        "tailEntryExpired": false,
+        "policy": "CURRENT_LOCATION_AND_NEAREST_FIRST_ZONE"
+      },
+      "candidateModule": "event",
+      "riskModule": null,
+      "shortQualified": null,
+      "priority": 100,
+      "priorityBreakdown": [
+        {
+          "label": "隔离优先",
+          "points": 100,
+          "reason": "事件或大跳空需要先人工处理"
+        }
+      ],
+      "stateReason": [
+        "开盘缺口 1.88 ATR，超过 1.5 ATR 隔离线"
+      ],
+      "nextCondition": {
+        "targetState": "REASSESS",
+        "label": "事件后重算",
+        "condition": "事件完成且形成新的完整日线后重新计算，不沿用普通 ATR 仓位",
+        "distanceAtr": null
+      },
+      "signalDirection": "OBSERVE",
+      "comparisonStates": {
+        "pct": "EVENT_QUARANTINE",
+        "atr": "EVENT_QUARANTINE"
+      },
+      "dataStatus": "FRESH",
+      "bars": 360,
+      "close": 198.47,
+      "atr": 4.662,
+      "atrPct": 2.35,
+      "hv20": 28.3,
+      "hvPercentile": 80,
+      "weeklyRegime": "RANGE",
+      "rangePositionPct": -1.9,
+      "distanceToLowerTailAtr": -1.66,
+      "distanceToUpperTailAtr": 6.22,
+      "gapAtr": 1.88,
+      "volumeRatio": 1.38,
+      "averageTurnover20": 1678877593,
+      "liquidityBand": "HIGH",
+      "eventDate": null,
+      "daysToEvent": null,
+      "holdingRule": {
+        "policy": "PRE_FUNDED_EVENT_GAP",
+        "gapReserveMultiplier": 2.5,
+        "action": "已有仓位须在事件前一完整交易日确认放大的跳空预算；未确认则不新增风险，也不把普通10日低点当成事件日市价单。"
+      },
+      "eventRiskPolicy": null,
+      "stateMemory": {
+        "version": 1,
+        "lower": {
+          "boundary": 206.2154,
+          "rangeLow": 199.134,
+          "rangeHigh": 234.541,
+          "atrAtLock": 4.662468831745494,
+          "lockedAt": "2026-12-11",
+          "lockedBy": "LOWER_TAIL_FALLING",
+          "ageSessions": 0,
+          "stableSessions": 0,
+          "trackedLow": 198.08
+        },
+        "upper": null,
+        "trend": null
+      },
+      "stateMemorySource": "COLD_REPLAY",
+      "locked": {
+        "lowerBoundary": 206.215,
+        "upperBoundary": null,
+        "atrAtLock": 4.662,
+        "lockedAt": "2026-12-11",
+        "lockedBy": "LOWER_TAIL_FALLING",
+        "lowerStableSessions": 0
+      },
+      "signalBoundary": {
+        "side": "LOWER",
+        "boundary": 206.215,
+        "structuralLow": 199.134,
+        "atrAtLock": 4.662,
+        "lockedAt": "2026-12-11",
+        "stableSessions": 0,
+        "reasonCode": "LOWER_LOCKED"
+      },
+      "tailMap": {
+        "provider": "rolling_range",
+        "version": "2026-12-11:60:20",
+        "lookback": 60,
+        "fraction": 0.2,
+        "rangeLow": 199.134,
+        "lowerTailTop": 206.215,
+        "midpoint": 216.837,
+        "upperTailBottom": 227.46,
+        "rangeHigh": 234.541
+      },
+      "atrTailMap": {
+        "state": "EVENT_QUARANTINE",
+        "bucket": "EVENT_QUARANTINE",
+        "k": 1.5,
+        "lowerTailTop": 206.128,
+        "upperTailBottom": 227.547,
+        "shadowOnly": true
+      },
+      "breakout": null,
+      "management": {
+        "entryReference": 198.47,
+        "hardStop": null,
+        "firstZone": 216.837,
+        "secondZone": null,
+        "exitMethod": "普通 ATR 仓位公式停用"
+      },
+      "blockers": [
+        "事件或跳空令普通 ATR 仓位公式失真"
+      ],
+      "role": "research",
+      "event": null,
+      "refreshedAt": "2026-12-12T03:41:36.985Z",
+      "source": "Longbridge Securities",
+      "prevState": "RANGE_MIDDLE",
+      "previousObservationDate": "2026-12-04",
+      "transitionReason": [
+        "开盘缺口 1.88 ATR，超过 1.5 ATR 隔离线"
+      ],
+      "riskFactors": {
+        "mDrawdown": null,
+        "mHv": 0.75,
+        "mWeekly": 1,
+        "groupAWithoutAccount": 0.75,
+        "headroomPortfolioPct": null,
+        "headroomClusterPct": null,
+        "headroomLiquidityPct": null,
+        "circuitBreaker": null,
+        "finalRiskPct": null,
+        "bindingConstraint": "ACCOUNT_INPUT_REQUIRED"
+      },
+      "change": {
+        "comparisonDate": "2026-12-04",
+        "from": "RANGE_MIDDLE",
+        "to": "EVENT_QUARANTINE",
+        "changed": true,
+        "reason": "开盘缺口 1.88 ATR，超过 1.5 ATR 隔离线"
+      }
+    },
+    {
+      "schemaVersion": "0.3.1",
+      "symbol": "XOM.US",
+      "ticker": "XOM",
+      "name": "ExxonMobil",
+      "sector": "Energy",
+      "cluster": "Integrated Energy",
+      "market": "US",
+      "tradingDate": "2026-12-11",
+      "state": "EVENT_QUARANTINE",
+      "bucket": "EVENT_QUARANTINE",
+      "label": "事件隔离",
+      "action": "普通 ATR 仓位公式停用",
+      "newPositionAllowed": false,
+      "entryEligibility": {
+        "structuralState": "EVENT_QUARANTINE",
+        "tailEntryLimit": null,
+        "tailEntryExpired": false,
+        "policy": "CURRENT_LOCATION_AND_NEAREST_FIRST_ZONE"
+      },
+      "candidateModule": "event",
+      "riskModule": null,
+      "shortQualified": null,
+      "priority": 100,
+      "priorityBreakdown": [
+        {
+          "label": "隔离优先",
+          "points": 100,
+          "reason": "事件或大跳空需要先人工处理"
+        }
+      ],
+      "stateReason": [
+        "开盘缺口 1.72 ATR，超过 1.5 ATR 隔离线"
+      ],
+      "nextCondition": {
+        "targetState": "REASSESS",
+        "label": "事件后重算",
+        "condition": "事件完成且形成新的完整日线后重新计算，不沿用普通 ATR 仓位",
+        "distanceAtr": null
+      },
+      "signalDirection": "OBSERVE",
+      "comparisonStates": {
+        "pct": "EVENT_QUARANTINE",
+        "atr": "EVENT_QUARANTINE"
+      },
+      "dataStatus": "FRESH",
+      "bars": 360,
+      "close": 152.54,
+      "atr": 3.795,
+      "atrPct": 2.49,
+      "hv20": 27.2,
+      "hvPercentile": 53,
+      "weeklyRegime": "DOWN",
+      "rangePositionPct": -7.2,
+      "distanceToLowerTailAtr": -2.32,
+      "distanceToUpperTailAtr": 7.45,
+      "gapAtr": 1.72,
+      "volumeRatio": 1.36,
+      "averageTurnover20": 2229754409,
+      "liquidityBand": "HIGH",
+      "eventDate": null,
+      "daysToEvent": null,
+      "holdingRule": {
+        "policy": "PRE_FUNDED_EVENT_GAP",
+        "gapReserveMultiplier": 2.5,
+        "action": "已有仓位须在事件前一完整交易日确认放大的跳空预算；未确认则不新增风险，也不把普通10日低点当成事件日市价单。"
+      },
+      "eventRiskPolicy": null,
+      "stateMemory": {
+        "version": 1,
+        "lower": {
+          "boundary": 161.3568,
+          "rangeLow": 154.868,
+          "rangeHigh": 187.312,
+          "atrAtLock": 3.5338664986293438,
+          "lockedAt": "2026-12-10",
+          "lockedBy": "LOWER_TAIL_FALLING",
+          "ageSessions": 1,
+          "stableSessions": 0,
+          "trackedLow": 152.26
+        },
+        "upper": null,
+        "trend": null
+      },
+      "stateMemorySource": "COLD_REPLAY",
+      "locked": {
+        "lowerBoundary": 161.357,
+        "upperBoundary": null,
+        "atrAtLock": 3.534,
+        "lockedAt": "2026-12-10",
+        "lockedBy": "LOWER_TAIL_FALLING",
+        "lowerStableSessions": 0
+      },
+      "signalBoundary": {
+        "side": "LOWER",
+        "boundary": 161.357,
+        "structuralLow": 154.868,
+        "atrAtLock": 3.534,
+        "lockedAt": "2026-12-10",
+        "stableSessions": 0,
+        "reasonCode": "CURRENT_RANGE_BREAKDOWN"
+      },
+      "tailMap": {
+        "provider": "rolling_range",
+        "version": "2026-12-11:60:20",
+        "lookback": 60,
+        "fraction": 0.2,
+        "rangeLow": 154.868,
+        "lowerTailTop": 161.357,
+        "midpoint": 171.09,
+        "upperTailBottom": 180.823,
+        "rangeHigh": 187.312
+      },
+      "atrTailMap": {
+        "state": "EVENT_QUARANTINE",
+        "bucket": "EVENT_QUARANTINE",
+        "k": 1.5,
+        "lowerTailTop": 160.56,
+        "upperTailBottom": 181.62,
+        "shadowOnly": true
+      },
+      "breakout": null,
+      "management": {
+        "entryReference": 152.54,
+        "hardStop": null,
+        "firstZone": 171.09,
+        "secondZone": null,
+        "exitMethod": "普通 ATR 仓位公式停用"
+      },
+      "blockers": [
+        "事件或跳空令普通 ATR 仓位公式失真"
+      ],
+      "role": "research",
+      "event": null,
+      "refreshedAt": "2026-12-12T03:41:36.985Z",
+      "source": "Longbridge Securities",
+      "prevState": "LOWER_TAIL_RECLAIMED",
+      "previousObservationDate": "2026-12-04",
+      "transitionReason": [
+        "开盘缺口 1.72 ATR，超过 1.5 ATR 隔离线"
+      ],
+      "riskFactors": {
+        "mDrawdown": null,
+        "mHv": 1,
+        "mWeekly": 1,
+        "groupAWithoutAccount": 1,
+        "headroomPortfolioPct": null,
+        "headroomClusterPct": null,
+        "headroomLiquidityPct": null,
+        "circuitBreaker": null,
+        "finalRiskPct": null,
+        "bindingConstraint": "ACCOUNT_INPUT_REQUIRED"
+      },
+      "change": {
+        "comparisonDate": "2026-12-04",
+        "from": "LOWER_TAIL_RECLAIMED",
+        "to": "EVENT_QUARANTINE",
+        "changed": true,
+        "reason": "开盘缺口 1.72 ATR，超过 1.5 ATR 隔离线"
+      }
+    },
+    {
+      "schemaVersion": "0.3.1",
+      "symbol": "BAC.US",
+      "ticker": "BAC",
+      "name": "Bank of America",
+      "sector": "Financials",
+      "cluster": "US Banks",
+      "market": "US",
+      "tradingDate": "2026-12-11",
+      "state": "DOWNTREND_COVER_ZONE",
+      "bucket": "EDGE_OBSERVE",
+      "label": "空头回补区",
+      "action": "空头减仓，等待下沿收复",
+      "newPositionAllowed": false,
+      "entryEligibility": {
+        "structuralState": "DOWNTREND_COVER_ZONE",
+        "tailEntryLimit": null,
+        "tailEntryExpired": false,
+        "policy": "CURRENT_LOCATION_AND_NEAREST_FIRST_ZONE"
+      },
+      "candidateModule": null,
+      "riskModule": null,
+      "shortQualified": null,
+      "priority": 35,
+      "priorityBreakdown": [
+        {
+          "label": "边缘观察",
+          "points": 35,
+          "reason": "已靠近边缘，但尚无可执行确认"
+        }
+      ],
+      "stateReason": [
+        "此前发生下沿破位，当前回到下尾附近并较前收盘改善"
+      ],
+      "nextCondition": {
+        "targetState": "LOWER_TAIL_RECLAIMED",
+        "label": "下沿收复",
+        "condition": "日线收盘重新站上 47.821 并出现反转确认",
+        "distanceAtr": 2.22
+      },
+      "signalDirection": "OBSERVE",
+      "comparisonStates": {
+        "pct": "DOWNTREND_COVER_ZONE",
+        "atr": "LOWER_TAIL_FALLING"
+      },
+      "dataStatus": "FRESH",
+      "bars": 360,
+      "close": 45.33,
+      "atr": 1.123,
+      "atrPct": 2.48,
+      "hv20": 20.8,
+      "hvPercentile": 42,
+      "weeklyRegime": "DOWN",
+      "rangePositionPct": 0.6,
+      "distanceToLowerTailAtr": -2.22,
+      "distanceToUpperTailAtr": 9.08,
+      "gapAtr": 0.21,
+      "volumeRatio": 1.31,
+      "averageTurnover20": 1912584679,
+      "liquidityBand": "HIGH",
+      "eventDate": null,
+      "daysToEvent": null,
+      "holdingRule": null,
+      "eventRiskPolicy": null,
+      "stateMemory": {
+        "version": 1,
+        "lower": {
+          "boundary": 47.8206,
+          "rangeLow": 45.25,
+          "rangeHigh": 58.103,
+          "atrAtLock": 1.134680572953292,
+          "lockedAt": "2026-12-10",
+          "lockedBy": "STRUCTURE_RESET",
+          "ageSessions": 1,
+          "stableSessions": 0,
+          "trackedLow": 45.028
+        },
+        "upper": null,
+        "trend": null
+      },
+      "stateMemorySource": "COLD_REPLAY",
+      "locked": {
+        "lowerBoundary": 47.821,
+        "upperBoundary": null,
+        "atrAtLock": 1.135,
+        "lockedAt": "2026-12-10",
+        "lockedBy": "STRUCTURE_RESET",
+        "lowerStableSessions": 0
+      },
+      "signalBoundary": {
+        "side": "LOWER",
+        "boundary": 47.821,
+        "structuralLow": 45.25,
+        "atrAtLock": 1.135,
+        "lockedAt": "2026-12-10",
+        "stableSessions": 0,
+        "reasonCode": "LOWER_LOCK_PENDING"
+      },
+      "tailMap": {
+        "provider": "rolling_range",
+        "version": "2026-12-11:60:20",
+        "lookback": 60,
+        "fraction": 0.2,
+        "rangeLow": 45.25,
+        "lowerTailTop": 47.821,
+        "midpoint": 51.677,
+        "upperTailBottom": 55.532,
+        "rangeHigh": 58.103
+      },
+      "atrTailMap": {
+        "state": "LOWER_TAIL_FALLING",
+        "bucket": "EDGE_OBSERVE",
+        "k": 1.5,
+        "lowerTailTop": 46.935,
+        "upperTailBottom": 56.418,
+        "shadowOnly": true
+      },
+      "breakout": null,
+      "management": {
+        "entryReference": 45.33,
+        "hardStop": null,
+        "firstZone": 51.677,
+        "secondZone": null,
+        "exitMethod": "空头减仓，等待下沿收复"
+      },
+      "blockers": [],
+      "role": "research",
+      "event": null,
+      "refreshedAt": "2026-12-12T03:41:36.985Z",
+      "source": "Longbridge Securities",
+      "prevState": "LOWER_TAIL_FALLING",
+      "previousObservationDate": "2026-12-04",
+      "transitionReason": [
+        "此前发生下沿破位，当前回到下尾附近并较前收盘改善"
+      ],
+      "riskFactors": {
+        "mDrawdown": null,
+        "mHv": 1,
+        "mWeekly": 1,
+        "groupAWithoutAccount": 1,
+        "headroomPortfolioPct": null,
+        "headroomClusterPct": null,
+        "headroomLiquidityPct": null,
+        "circuitBreaker": null,
+        "finalRiskPct": null,
+        "bindingConstraint": "ACCOUNT_INPUT_REQUIRED"
+      },
+      "change": {
+        "comparisonDate": "2026-12-04",
+        "from": "LOWER_TAIL_FALLING",
+        "to": "DOWNTREND_COVER_ZONE",
+        "changed": true,
+        "reason": "此前发生下沿破位，当前回到下尾附近并较前收盘改善"
+      }
+    },
+    {
+      "schemaVersion": "0.3.1",
+      "symbol": "GOOGL.US",
+      "ticker": "GOOGL",
+      "name": "Alphabet",
+      "sector": "Communication",
+      "cluster": "Mega-cap Internet",
+      "market": "US",
+      "tradingDate": "2026-12-11",
+      "state": "LOWER_TAIL_FALLING",
+      "bucket": "EDGE_OBSERVE",
+      "label": "下沿仍在下落",
+      "action": "只观察，不接飞刀",
+      "newPositionAllowed": false,
+      "entryEligibility": {
+        "structuralState": "LOWER_TAIL_FALLING",
+        "tailEntryLimit": null,
+        "tailEntryExpired": false,
+        "policy": "CURRENT_LOCATION_AND_NEAREST_FIRST_ZONE"
+      },
+      "candidateModule": null,
+      "riskModule": null,
+      "shortQualified": null,
+      "priority": 35,
+      "priorityBreakdown": [
+        {
+          "label": "边缘观察",
+          "points": 35,
+          "reason": "已靠近边缘，但尚无可执行确认"
+        }
+      ],
+      "stateReason": [
+        "冻结下沿 282.792；结构稳定 0/5 日"
+      ],
+      "nextCondition": {
+        "targetState": "LOWER_TAIL_RECLAIMED",
+        "label": "下沿收复",
+        "condition": "结构低点稳定满 5 日后，收盘站回冻结边界 282.792 并出现反转确认",
+        "distanceAtr": 1.34
+      },
+      "signalDirection": "OBSERVE",
+      "comparisonStates": {
+        "pct": "LOWER_TAIL_FALLING",
+        "atr": "LOWER_TAIL_FALLING"
+      },
+      "dataStatus": "FRESH",
+      "bars": 360,
+      "close": 268.85,
+      "atr": 10.382,
+      "atrPct": 3.86,
+      "hv20": 46.5,
+      "hvPercentile": 86,
+      "weeklyRegime": "DOWN",
+      "rangePositionPct": 6.2,
+      "distanceToLowerTailAtr": -1.34,
+      "distanceToUpperTailAtr": 7.2,
+      "gapAtr": 0.55,
+      "volumeRatio": 1.2,
+      "averageTurnover20": 10607260013,
+      "liquidityBand": "HIGH",
+      "eventDate": null,
+      "daysToEvent": null,
+      "holdingRule": null,
+      "eventRiskPolicy": null,
+      "stateMemory": {
+        "version": 1,
+        "lower": {
+          "boundary": 282.79179999999997,
+          "rangeLow": 262.52,
+          "rangeHigh": 363.879,
+          "atrAtLock": 10.324358835803263,
+          "lockedAt": "2026-12-09",
+          "lockedBy": "LOWER_TAIL_FALLING",
+          "ageSessions": 2,
+          "stableSessions": 0,
+          "trackedLow": 262.07
+        },
+        "upper": null,
+        "trend": null
+      },
+      "stateMemorySource": "COLD_REPLAY",
+      "locked": {
+        "lowerBoundary": 282.792,
+        "upperBoundary": null,
+        "atrAtLock": 10.324,
+        "lockedAt": "2026-12-09",
+        "lockedBy": "LOWER_TAIL_FALLING",
+        "lowerStableSessions": 0
+      },
+      "signalBoundary": {
+        "side": "LOWER",
+        "boundary": 282.792,
+        "structuralLow": 262.52,
+        "atrAtLock": 10.324,
+        "lockedAt": "2026-12-09",
+        "stableSessions": 0,
+        "reasonCode": "LOWER_LOCK_PENDING"
+      },
+      "tailMap": {
+        "provider": "rolling_range",
+        "version": "2026-12-11:60:20",
+        "lookback": 60,
+        "fraction": 0.2,
+        "rangeLow": 262.52,
+        "lowerTailTop": 282.792,
+        "midpoint": 313.2,
+        "upperTailBottom": 343.607,
+        "rangeHigh": 363.879
+      },
+      "atrTailMap": {
+        "state": "LOWER_TAIL_FALLING",
+        "bucket": "EDGE_OBSERVE",
+        "k": 1.5,
+        "lowerTailTop": 278.093,
+        "upperTailBottom": 348.306,
+        "shadowOnly": true
+      },
+      "breakout": null,
+      "management": {
+        "entryReference": 268.85,
+        "hardStop": null,
+        "firstZone": 313.2,
+        "secondZone": null,
+        "exitMethod": "只观察，不接飞刀"
+      },
+      "blockers": [],
+      "role": "research",
+      "event": null,
+      "refreshedAt": "2026-12-12T03:41:36.985Z",
+      "source": "Longbridge Securities",
+      "prevState": "RANGE_MIDDLE",
+      "previousObservationDate": "2026-12-04",
+      "transitionReason": [
+        "冻结下沿 282.792；结构稳定 0/5 日"
+      ],
+      "riskFactors": {
+        "mDrawdown": null,
+        "mHv": 0.75,
+        "mWeekly": 1,
+        "groupAWithoutAccount": 0.75,
+        "headroomPortfolioPct": null,
+        "headroomClusterPct": null,
+        "headroomLiquidityPct": null,
+        "circuitBreaker": null,
+        "finalRiskPct": null,
+        "bindingConstraint": "ACCOUNT_INPUT_REQUIRED"
+      },
+      "change": {
+        "comparisonDate": "2026-12-04",
+        "from": "RANGE_MIDDLE",
+        "to": "LOWER_TAIL_FALLING",
+        "changed": true,
+        "reason": "冻结下沿 282.792；结构稳定 0/5 日"
+      }
+    },
+    {
+      "schemaVersion": "0.3.1",
+      "symbol": "GS.US",
+      "ticker": "GS",
+      "name": "Goldman Sachs",
+      "sector": "Financials",
+      "cluster": "US Banks",
+      "market": "US",
+      "tradingDate": "2026-12-11",
+      "state": "DOWNTREND_COVER_ZONE",
+      "bucket": "EDGE_OBSERVE",
+      "label": "空头回补区",
+      "action": "空头减仓，等待下沿收复",
+      "newPositionAllowed": false,
+      "entryEligibility": {
+        "structuralState": "DOWNTREND_COVER_ZONE",
+        "tailEntryLimit": null,
+        "tailEntryExpired": false,
+        "policy": "CURRENT_LOCATION_AND_NEAREST_FIRST_ZONE"
+      },
+      "candidateModule": null,
+      "riskModule": null,
+      "shortQualified": null,
+      "priority": 35,
+      "priorityBreakdown": [
+        {
+          "label": "边缘观察",
+          "points": 35,
+          "reason": "已靠近边缘，但尚无可执行确认"
+        }
+      ],
+      "stateReason": [
+        "此前发生下沿破位，当前回到下尾附近并较前收盘改善"
+      ],
+      "nextCondition": {
+        "targetState": "LOWER_TAIL_RECLAIMED",
+        "label": "下沿收复",
+        "condition": "日线收盘重新站上 821.912 并出现反转确认",
+        "distanceAtr": 1.1
+      },
+      "signalDirection": "OBSERVE",
+      "comparisonStates": {
+        "pct": "DOWNTREND_COVER_ZONE",
+        "atr": "LOWER_TAIL_FALLING"
+      },
+      "dataStatus": "FRESH",
+      "bars": 360,
+      "close": 792.53,
+      "atr": 26.807,
+      "atrPct": 3.38,
+      "hv20": 39.3,
+      "hvPercentile": 74,
+      "weeklyRegime": "DOWN",
+      "rangePositionPct": 12.6,
+      "distanceToLowerTailAtr": -0.54,
+      "distanceToUpperTailAtr": 4.88,
+      "gapAtr": 0.1,
+      "volumeRatio": 1.13,
+      "averageTurnover20": 2169315805,
+      "liquidityBand": "HIGH",
+      "eventDate": null,
+      "daysToEvent": null,
+      "holdingRule": null,
+      "eventRiskPolicy": null,
+      "stateMemory": {
+        "version": 1,
+        "lower": {
+          "boundary": 821.912,
+          "rangeLow": 768.181,
+          "rangeHigh": 1036.836,
+          "atrAtLock": 27.927466313096822,
+          "lockedAt": "2026-12-04",
+          "lockedBy": "LOWER_TAIL_FALLING",
+          "ageSessions": 5,
+          "stableSessions": 6,
+          "trackedLow": 768.181
+        },
+        "upper": null,
+        "trend": null
+      },
+      "stateMemorySource": "COLD_REPLAY",
+      "locked": {
+        "lowerBoundary": 821.912,
+        "upperBoundary": null,
+        "atrAtLock": 27.927,
+        "lockedAt": "2026-12-04",
+        "lockedBy": "LOWER_TAIL_FALLING",
+        "lowerStableSessions": 6
+      },
+      "signalBoundary": {
+        "side": "LOWER",
+        "boundary": 821.912,
+        "structuralLow": 768.181,
+        "atrAtLock": 27.927,
+        "lockedAt": "2026-12-04",
+        "stableSessions": 6,
+        "reasonCode": "LOWER_LOCK_PENDING"
+      },
+      "tailMap": {
+        "provider": "rolling_range",
+        "version": "2026-12-11:60:20",
+        "lookback": 60,
+        "fraction": 0.2,
+        "rangeLow": 768.181,
+        "lowerTailTop": 806.955,
+        "midpoint": 865.115,
+        "upperTailBottom": 923.276,
+        "rangeHigh": 962.05
+      },
+      "atrTailMap": {
+        "state": "LOWER_TAIL_FALLING",
+        "bucket": "EDGE_OBSERVE",
+        "k": 1.5,
+        "lowerTailTop": 808.391,
+        "upperTailBottom": 921.84,
+        "shadowOnly": true
+      },
+      "breakout": null,
+      "management": {
+        "entryReference": 792.53,
+        "hardStop": null,
+        "firstZone": 902.509,
+        "secondZone": null,
+        "exitMethod": "空头减仓，等待下沿收复"
+      },
+      "blockers": [],
+      "role": "research",
+      "event": null,
+      "refreshedAt": "2026-12-12T03:41:36.985Z",
+      "source": "Longbridge Securities",
+      "prevState": "LOWER_TAIL_FALLING",
+      "previousObservationDate": "2026-12-04",
+      "transitionReason": [
+        "此前发生下沿破位，当前回到下尾附近并较前收盘改善"
+      ],
+      "riskFactors": {
+        "mDrawdown": null,
+        "mHv": 1,
+        "mWeekly": 1,
+        "groupAWithoutAccount": 1,
+        "headroomPortfolioPct": null,
+        "headroomClusterPct": null,
+        "headroomLiquidityPct": null,
+        "circuitBreaker": null,
+        "finalRiskPct": null,
+        "bindingConstraint": "ACCOUNT_INPUT_REQUIRED"
+      },
+      "change": {
+        "comparisonDate": "2026-12-04",
+        "from": "LOWER_TAIL_FALLING",
+        "to": "DOWNTREND_COVER_ZONE",
+        "changed": true,
+        "reason": "此前发生下沿破位，当前回到下尾附近并较前收盘改善"
+      }
+    },
+    {
+      "schemaVersion": "0.3.1",
+      "symbol": "HD.US",
+      "ticker": "HD",
+      "name": "Home Depot",
+      "sector": "Consumer Discretionary",
+      "cluster": "US Consumer",
+      "market": "US",
+      "tradingDate": "2026-12-11",
+      "state": "UPPER_TAIL_DECISION",
+      "bucket": "EDGE_OBSERVE",
+      "label": "上沿决策区",
+      "action": "兑现核心仓，等待突破或拒绝",
+      "newPositionAllowed": false,
+      "entryEligibility": {
+        "structuralState": "UPPER_TAIL_DECISION",
+        "tailEntryLimit": null,
+        "tailEntryExpired": false,
+        "policy": "CURRENT_LOCATION_AND_NEAREST_FIRST_ZONE"
+      },
+      "candidateModule": null,
+      "riskModule": null,
+      "shortQualified": null,
+      "priority": 35,
+      "priorityBreakdown": [
+        {
+          "label": "边缘观察",
+          "points": 35,
+          "reason": "已靠近边缘，但尚无可执行确认"
+        }
+      ],
+      "stateReason": [
+        "收盘位于上尾决策区 345.758–363.36"
+      ],
+      "nextCondition": {
+        "targetState": "BREAKOUT_CANDIDATE",
+        "label": "突破候选",
+        "condition": "收盘越过 365.399；若收盘退回上尾下方则转为拒绝",
+        "distanceAtr": 2.38
+      },
+      "signalDirection": "OBSERVE",
+      "comparisonStates": {
+        "pct": "UPPER_TAIL_DECISION",
+        "atr": "UPPER_TAIL_REJECTED"
+      },
+      "dataStatus": "FRESH",
+      "bars": 360,
+      "close": 346.02,
+      "atr": 8.156,
+      "atrPct": 2.36,
+      "hv20": 20.1,
+      "hvPercentile": 9,
+      "weeklyRegime": "UP",
+      "rangePositionPct": 80.3,
+      "distanceToLowerTailAtr": 6.51,
+      "distanceToUpperTailAtr": -0.03,
+      "gapAtr": 0.33,
+      "volumeRatio": 0.8,
+      "averageTurnover20": 1740445641,
+      "liquidityBand": "HIGH",
+      "eventDate": null,
+      "daysToEvent": null,
+      "holdingRule": null,
+      "eventRiskPolicy": null,
+      "stateMemory": {
+        "version": 1,
+        "lower": null,
+        "upper": null,
+        "trend": null
+      },
+      "stateMemorySource": "COLD_REPLAY",
+      "locked": {
+        "lowerBoundary": null,
+        "upperBoundary": null,
+        "atrAtLock": null,
+        "lockedAt": null,
+        "lockedBy": null,
+        "lowerStableSessions": null
+      },
+      "signalBoundary": null,
+      "tailMap": {
+        "provider": "rolling_range",
+        "version": "2026-12-11:60:20",
+        "lookback": 60,
+        "fraction": 0.2,
+        "rangeLow": 275.349,
+        "lowerTailTop": 292.951,
+        "midpoint": 319.355,
+        "upperTailBottom": 345.758,
+        "rangeHigh": 363.36
+      },
+      "atrTailMap": {
+        "state": "UPPER_TAIL_REJECTED",
+        "bucket": "BREAKOUT_FAILURE_WATCH",
+        "k": 1.5,
+        "lowerTailTop": 287.583,
+        "upperTailBottom": 351.126,
+        "shadowOnly": true
+      },
+      "breakout": null,
+      "management": {
+        "entryReference": 346.02,
+        "hardStop": null,
+        "firstZone": 319.355,
+        "secondZone": null,
+        "exitMethod": "兑现核心仓，等待突破或拒绝"
+      },
+      "blockers": [],
+      "role": "research",
+      "event": null,
+      "refreshedAt": "2026-12-12T03:41:36.985Z",
+      "source": "Longbridge Securities",
+      "prevState": "UPPER_TAIL_DECISION",
+      "previousObservationDate": "2026-12-04",
+      "transitionReason": [
+        "收盘位于上尾决策区 345.758–363.36"
+      ],
+      "riskFactors": {
+        "mDrawdown": null,
+        "mHv": 1,
+        "mWeekly": 1,
+        "groupAWithoutAccount": 1,
+        "headroomPortfolioPct": null,
+        "headroomClusterPct": null,
+        "headroomLiquidityPct": null,
+        "circuitBreaker": null,
+        "finalRiskPct": null,
+        "bindingConstraint": "ACCOUNT_INPUT_REQUIRED"
+      },
+      "change": {
+        "comparisonDate": "2026-12-04",
+        "from": "UPPER_TAIL_DECISION",
+        "to": "UPPER_TAIL_DECISION",
+        "changed": false,
+        "reason": "收盘位于上尾决策区 345.758–363.36"
+      }
+    },
+    {
+      "schemaVersion": "0.3.1",
+      "symbol": "JPM.US",
+      "ticker": "JPM",
+      "name": "JPMorgan Chase",
+      "sector": "Financials",
+      "cluster": "US Banks",
+      "market": "US",
+      "tradingDate": "2026-12-11",
+      "state": "LOWER_TAIL_FALLING",
+      "bucket": "EDGE_OBSERVE",
+      "label": "下沿仍在下落",
+      "action": "只观察，不接飞刀",
+      "newPositionAllowed": false,
+      "entryEligibility": {
+        "structuralState": "LOWER_TAIL_FALLING",
+        "tailEntryLimit": null,
+        "tailEntryExpired": false,
+        "policy": "CURRENT_LOCATION_AND_NEAREST_FIRST_ZONE"
+      },
+      "candidateModule": null,
+      "riskModule": null,
+      "shortQualified": null,
+      "priority": 35,
+      "priorityBreakdown": [
+        {
+          "label": "边缘观察",
+          "points": 35,
+          "reason": "已靠近边缘，但尚无可执行确认"
+        }
+      ],
+      "stateReason": [
+        "冻结下沿 319.304；结构稳定 0/5 日"
+      ],
+      "nextCondition": {
+        "targetState": "LOWER_TAIL_RECLAIMED",
+        "label": "下沿收复",
+        "condition": "结构低点稳定满 5 日后，收盘站回冻结边界 319.304 并出现反转确认",
+        "distanceAtr": 2.2
+      },
+      "signalDirection": "OBSERVE",
+      "comparisonStates": {
+        "pct": "LOWER_TAIL_FALLING",
+        "atr": "LOWER_TAIL_FALLING"
+      },
+      "dataStatus": "FRESH",
+      "bars": 360,
+      "close": 302.9,
+      "atr": 7.452,
+      "atrPct": 2.46,
+      "hv20": 23.4,
+      "hvPercentile": 55,
+      "weeklyRegime": "DOWN",
+      "rangePositionPct": -0.2,
+      "distanceToLowerTailAtr": -1.54,
+      "distanceToUpperTailAtr": 6.11,
+      "gapAtr": 0.25,
+      "volumeRatio": 1.09,
+      "averageTurnover20": 2339458398,
+      "liquidityBand": "HIGH",
+      "eventDate": null,
+      "daysToEvent": null,
+      "holdingRule": null,
+      "eventRiskPolicy": null,
+      "stateMemory": {
+        "version": 1,
+        "lower": {
+          "boundary": 319.30400000000003,
+          "rangeLow": 309.18,
+          "rangeHigh": 359.8,
+          "atrAtLock": 7.2898895389886365,
+          "lockedAt": "2026-12-04",
+          "lockedBy": "LOWER_TAIL_FALLING",
+          "ageSessions": 5,
+          "stableSessions": 0,
+          "trackedLow": 301
+        },
+        "upper": null,
+        "trend": null
+      },
+      "stateMemorySource": "COLD_REPLAY",
+      "locked": {
+        "lowerBoundary": 319.304,
+        "upperBoundary": null,
+        "atrAtLock": 7.29,
+        "lockedAt": "2026-12-04",
+        "lockedBy": "LOWER_TAIL_FALLING",
+        "lowerStableSessions": 0
+      },
+      "signalBoundary": {
+        "side": "LOWER",
+        "boundary": 319.304,
+        "structuralLow": 309.18,
+        "atrAtLock": 7.29,
+        "lockedAt": "2026-12-04",
+        "stableSessions": 0,
+        "reasonCode": "LOWER_LOCK_PENDING"
+      },
+      "tailMap": {
+        "provider": "rolling_range",
+        "version": "2026-12-11:60:20",
+        "lookback": 60,
+        "fraction": 0.2,
+        "rangeLow": 303.02,
+        "lowerTailTop": 314.376,
+        "midpoint": 331.41,
+        "upperTailBottom": 348.444,
+        "rangeHigh": 359.8
+      },
+      "atrTailMap": {
+        "state": "LOWER_TAIL_FALLING",
+        "bucket": "EDGE_OBSERVE",
+        "k": 1.5,
+        "lowerTailTop": 314.198,
+        "upperTailBottom": 348.622,
+        "shadowOnly": true
+      },
+      "breakout": null,
+      "management": {
+        "entryReference": 302.9,
+        "hardStop": null,
+        "firstZone": 334.49,
+        "secondZone": null,
+        "exitMethod": "只观察，不接飞刀"
+      },
+      "blockers": [],
+      "role": "research",
+      "event": null,
+      "refreshedAt": "2026-12-12T03:41:36.985Z",
+      "source": "Longbridge Securities",
+      "prevState": "LOWER_TAIL_FALLING",
+      "previousObservationDate": "2026-12-04",
+      "transitionReason": [
+        "冻结下沿 319.304；结构稳定 0/5 日"
+      ],
+      "riskFactors": {
+        "mDrawdown": null,
+        "mHv": 1,
+        "mWeekly": 1,
+        "groupAWithoutAccount": 1,
+        "headroomPortfolioPct": null,
+        "headroomClusterPct": null,
+        "headroomLiquidityPct": null,
+        "circuitBreaker": null,
+        "finalRiskPct": null,
+        "bindingConstraint": "ACCOUNT_INPUT_REQUIRED"
+      },
+      "change": {
+        "comparisonDate": "2026-12-04",
+        "from": "LOWER_TAIL_FALLING",
+        "to": "LOWER_TAIL_FALLING",
+        "changed": false,
+        "reason": "冻结下沿 319.304；结构稳定 0/5 日"
+      }
+    },
+    {
+      "schemaVersion": "0.3.1",
+      "symbol": "MA.US",
+      "ticker": "MA",
+      "name": "Mastercard",
+      "sector": "Financials",
+      "cluster": "Payments",
+      "market": "US",
+      "tradingDate": "2026-12-11",
+      "state": "UPPER_TAIL_DECISION",
+      "bucket": "EDGE_OBSERVE",
+      "label": "上沿决策区",
+      "action": "兑现核心仓，等待突破或拒绝",
+      "newPositionAllowed": false,
+      "entryEligibility": {
+        "structuralState": "UPPER_TAIL_DECISION",
+        "tailEntryLimit": null,
+        "tailEntryExpired": false,
+        "policy": "CURRENT_LOCATION_AND_NEAREST_FIRST_ZONE"
+      },
+      "candidateModule": null,
+      "riskModule": null,
+      "shortQualified": null,
+      "priority": 35,
+      "priorityBreakdown": [
+        {
+          "label": "边缘观察",
+          "points": 35,
+          "reason": "已靠近边缘，但尚无可执行确认"
+        }
+      ],
+      "stateReason": [
+        "收盘位于上尾决策区 654.645–682.16"
+      ],
+      "nextCondition": {
+        "targetState": "BREAKOUT_CANDIDATE",
+        "label": "突破候选",
+        "condition": "收盘越过 685.415；若收盘退回上尾下方则转为拒绝",
+        "distanceAtr": 1.85
+      },
+      "signalDirection": "OBSERVE",
+      "comparisonStates": {
+        "pct": "UPPER_TAIL_DECISION",
+        "atr": "UPPER_TAIL_REJECTED"
+      },
+      "dataStatus": "FRESH",
+      "bars": 360,
+      "close": 661.33,
+      "atr": 13.018,
+      "atrPct": 1.97,
+      "hv20": 21.4,
+      "hvPercentile": 37,
+      "weeklyRegime": "UP",
+      "rangePositionPct": 84.9,
+      "distanceToLowerTailAtr": 6.85,
+      "distanceToUpperTailAtr": -0.51,
+      "gapAtr": 0.35,
+      "volumeRatio": 1.18,
+      "averageTurnover20": 1830375622,
+      "liquidityBand": "HIGH",
+      "eventDate": null,
+      "daysToEvent": null,
+      "holdingRule": null,
+      "eventRiskPolicy": null,
+      "stateMemory": {
+        "version": 1,
+        "lower": null,
+        "upper": null,
+        "trend": null
+      },
+      "stateMemorySource": "COLD_REPLAY",
+      "locked": {
+        "lowerBoundary": null,
+        "upperBoundary": null,
+        "atrAtLock": null,
+        "lockedAt": null,
+        "lockedBy": null,
+        "lowerStableSessions": null
+      },
+      "signalBoundary": null,
+      "tailMap": {
+        "provider": "rolling_range",
+        "version": "2026-12-11:60:20",
+        "lookback": 60,
+        "fraction": 0.2,
+        "rangeLow": 544.587,
+        "lowerTailTop": 572.102,
+        "midpoint": 613.373,
+        "upperTailBottom": 654.645,
+        "rangeHigh": 682.16
+      },
+      "atrTailMap": {
+        "state": "UPPER_TAIL_REJECTED",
+        "bucket": "BREAKOUT_FAILURE_WATCH",
+        "k": 1.5,
+        "lowerTailTop": 564.114,
+        "upperTailBottom": 662.633,
+        "shadowOnly": true
+      },
+      "breakout": null,
+      "management": {
+        "entryReference": 661.33,
+        "hardStop": null,
+        "firstZone": 613.373,
+        "secondZone": null,
+        "exitMethod": "兑现核心仓，等待突破或拒绝"
+      },
+      "blockers": [],
+      "role": "research",
+      "event": null,
+      "refreshedAt": "2026-12-12T03:41:36.985Z",
+      "source": "Longbridge Securities",
+      "prevState": "UPPER_TAIL_DECISION",
+      "previousObservationDate": "2026-12-04",
+      "transitionReason": [
+        "收盘位于上尾决策区 654.645–682.16"
+      ],
+      "riskFactors": {
+        "mDrawdown": null,
+        "mHv": 1,
+        "mWeekly": 1,
+        "groupAWithoutAccount": 1,
+        "headroomPortfolioPct": null,
+        "headroomClusterPct": null,
+        "headroomLiquidityPct": null,
+        "circuitBreaker": null,
+        "finalRiskPct": null,
+        "bindingConstraint": "ACCOUNT_INPUT_REQUIRED"
+      },
+      "change": {
+        "comparisonDate": "2026-12-04",
+        "from": "UPPER_TAIL_DECISION",
+        "to": "UPPER_TAIL_DECISION",
+        "changed": false,
+        "reason": "收盘位于上尾决策区 654.645–682.16"
+      }
+    },
+    {
+      "schemaVersion": "0.3.1",
+      "symbol": "MSFT.US",
+      "ticker": "MSFT",
+      "name": "Microsoft",
+      "sector": "Technology",
+      "cluster": "Mega-cap Technology",
+      "market": "US",
+      "tradingDate": "2026-12-11",
+      "state": "LOWER_TAIL_FALLING",
+      "bucket": "EDGE_OBSERVE",
+      "label": "下沿仍在下落",
+      "action": "只观察，不接飞刀",
+      "newPositionAllowed": false,
+      "entryEligibility": {
+        "structuralState": "LOWER_TAIL_FALLING",
+        "tailEntryLimit": null,
+        "tailEntryExpired": false,
+        "policy": "CURRENT_LOCATION_AND_NEAREST_FIRST_ZONE"
+      },
+      "candidateModule": null,
+      "riskModule": null,
+      "shortQualified": null,
+      "priority": 35,
+      "priorityBreakdown": [
+        {
+          "label": "边缘观察",
+          "points": 35,
+          "reason": "已靠近边缘，但尚无可执行确认"
+        }
+      ],
+      "stateReason": [
+        "冻结下沿 468.522；结构稳定 0/5 日"
+      ],
+      "nextCondition": {
+        "targetState": "LOWER_TAIL_RECLAIMED",
+        "label": "下沿收复",
+        "condition": "结构低点稳定满 5 日后，收盘站回冻结边界 468.522 并出现反转确认",
+        "distanceAtr": 1.84
+      },
+      "signalDirection": "OBSERVE",
+      "comparisonStates": {
+        "pct": "LOWER_TAIL_FALLING",
+        "atr": "LOWER_TAIL_FALLING"
+      },
+      "dataStatus": "FRESH",
+      "bars": 360,
+      "close": 439.91,
+      "atr": 15.572,
+      "atrPct": 3.54,
+      "hv20": 33,
+      "hvPercentile": 57,
+      "weeklyRegime": "DOWN",
+      "rangePositionPct": -0.6,
+      "distanceToLowerTailAtr": -1.56,
+      "distanceToUpperTailAtr": 6.08,
+      "gapAtr": 0.3,
+      "volumeRatio": 0.98,
+      "averageTurnover20": 13318043670,
+      "liquidityBand": "HIGH",
+      "eventDate": null,
+      "daysToEvent": null,
+      "holdingRule": null,
+      "eventRiskPolicy": null,
+      "stateMemory": {
+        "version": 1,
+        "lower": {
+          "boundary": 468.5216,
+          "rangeLow": 446.13,
+          "rangeHigh": 558.088,
+          "atrAtLock": 15.28031435710981,
+          "lockedAt": "2026-12-04",
+          "lockedBy": "STRUCTURE_RESET",
+          "ageSessions": 5,
+          "stableSessions": 0,
+          "trackedLow": 435.701
+        },
+        "upper": null,
+        "trend": null
+      },
+      "stateMemorySource": "COLD_REPLAY",
+      "locked": {
+        "lowerBoundary": 468.522,
+        "upperBoundary": null,
+        "atrAtLock": 15.28,
+        "lockedAt": "2026-12-04",
+        "lockedBy": "STRUCTURE_RESET",
+        "lowerStableSessions": 0
+      },
+      "signalBoundary": {
+        "side": "LOWER",
+        "boundary": 468.522,
+        "structuralLow": 446.13,
+        "atrAtLock": 15.28,
+        "lockedAt": "2026-12-04",
+        "stableSessions": 0,
+        "reasonCode": "LOWER_LOCK_PENDING"
+      },
+      "tailMap": {
+        "provider": "rolling_range",
+        "version": "2026-12-11:60:20",
+        "lookback": 60,
+        "fraction": 0.2,
+        "rangeLow": 440.65,
+        "lowerTailTop": 464.138,
+        "midpoint": 499.369,
+        "upperTailBottom": 534.6,
+        "rangeHigh": 558.088
+      },
+      "atrTailMap": {
+        "state": "LOWER_TAIL_FALLING",
+        "bucket": "EDGE_OBSERVE",
+        "k": 1.5,
+        "lowerTailTop": 464.009,
+        "upperTailBottom": 534.729,
+        "shadowOnly": true
+      },
+      "breakout": null,
+      "management": {
+        "entryReference": 439.91,
+        "hardStop": null,
+        "firstZone": 502.109,
+        "secondZone": null,
+        "exitMethod": "只观察，不接飞刀"
+      },
+      "blockers": [],
+      "role": "research",
+      "event": null,
+      "refreshedAt": "2026-12-12T03:41:36.985Z",
+      "source": "Longbridge Securities",
+      "prevState": "LOWER_TAIL_FALLING",
+      "previousObservationDate": "2026-12-04",
+      "transitionReason": [
+        "冻结下沿 468.522；结构稳定 0/5 日"
+      ],
+      "riskFactors": {
+        "mDrawdown": null,
+        "mHv": 1,
+        "mWeekly": 1,
+        "groupAWithoutAccount": 1,
+        "headroomPortfolioPct": null,
+        "headroomClusterPct": null,
+        "headroomLiquidityPct": null,
+        "circuitBreaker": null,
+        "finalRiskPct": null,
+        "bindingConstraint": "ACCOUNT_INPUT_REQUIRED"
+      },
+      "change": {
+        "comparisonDate": "2026-12-04",
+        "from": "LOWER_TAIL_FALLING",
+        "to": "LOWER_TAIL_FALLING",
+        "changed": false,
+        "reason": "冻结下沿 468.522；结构稳定 0/5 日"
+      }
+    },
+    {
+      "schemaVersion": "0.3.1",
+      "symbol": "NFLX.US",
+      "ticker": "NFLX",
+      "name": "Netflix",
+      "sector": "Communication",
+      "cluster": "Mega-cap Internet",
+      "market": "US",
+      "tradingDate": "2026-12-11",
+      "state": "LOWER_TAIL_FALLING",
+      "bucket": "EDGE_OBSERVE",
+      "label": "下沿仍在下落",
+      "action": "只观察，不接飞刀",
+      "newPositionAllowed": false,
+      "entryEligibility": {
+        "structuralState": "LOWER_TAIL_FALLING",
+        "tailEntryLimit": null,
+        "tailEntryExpired": false,
+        "policy": "CURRENT_LOCATION_AND_NEAREST_FIRST_ZONE"
+      },
+      "candidateModule": null,
+      "riskModule": null,
+      "shortQualified": null,
+      "priority": 35,
+      "priorityBreakdown": [
+        {
+          "label": "边缘观察",
+          "points": 35,
+          "reason": "已靠近边缘，但尚无可执行确认"
+        }
+      ],
+      "stateReason": [
+        "冻结下沿 61.968；结构稳定 15/5 日"
+      ],
+      "nextCondition": {
+        "targetState": "LOWER_TAIL_RECLAIMED",
+        "label": "下沿收复",
+        "condition": "结构低点稳定满 5 日后，收盘站回冻结边界 61.968 并出现反转确认",
+        "distanceAtr": 0.04
+      },
+      "signalDirection": "OBSERVE",
+      "comparisonStates": {
+        "pct": "LOWER_TAIL_FALLING",
+        "atr": "LOWER_TAIL_RECLAIMED"
+      },
+      "dataStatus": "FRESH",
+      "bars": 360,
+      "close": 61.89,
+      "atr": 2.015,
+      "atrPct": 3.26,
+      "hv20": 29.5,
+      "hvPercentile": 32,
+      "weeklyRegime": "DOWN",
+      "rangePositionPct": 26.1,
+      "distanceToLowerTailAtr": 0.62,
+      "distanceToUpperTailAtr": 5.45,
+      "gapAtr": 0.32,
+      "volumeRatio": 1.58,
+      "averageTurnover20": 2306172207,
+      "liquidityBand": "HIGH",
+      "eventDate": null,
+      "daysToEvent": null,
+      "holdingRule": null,
+      "eventRiskPolicy": null,
+      "stateMemory": {
+        "version": 1,
+        "lower": {
+          "boundary": 61.968,
+          "rangeLow": 56.56,
+          "rangeHigh": 83.6,
+          "atrAtLock": 1.98610063640774,
+          "lockedAt": "2026-11-20",
+          "lockedBy": "STRUCTURE_RESET",
+          "ageSessions": 14,
+          "stableSessions": 15,
+          "trackedLow": 56.56
+        },
+        "upper": null,
+        "trend": null
+      },
+      "stateMemorySource": "COLD_REPLAY",
+      "locked": {
+        "lowerBoundary": 61.968,
+        "upperBoundary": null,
+        "atrAtLock": 1.986,
+        "lockedAt": "2026-11-20",
+        "lockedBy": "STRUCTURE_RESET",
+        "lowerStableSessions": 15
+      },
+      "signalBoundary": {
+        "side": "LOWER",
+        "boundary": 61.968,
+        "structuralLow": 56.56,
+        "atrAtLock": 1.986,
+        "lockedAt": "2026-11-20",
+        "stableSessions": 15,
+        "reasonCode": "LOWER_LOCK_PENDING"
+      },
+      "tailMap": {
+        "provider": "rolling_range",
+        "version": "2026-12-11:60:20",
+        "lookback": 60,
+        "fraction": 0.2,
+        "rangeLow": 56.56,
+        "lowerTailTop": 60.64,
+        "midpoint": 66.76,
+        "upperTailBottom": 72.88,
+        "rangeHigh": 76.96
+      },
+      "atrTailMap": {
+        "state": "LOWER_TAIL_RECLAIMED",
+        "bucket": "TAIL_RECLAIM_WATCH",
+        "k": 1.5,
+        "lowerTailTop": 59.583,
+        "upperTailBottom": 73.937,
+        "shadowOnly": true
+      },
+      "breakout": null,
+      "management": {
+        "entryReference": 61.89,
+        "hardStop": null,
+        "firstZone": 70.08,
+        "secondZone": null,
+        "exitMethod": "只观察，不接飞刀"
+      },
+      "blockers": [],
+      "role": "research",
+      "event": null,
+      "refreshedAt": "2026-12-12T03:41:36.985Z",
+      "source": "Longbridge Securities",
+      "prevState": "LOWER_TAIL_FALLING",
+      "previousObservationDate": "2026-12-04",
+      "transitionReason": [
+        "冻结下沿 61.968；结构稳定 15/5 日"
+      ],
+      "riskFactors": {
+        "mDrawdown": null,
+        "mHv": 1,
+        "mWeekly": 1,
+        "groupAWithoutAccount": 1,
+        "headroomPortfolioPct": null,
+        "headroomClusterPct": null,
+        "headroomLiquidityPct": null,
+        "circuitBreaker": null,
+        "finalRiskPct": null,
+        "bindingConstraint": "ACCOUNT_INPUT_REQUIRED"
+      },
+      "change": {
+        "comparisonDate": "2026-12-04",
+        "from": "LOWER_TAIL_FALLING",
+        "to": "LOWER_TAIL_FALLING",
+        "changed": false,
+        "reason": "冻结下沿 61.968；结构稳定 15/5 日"
+      }
+    },
+    {
+      "schemaVersion": "0.3.1",
+      "symbol": "ORCL.US",
+      "ticker": "ORCL",
+      "name": "Oracle",
+      "sector": "Technology",
+      "cluster": "Enterprise Software",
+      "market": "US",
+      "tradingDate": "2026-12-11",
+      "state": "DOWNTREND_COVER_ZONE",
+      "bucket": "EDGE_OBSERVE",
+      "label": "空头回补区",
+      "action": "空头减仓，等待下沿收复",
+      "newPositionAllowed": false,
+      "entryEligibility": {
+        "structuralState": "DOWNTREND_COVER_ZONE",
+        "tailEntryLimit": null,
+        "tailEntryExpired": false,
+        "policy": "CURRENT_LOCATION_AND_NEAREST_FIRST_ZONE"
+      },
+      "candidateModule": null,
+      "riskModule": null,
+      "shortQualified": null,
+      "priority": 35,
+      "priorityBreakdown": [
+        {
+          "label": "边缘观察",
+          "points": 35,
+          "reason": "已靠近边缘，但尚无可执行确认"
+        }
+      ],
+      "stateReason": [
+        "此前发生下沿破位，当前回到下尾附近并较前收盘改善"
+      ],
+      "nextCondition": {
+        "targetState": "LOWER_TAIL_RECLAIMED",
+        "label": "下沿收复",
+        "condition": "日线收盘重新站上 114.214 并出现反转确认",
+        "distanceAtr": 2.43
+      },
+      "signalDirection": "OBSERVE",
+      "comparisonStates": {
+        "pct": "DOWNTREND_COVER_ZONE",
+        "atr": "LOWER_TAIL_FALLING"
+      },
+      "dataStatus": "FRESH",
+      "bars": 360,
+      "close": 97.18,
+      "atr": 7.014,
+      "atrPct": 7.22,
+      "hv20": 74.5,
+      "hvPercentile": 83,
+      "weeklyRegime": "DOWN",
+      "rangePositionPct": 8.1,
+      "distanceToLowerTailAtr": -1.03,
+      "distanceToUpperTailAtr": 6.23,
+      "gapAtr": 0.11,
+      "volumeRatio": 0.98,
+      "averageTurnover20": 3229451938,
+      "liquidityBand": "HIGH",
+      "eventDate": "2026-12-14",
+      "daysToEvent": 3,
+      "holdingRule": null,
+      "eventRiskPolicy": {
+        "policy": "PRE_FUNDED_EVENT_GAP",
+        "gapReserveMultiplier": 2.5,
+        "appliesWithinCalendarDays": 10
+      },
+      "stateMemory": {
+        "version": 1,
+        "lower": {
+          "boundary": 114.21440000000001,
+          "rangeLow": 100.251,
+          "rangeHigh": 170.068,
+          "atrAtLock": 7.8254738983593715,
+          "lockedAt": "2026-11-20",
+          "lockedBy": "STRUCTURE_RESET",
+          "ageSessions": 14,
+          "stableSessions": 4,
+          "trackedLow": 92.27
+        },
+        "upper": null,
+        "trend": null
+      },
+      "stateMemorySource": "COLD_REPLAY",
+      "locked": {
+        "lowerBoundary": 114.214,
+        "upperBoundary": null,
+        "atrAtLock": 7.825,
+        "lockedAt": "2026-11-20",
+        "lockedBy": "STRUCTURE_RESET",
+        "lowerStableSessions": 4
+      },
+      "signalBoundary": {
+        "side": "LOWER",
+        "boundary": 114.214,
+        "structuralLow": 100.251,
+        "atrAtLock": 7.825,
+        "lockedAt": "2026-11-20",
+        "stableSessions": 4,
+        "reasonCode": "LOWER_LOCK_PENDING"
+      },
+      "tailMap": {
+        "provider": "rolling_range",
+        "version": "2026-12-11:60:20",
+        "lookback": 60,
+        "fraction": 0.2,
+        "rangeLow": 92.27,
+        "lowerTailTop": 104.422,
+        "midpoint": 122.651,
+        "upperTailBottom": 140.88,
+        "rangeHigh": 153.032
+      },
+      "atrTailMap": {
+        "state": "LOWER_TAIL_FALLING",
+        "bucket": "EDGE_OBSERVE",
+        "k": 1.5,
+        "lowerTailTop": 102.791,
+        "upperTailBottom": 142.511,
+        "shadowOnly": true
+      },
+      "breakout": null,
+      "management": {
+        "entryReference": 97.18,
+        "hardStop": null,
+        "firstZone": 135.16,
+        "secondZone": null,
+        "exitMethod": "空头减仓，等待下沿收复"
+      },
+      "blockers": [],
+      "role": "research",
+      "event": {
+        "date": "2026-12-14",
+        "timing": "after",
+        "label": "2027 财年第 2 季度业绩披露"
+      },
+      "refreshedAt": "2026-12-12T03:41:36.985Z",
+      "source": "Longbridge Securities",
+      "prevState": "LOWER_TAIL_FALLING",
+      "previousObservationDate": "2026-12-04",
+      "transitionReason": [
+        "此前发生下沿破位，当前回到下尾附近并较前收盘改善"
+      ],
+      "riskFactors": {
+        "mDrawdown": null,
+        "mHv": 0.75,
+        "mWeekly": 1,
+        "groupAWithoutAccount": 0.75,
+        "headroomPortfolioPct": null,
+        "headroomClusterPct": null,
+        "headroomLiquidityPct": null,
+        "circuitBreaker": null,
+        "finalRiskPct": null,
+        "bindingConstraint": "ACCOUNT_INPUT_REQUIRED"
+      },
+      "change": {
+        "comparisonDate": "2026-12-04",
+        "from": "LOWER_TAIL_FALLING",
+        "to": "DOWNTREND_COVER_ZONE",
+        "changed": true,
+        "reason": "此前发生下沿破位，当前回到下尾附近并较前收盘改善"
+      }
+    },
+    {
+      "schemaVersion": "0.3.1",
+      "symbol": "SPXC.US",
+      "ticker": "SPXC",
+      "name": "SPX Technologies",
+      "sector": "Industrials",
+      "cluster": "Industrial Technology",
+      "market": "US",
+      "tradingDate": "2026-12-11",
+      "state": "LOWER_TAIL_FALLING",
+      "bucket": "EDGE_OBSERVE",
+      "label": "下沿仍在下落",
+      "action": "只观察，不接飞刀",
+      "newPositionAllowed": false,
+      "entryEligibility": {
+        "structuralState": "LOWER_TAIL_FALLING",
+        "tailEntryLimit": null,
+        "tailEntryExpired": false,
+        "policy": "CURRENT_LOCATION_AND_NEAREST_FIRST_ZONE"
+      },
+      "candidateModule": null,
+      "riskModule": null,
+      "shortQualified": null,
+      "priority": 35,
+      "priorityBreakdown": [
+        {
+          "label": "边缘观察",
+          "points": 35,
+          "reason": "已靠近边缘，但尚无可执行确认"
+        }
+      ],
+      "stateReason": [
+        "冻结下沿 152.594；结构稳定 11/5 日"
+      ],
+      "nextCondition": {
+        "targetState": "LOWER_TAIL_RECLAIMED",
+        "label": "下沿收复",
+        "condition": "结构低点稳定满 5 日后，收盘站回冻结边界 152.594 并出现反转确认",
+        "distanceAtr": 1.67
+      },
+      "signalDirection": "OBSERVE",
+      "comparisonStates": {
+        "pct": "LOWER_TAIL_FALLING",
+        "atr": "LOWER_TAIL_FALLING"
+      },
+      "dataStatus": "FRESH",
+      "bars": 360,
+      "close": 141.63,
+      "atr": 6.561,
+      "atrPct": 4.63,
+      "hv20": 51.6,
+      "hvPercentile": 81,
+      "weeklyRegime": "DOWN",
+      "rangePositionPct": 12.2,
+      "distanceToLowerTailAtr": -0.59,
+      "distanceToUpperTailAtr": 5.16,
+      "gapAtr": 0.05,
+      "volumeRatio": 1,
+      "averageTurnover20": 84095483,
+      "liquidityBand": "MEDIUM",
+      "eventDate": null,
+      "daysToEvent": null,
+      "holdingRule": null,
+      "eventRiskPolicy": null,
+      "stateMemory": {
+        "version": 1,
+        "lower": {
+          "boundary": 152.59400000000002,
+          "rangeLow": 137.86,
+          "rangeHigh": 211.53,
+          "atrAtLock": 7.098768208219523,
+          "lockedAt": "2026-11-16",
+          "lockedBy": "LOWER_TAIL_FALLING",
+          "ageSessions": 18,
+          "stableSessions": 11,
+          "trackedLow": 135.55
+        },
+        "upper": null,
+        "trend": null
+      },
+      "stateMemorySource": "COLD_REPLAY",
+      "locked": {
+        "lowerBoundary": 152.594,
+        "upperBoundary": null,
+        "atrAtLock": 7.099,
+        "lockedAt": "2026-11-16",
+        "lockedBy": "LOWER_TAIL_FALLING",
+        "lowerStableSessions": 11
+      },
+      "signalBoundary": {
+        "side": "LOWER",
+        "boundary": 152.594,
+        "structuralLow": 137.86,
+        "atrAtLock": 7.099,
+        "lockedAt": "2026-11-16",
+        "stableSessions": 11,
+        "reasonCode": "LOWER_LOCK_PENDING"
+      },
+      "tailMap": {
+        "provider": "rolling_range",
+        "version": "2026-12-11:60:20",
+        "lookback": 60,
+        "fraction": 0.2,
+        "rangeLow": 135.55,
+        "lowerTailTop": 145.527,
+        "midpoint": 160.493,
+        "upperTailBottom": 175.458,
+        "rangeHigh": 185.435
+      },
+      "atrTailMap": {
+        "state": "LOWER_TAIL_FALLING",
+        "bucket": "EDGE_OBSERVE",
+        "k": 1.5,
+        "lowerTailTop": 145.391,
+        "upperTailBottom": 175.594,
+        "shadowOnly": true
+      },
+      "breakout": null,
+      "management": {
+        "entryReference": 141.63,
+        "hardStop": null,
+        "firstZone": 174.695,
+        "secondZone": null,
+        "exitMethod": "只观察，不接飞刀"
+      },
+      "blockers": [],
+      "role": "case-study",
+      "event": null,
+      "refreshedAt": "2026-12-12T03:41:36.985Z",
+      "source": "Longbridge Securities",
+      "prevState": "LOWER_TAIL_FALLING",
+      "previousObservationDate": "2026-12-04",
+      "transitionReason": [
+        "冻结下沿 152.594；结构稳定 11/5 日"
+      ],
+      "riskFactors": {
+        "mDrawdown": null,
+        "mHv": 0.75,
+        "mWeekly": 1,
+        "groupAWithoutAccount": 0.75,
+        "headroomPortfolioPct": null,
+        "headroomClusterPct": null,
+        "headroomLiquidityPct": null,
+        "circuitBreaker": null,
+        "finalRiskPct": null,
+        "bindingConstraint": "ACCOUNT_INPUT_REQUIRED"
+      },
+      "change": {
+        "comparisonDate": "2026-12-04",
+        "from": "LOWER_TAIL_FALLING",
+        "to": "LOWER_TAIL_FALLING",
+        "changed": false,
+        "reason": "冻结下沿 152.594；结构稳定 11/5 日"
+      }
+    },
+    {
+      "schemaVersion": "0.3.1",
+      "symbol": "V.US",
+      "ticker": "V",
+      "name": "Visa",
+      "sector": "Financials",
+      "cluster": "Payments",
+      "market": "US",
+      "tradingDate": "2026-12-11",
+      "state": "UPPER_TAIL_DECISION",
+      "bucket": "EDGE_OBSERVE",
+      "label": "上沿决策区",
+      "action": "兑现核心仓，等待突破或拒绝",
+      "newPositionAllowed": false,
+      "entryEligibility": {
+        "structuralState": "UPPER_TAIL_DECISION",
+        "tailEntryLimit": null,
+        "tailEntryExpired": false,
+        "policy": "CURRENT_LOCATION_AND_NEAREST_FIRST_ZONE"
+      },
+      "candidateModule": null,
+      "riskModule": null,
+      "shortQualified": null,
+      "priority": 35,
+      "priorityBreakdown": [
+        {
+          "label": "边缘观察",
+          "points": 35,
+          "reason": "已靠近边缘，但尚无可执行确认"
+        }
+      ],
+      "stateReason": [
+        "收盘位于上尾决策区 424.414–441.49"
+      ],
+      "nextCondition": {
+        "targetState": "BREAKOUT_CANDIDATE",
+        "label": "突破候选",
+        "condition": "收盘越过 443.576；若收盘退回上尾下方则转为拒绝",
+        "distanceAtr": 1.7
+      },
+      "signalDirection": "OBSERVE",
+      "comparisonStates": {
+        "pct": "UPPER_TAIL_DECISION",
+        "atr": "UPPER_TAIL_DECISION"
+      },
+      "dataStatus": "FRESH",
+      "bars": 360,
+      "close": 429.4,
+      "atr": 8.344,
+      "atrPct": 1.94,
+      "hv20": 22.8,
+      "hvPercentile": 57,
+      "weeklyRegime": "UP",
+      "rangePositionPct": 85.8,
+      "distanceToLowerTailAtr": 6.74,
+      "distanceToUpperTailAtr": -0.6,
+      "gapAtr": 0.56,
+      "volumeRatio": 0.93,
+      "averageTurnover20": 2715766889,
+      "liquidityBand": "HIGH",
+      "eventDate": null,
+      "daysToEvent": null,
+      "holdingRule": null,
+      "eventRiskPolicy": null,
+      "stateMemory": {
+        "version": 1,
+        "lower": null,
+        "upper": null,
+        "trend": null
+      },
+      "stateMemorySource": "COLD_REPLAY",
+      "locked": {
+        "lowerBoundary": null,
+        "upperBoundary": null,
+        "atrAtLock": null,
+        "lockedAt": null,
+        "lockedBy": null,
+        "lowerStableSessions": null
+      },
+      "signalBoundary": null,
+      "tailMap": {
+        "provider": "rolling_range",
+        "version": "2026-12-11:60:20",
+        "lookback": 60,
+        "fraction": 0.2,
+        "rangeLow": 356.108,
+        "lowerTailTop": 373.184,
+        "midpoint": 398.799,
+        "upperTailBottom": 424.414,
+        "rangeHigh": 441.49
+      },
+      "atrTailMap": {
+        "state": "UPPER_TAIL_DECISION",
+        "bucket": "EDGE_OBSERVE",
+        "k": 1.5,
+        "lowerTailTop": 368.624,
+        "upperTailBottom": 428.974,
+        "shadowOnly": true
+      },
+      "breakout": null,
+      "management": {
+        "entryReference": 429.4,
+        "hardStop": null,
+        "firstZone": 398.799,
+        "secondZone": null,
+        "exitMethod": "兑现核心仓，等待突破或拒绝"
+      },
+      "blockers": [],
+      "role": "research",
+      "event": null,
+      "refreshedAt": "2026-12-12T03:41:36.985Z",
+      "source": "Longbridge Securities",
+      "prevState": "UPPER_TAIL_DECISION",
+      "previousObservationDate": "2026-12-04",
+      "transitionReason": [
+        "收盘位于上尾决策区 424.414–441.49"
+      ],
+      "riskFactors": {
+        "mDrawdown": null,
+        "mHv": 1,
+        "mWeekly": 1,
+        "groupAWithoutAccount": 1,
+        "headroomPortfolioPct": null,
+        "headroomClusterPct": null,
+        "headroomLiquidityPct": null,
+        "circuitBreaker": null,
+        "finalRiskPct": null,
+        "bindingConstraint": "ACCOUNT_INPUT_REQUIRED"
+      },
+      "change": {
+        "comparisonDate": "2026-12-04",
+        "from": "UPPER_TAIL_DECISION",
+        "to": "UPPER_TAIL_DECISION",
+        "changed": false,
+        "reason": "收盘位于上尾决策区 424.414–441.49"
+      }
+    },
+    {
+      "schemaVersion": "0.3.1",
+      "symbol": "AMD.US",
+      "ticker": "AMD",
+      "name": "AMD",
+      "sector": "Semiconductors",
+      "cluster": "AI Semiconductors",
+      "market": "US",
+      "tradingDate": "2026-12-11",
+      "state": "LOWER_TAIL_FALLING",
+      "bucket": "EDGE_OBSERVE",
+      "label": "下沿仍在下落",
+      "action": "只观察，不接飞刀",
+      "newPositionAllowed": false,
+      "entryEligibility": {
+        "structuralState": "LOWER_TAIL_FALLING",
+        "tailEntryLimit": null,
+        "tailEntryExpired": false,
+        "policy": "CURRENT_LOCATION_AND_NEAREST_FIRST_ZONE"
+      },
+      "candidateModule": null,
+      "riskModule": null,
+      "shortQualified": null,
+      "priority": 25,
+      "priorityBreakdown": [
+        {
+          "label": "边缘观察",
+          "points": 35,
+          "reason": "已靠近边缘，但尚无可执行确认"
+        },
+        {
+          "label": "高波动降级",
+          "points": -10,
+          "reason": "HV 历史百分位 p90"
+        }
+      ],
+      "stateReason": [
+        "冻结下沿 428.024；结构稳定 4/5 日"
+      ],
+      "nextCondition": {
+        "targetState": "LOWER_TAIL_RECLAIMED",
+        "label": "下沿收复",
+        "condition": "结构低点稳定满 5 日后，收盘站回冻结边界 428.024 并出现反转确认",
+        "distanceAtr": 0.21
+      },
+      "signalDirection": "OBSERVE",
+      "comparisonStates": {
+        "pct": "LOWER_TAIL_FALLING",
+        "atr": "LOWER_TAIL_FALLING"
+      },
+      "dataStatus": "FRESH",
+      "bars": 360,
+      "close": 420.28,
+      "atr": 37.131,
+      "atrPct": 8.83,
+      "hv20": 103.3,
+      "hvPercentile": 90,
+      "weeklyRegime": "DOWN",
+      "rangePositionPct": 17.3,
+      "distanceToLowerTailAtr": -0.21,
+      "distanceToUpperTailAtr": 4.86,
+      "gapAtr": 0.03,
+      "volumeRatio": 0.66,
+      "averageTurnover20": 16792535384,
+      "liquidityBand": "HIGH",
+      "eventDate": null,
+      "daysToEvent": null,
+      "holdingRule": null,
+      "eventRiskPolicy": null,
+      "stateMemory": {
+        "version": 1,
+        "lower": {
+          "boundary": 428.024,
+          "rangeLow": 370.4,
+          "rangeHigh": 658.52,
+          "atrAtLock": 38.44992650688817,
+          "lockedAt": "2026-12-08",
+          "lockedBy": "LOWER_TAIL_FALLING",
+          "ageSessions": 3,
+          "stableSessions": 4,
+          "trackedLow": 370.4
+        },
+        "upper": null,
+        "trend": null
+      },
+      "stateMemorySource": "COLD_REPLAY",
+      "locked": {
+        "lowerBoundary": 428.024,
+        "upperBoundary": null,
+        "atrAtLock": 38.45,
+        "lockedAt": "2026-12-08",
+        "lockedBy": "LOWER_TAIL_FALLING",
+        "lowerStableSessions": 4
+      },
+      "signalBoundary": {
+        "side": "LOWER",
+        "boundary": 428.024,
+        "structuralLow": 370.4,
+        "atrAtLock": 38.45,
+        "lockedAt": "2026-12-08",
+        "stableSessions": 4,
+        "reasonCode": "LOWER_LOCK_PENDING"
+      },
+      "tailMap": {
+        "provider": "rolling_range",
+        "version": "2026-12-11:60:20",
+        "lookback": 60,
+        "fraction": 0.2,
+        "rangeLow": 370.4,
+        "lowerTailTop": 428.024,
+        "midpoint": 514.46,
+        "upperTailBottom": 600.896,
+        "rangeHigh": 658.52
+      },
+      "atrTailMap": {
+        "state": "LOWER_TAIL_FALLING",
+        "bucket": "EDGE_OBSERVE",
+        "k": 1.5,
+        "lowerTailTop": 426.096,
+        "upperTailBottom": 602.824,
+        "shadowOnly": true
+      },
+      "breakout": null,
+      "management": {
+        "entryReference": 420.28,
+        "hardStop": null,
+        "firstZone": 514.46,
+        "secondZone": null,
+        "exitMethod": "只观察，不接飞刀"
+      },
+      "blockers": [],
+      "role": "research",
+      "event": null,
+      "refreshedAt": "2026-12-12T03:41:36.985Z",
+      "source": "Longbridge Securities",
+      "prevState": "RANGE_MIDDLE",
+      "previousObservationDate": "2026-12-04",
+      "transitionReason": [
+        "冻结下沿 428.024；结构稳定 4/5 日"
+      ],
+      "riskFactors": {
+        "mDrawdown": null,
+        "mHv": 0.75,
+        "mWeekly": 1,
+        "groupAWithoutAccount": 0.75,
+        "headroomPortfolioPct": null,
+        "headroomClusterPct": null,
+        "headroomLiquidityPct": null,
+        "circuitBreaker": null,
+        "finalRiskPct": null,
+        "bindingConstraint": "ACCOUNT_INPUT_REQUIRED"
+      },
+      "change": {
+        "comparisonDate": "2026-12-04",
+        "from": "RANGE_MIDDLE",
+        "to": "LOWER_TAIL_FALLING",
+        "changed": true,
+        "reason": "冻结下沿 428.024；结构稳定 4/5 日"
+      }
+    },
+    {
+      "schemaVersion": "0.3.1",
+      "symbol": "DIA.US",
+      "ticker": "DIA",
+      "name": "SPDR Djia",
+      "sector": "Broad Market",
+      "cluster": "US Index",
+      "market": "US",
+      "tradingDate": "2026-12-11",
+      "state": "LOWER_TAIL_FALLING",
+      "bucket": "EDGE_OBSERVE",
+      "label": "下沿仍在下落",
+      "action": "只观察，不接飞刀",
+      "newPositionAllowed": false,
+      "entryEligibility": {
+        "structuralState": "LOWER_TAIL_FALLING",
+        "tailEntryLimit": null,
+        "tailEntryExpired": false,
+        "policy": "CURRENT_LOCATION_AND_NEAREST_FIRST_ZONE"
+      },
+      "candidateModule": null,
+      "riskModule": null,
+      "shortQualified": null,
+      "priority": 25,
+      "priorityBreakdown": [
+        {
+          "label": "边缘观察",
+          "points": 35,
+          "reason": "已靠近边缘，但尚无可执行确认"
+        },
+        {
+          "label": "高波动降级",
+          "points": -10,
+          "reason": "HV 历史百分位 p95"
+        }
+      ],
+      "stateReason": [
+        "冻结下沿 490.722；结构稳定 1/5 日"
+      ],
+      "nextCondition": {
+        "targetState": "LOWER_TAIL_RECLAIMED",
+        "label": "下沿收复",
+        "condition": "结构低点稳定满 5 日后，收盘站回冻结边界 490.722 并出现反转确认",
+        "distanceAtr": 0.07
+      },
+      "signalDirection": "OBSERVE",
+      "comparisonStates": {
+        "pct": "LOWER_TAIL_FALLING",
+        "atr": "LOWER_TAIL_FALLING"
+      },
+      "dataStatus": "FRESH",
+      "bars": 360,
+      "close": 490.21,
+      "atr": 7.672,
+      "atrPct": 1.57,
+      "hv20": 21.9,
+      "hvPercentile": 95,
+      "weeklyRegime": "DOWN",
+      "rangePositionPct": 19.1,
+      "distanceToLowerTailAtr": -0.07,
+      "distanceToUpperTailAtr": 4.49,
+      "gapAtr": 0.1,
+      "volumeRatio": 1.11,
+      "averageTurnover20": 1654318604,
+      "liquidityBand": "HIGH",
+      "eventDate": null,
+      "daysToEvent": null,
+      "holdingRule": null,
+      "eventRiskPolicy": null,
+      "stateMemory": {
+        "version": 1,
+        "lower": {
+          "boundary": 490.722,
+          "rangeLow": 479.4,
+          "rangeHigh": 536.01,
+          "atrAtLock": 7.672426578579848,
+          "lockedAt": "2026-12-11",
+          "lockedBy": "LOWER_TAIL_FALLING",
+          "ageSessions": 0,
+          "stableSessions": 1,
+          "trackedLow": 479.4
+        },
+        "upper": null,
+        "trend": null
+      },
+      "stateMemorySource": "COLD_REPLAY",
+      "locked": {
+        "lowerBoundary": 490.722,
+        "upperBoundary": null,
+        "atrAtLock": 7.672,
+        "lockedAt": "2026-12-11",
+        "lockedBy": "LOWER_TAIL_FALLING",
+        "lowerStableSessions": 1
+      },
+      "signalBoundary": {
+        "side": "LOWER",
+        "boundary": 490.722,
+        "structuralLow": 479.4,
+        "atrAtLock": 7.672,
+        "lockedAt": "2026-12-11",
+        "stableSessions": 1,
+        "reasonCode": "LOWER_LOCKED"
+      },
+      "tailMap": {
+        "provider": "rolling_range",
+        "version": "2026-12-11:60:20",
+        "lookback": 60,
+        "fraction": 0.2,
+        "rangeLow": 479.4,
+        "lowerTailTop": 490.722,
+        "midpoint": 507.705,
+        "upperTailBottom": 524.688,
+        "rangeHigh": 536.01
+      },
+      "atrTailMap": {
+        "state": "LOWER_TAIL_FALLING",
+        "bucket": "EDGE_OBSERVE",
+        "k": 1.5,
+        "lowerTailTop": 490.909,
+        "upperTailBottom": 524.501,
+        "shadowOnly": true
+      },
+      "breakout": null,
+      "management": {
+        "entryReference": 490.21,
+        "hardStop": null,
+        "firstZone": 507.705,
+        "secondZone": null,
+        "exitMethod": "只观察，不接飞刀"
+      },
+      "blockers": [],
+      "role": "benchmark",
+      "event": null,
+      "refreshedAt": "2026-12-12T03:41:36.985Z",
+      "source": "Longbridge Securities",
+      "prevState": "RANGE_MIDDLE",
+      "previousObservationDate": "2026-12-04",
+      "transitionReason": [
+        "冻结下沿 490.722；结构稳定 1/5 日"
+      ],
+      "riskFactors": {
+        "mDrawdown": null,
+        "mHv": 0.5,
+        "mWeekly": 1,
+        "groupAWithoutAccount": 0.5,
+        "headroomPortfolioPct": null,
+        "headroomClusterPct": null,
+        "headroomLiquidityPct": null,
+        "circuitBreaker": null,
+        "finalRiskPct": null,
+        "bindingConstraint": "ACCOUNT_INPUT_REQUIRED"
+      },
+      "change": {
+        "comparisonDate": "2026-12-04",
+        "from": "RANGE_MIDDLE",
+        "to": "LOWER_TAIL_FALLING",
+        "changed": true,
+        "reason": "冻结下沿 490.722；结构稳定 1/5 日"
+      }
+    },
+    {
+      "schemaVersion": "0.3.1",
+      "symbol": "NVDA.US",
+      "ticker": "NVDA",
+      "name": "NVIDIA",
+      "sector": "Semiconductors",
+      "cluster": "AI Semiconductors",
+      "market": "US",
+      "tradingDate": "2026-12-11",
+      "state": "DOWNTREND_COVER_ZONE",
+      "bucket": "EDGE_OBSERVE",
+      "label": "空头回补区",
+      "action": "空头减仓，等待下沿收复",
+      "newPositionAllowed": false,
+      "entryEligibility": {
+        "structuralState": "DOWNTREND_COVER_ZONE",
+        "tailEntryLimit": null,
+        "tailEntryExpired": false,
+        "policy": "CURRENT_LOCATION_AND_NEAREST_FIRST_ZONE"
+      },
+      "candidateModule": null,
+      "riskModule": null,
+      "shortQualified": null,
+      "priority": 25,
+      "priorityBreakdown": [
+        {
+          "label": "边缘观察",
+          "points": 35,
+          "reason": "已靠近边缘，但尚无可执行确认"
+        },
+        {
+          "label": "高波动降级",
+          "points": -10,
+          "reason": "HV 历史百分位 p95"
+        }
+      ],
+      "stateReason": [
+        "此前发生下沿破位，当前回到下尾附近并较前收盘改善"
+      ],
+      "nextCondition": {
+        "targetState": "LOWER_TAIL_RECLAIMED",
+        "label": "下沿收复",
+        "condition": "日线收盘重新站上 148.037 并出现反转确认",
+        "distanceAtr": 2.06
+      },
+      "signalDirection": "OBSERVE",
+      "comparisonStates": {
+        "pct": "DOWNTREND_COVER_ZONE",
+        "atr": "LOWER_TAIL_FALLING"
+      },
+      "dataStatus": "FRESH",
+      "bars": 360,
+      "close": 127.53,
+      "atr": 9.949,
+      "atrPct": 7.8,
+      "hv20": 126,
+      "hvPercentile": 95,
+      "weeklyRegime": "DOWN",
+      "rangePositionPct": 2.7,
+      "distanceToLowerTailAtr": -2.06,
+      "distanceToUpperTailAtr": 9.22,
+      "gapAtr": 0.02,
+      "volumeRatio": 0.8,
+      "averageTurnover20": 50388541518,
+      "liquidityBand": "HIGH",
+      "eventDate": null,
+      "daysToEvent": null,
+      "holdingRule": null,
+      "eventRiskPolicy": null,
+      "stateMemory": {
+        "version": 1,
+        "lower": {
+          "boundary": 148.037,
+          "rangeLow": 124.301,
+          "rangeHigh": 242.981,
+          "atrAtLock": 10.846387402731073,
+          "lockedAt": "2026-12-04",
+          "lockedBy": "LOWER_TAIL_FALLING",
+          "ageSessions": 5,
+          "stableSessions": 0,
+          "trackedLow": 123.88
+        },
+        "upper": null,
+        "trend": null
+      },
+      "stateMemorySource": "COLD_REPLAY",
+      "locked": {
+        "lowerBoundary": 148.037,
+        "upperBoundary": null,
+        "atrAtLock": 10.846,
+        "lockedAt": "2026-12-04",
+        "lockedBy": "LOWER_TAIL_FALLING",
+        "lowerStableSessions": 0
+      },
+      "signalBoundary": {
+        "side": "LOWER",
+        "boundary": 148.037,
+        "structuralLow": 124.301,
+        "atrAtLock": 10.846,
+        "lockedAt": "2026-12-04",
+        "stableSessions": 0,
+        "reasonCode": "LOWER_LOCK_PENDING"
+      },
+      "tailMap": {
+        "provider": "rolling_range",
+        "version": "2026-12-11:60:20",
+        "lookback": 60,
+        "fraction": 0.2,
+        "rangeLow": 124.301,
+        "lowerTailTop": 148.037,
+        "midpoint": 183.641,
+        "upperTailBottom": 219.245,
+        "rangeHigh": 242.981
+      },
+      "atrTailMap": {
+        "state": "LOWER_TAIL_FALLING",
+        "bucket": "EDGE_OBSERVE",
+        "k": 1.5,
+        "lowerTailTop": 139.224,
+        "upperTailBottom": 228.058,
+        "shadowOnly": true
+      },
+      "breakout": null,
+      "management": {
+        "entryReference": 127.53,
+        "hardStop": null,
+        "firstZone": 183.641,
+        "secondZone": null,
+        "exitMethod": "空头减仓，等待下沿收复"
+      },
+      "blockers": [],
+      "role": "research",
+      "event": null,
+      "refreshedAt": "2026-12-12T03:41:36.985Z",
+      "source": "Longbridge Securities",
+      "prevState": "LOWER_TAIL_FALLING",
+      "previousObservationDate": "2026-12-04",
+      "transitionReason": [
+        "此前发生下沿破位，当前回到下尾附近并较前收盘改善"
+      ],
+      "riskFactors": {
+        "mDrawdown": null,
+        "mHv": 0.5,
+        "mWeekly": 1,
+        "groupAWithoutAccount": 0.5,
+        "headroomPortfolioPct": null,
+        "headroomClusterPct": null,
+        "headroomLiquidityPct": null,
+        "circuitBreaker": null,
+        "finalRiskPct": null,
+        "bindingConstraint": "ACCOUNT_INPUT_REQUIRED"
+      },
+      "change": {
+        "comparisonDate": "2026-12-04",
+        "from": "LOWER_TAIL_FALLING",
+        "to": "DOWNTREND_COVER_ZONE",
+        "changed": true,
+        "reason": "此前发生下沿破位，当前回到下尾附近并较前收盘改善"
+      }
+    },
+    {
+      "schemaVersion": "0.3.1",
+      "symbol": "QQQ.US",
+      "ticker": "QQQ",
+      "name": "Invesco QQQ Trust",
+      "sector": "Broad Market",
+      "cluster": "US Index",
+      "market": "US",
+      "tradingDate": "2026-12-11",
+      "state": "LOWER_TAIL_FALLING",
+      "bucket": "EDGE_OBSERVE",
+      "label": "下沿仍在下落",
+      "action": "只观察，不接飞刀",
+      "newPositionAllowed": false,
+      "entryEligibility": {
+        "structuralState": "LOWER_TAIL_FALLING",
+        "tailEntryLimit": null,
+        "tailEntryExpired": false,
+        "policy": "CURRENT_LOCATION_AND_NEAREST_FIRST_ZONE"
+      },
+      "candidateModule": null,
+      "riskModule": null,
+      "shortQualified": null,
+      "priority": 25,
+      "priorityBreakdown": [
+        {
+          "label": "边缘观察",
+          "points": 35,
+          "reason": "已靠近边缘，但尚无可执行确认"
+        },
+        {
+          "label": "高波动降级",
+          "points": -10,
+          "reason": "HV 历史百分位 p96"
+        }
+      ],
+      "stateReason": [
+        "冻结下沿 637.555；结构稳定 2/5 日"
+      ],
+      "nextCondition": {
+        "targetState": "LOWER_TAIL_RECLAIMED",
+        "label": "下沿收复",
+        "condition": "结构低点稳定满 5 日后，收盘站回冻结边界 637.555 并出现反转确认",
+        "distanceAtr": 0.18
+      },
+      "signalDirection": "OBSERVE",
+      "comparisonStates": {
+        "pct": "LOWER_TAIL_FALLING",
+        "atr": "LOWER_TAIL_RECLAIMED"
+      },
+      "dataStatus": "FRESH",
+      "bars": 360,
+      "close": 640.57,
+      "atr": 17.22,
+      "atrPct": 2.69,
+      "hv20": 41.8,
+      "hvPercentile": 96,
+      "weeklyRegime": "DOWN",
+      "rangePositionPct": 21.9,
+      "distanceToLowerTailAtr": 0.18,
+      "distanceToUpperTailAtr": 5.28,
+      "gapAtr": 0.06,
+      "volumeRatio": 0.99,
+      "averageTurnover20": 36140242343,
+      "liquidityBand": "HIGH",
+      "eventDate": null,
+      "daysToEvent": null,
+      "holdingRule": null,
+      "eventRiskPolicy": null,
+      "stateMemory": {
+        "version": 1,
+        "lower": {
+          "boundary": 637.5552,
+          "rangeLow": 606.229,
+          "rangeHigh": 762.86,
+          "atrAtLock": 17.410355151658475,
+          "lockedAt": "2026-12-10",
+          "lockedBy": "LOWER_TAIL_FALLING",
+          "ageSessions": 1,
+          "stableSessions": 2,
+          "trackedLow": 606.229
+        },
+        "upper": null,
+        "trend": null
+      },
+      "stateMemorySource": "COLD_REPLAY",
+      "locked": {
+        "lowerBoundary": 637.555,
+        "upperBoundary": null,
+        "atrAtLock": 17.41,
+        "lockedAt": "2026-12-10",
+        "lockedBy": "LOWER_TAIL_FALLING",
+        "lowerStableSessions": 2
+      },
+      "signalBoundary": {
+        "side": "LOWER",
+        "boundary": 637.555,
+        "structuralLow": 606.229,
+        "atrAtLock": 17.41,
+        "lockedAt": "2026-12-10",
+        "stableSessions": 2,
+        "reasonCode": "LOWER_LOCK_PENDING"
+      },
+      "tailMap": {
+        "provider": "rolling_range",
+        "version": "2026-12-11:60:20",
+        "lookback": 60,
+        "fraction": 0.2,
+        "rangeLow": 606.229,
+        "lowerTailTop": 637.555,
+        "midpoint": 684.544,
+        "upperTailBottom": 731.534,
+        "rangeHigh": 762.86
+      },
+      "atrTailMap": {
+        "state": "LOWER_TAIL_RECLAIMED",
+        "bucket": "TAIL_RECLAIM_WATCH",
+        "k": 1.5,
+        "lowerTailTop": 632.059,
+        "upperTailBottom": 737.03,
+        "shadowOnly": true
+      },
+      "breakout": null,
+      "management": {
+        "entryReference": 640.57,
+        "hardStop": null,
+        "firstZone": 684.544,
+        "secondZone": null,
+        "exitMethod": "只观察，不接飞刀"
+      },
+      "blockers": [],
+      "role": "benchmark",
+      "event": null,
+      "refreshedAt": "2026-12-12T03:41:36.985Z",
+      "source": "Longbridge Securities",
+      "prevState": "RANGE_MIDDLE",
+      "previousObservationDate": "2026-12-04",
+      "transitionReason": [
+        "冻结下沿 637.555；结构稳定 2/5 日"
+      ],
+      "riskFactors": {
+        "mDrawdown": null,
+        "mHv": 0.5,
+        "mWeekly": 1,
+        "groupAWithoutAccount": 0.5,
+        "headroomPortfolioPct": null,
+        "headroomClusterPct": null,
+        "headroomLiquidityPct": null,
+        "circuitBreaker": null,
+        "finalRiskPct": null,
+        "bindingConstraint": "ACCOUNT_INPUT_REQUIRED"
+      },
+      "change": {
+        "comparisonDate": "2026-12-04",
+        "from": "RANGE_MIDDLE",
+        "to": "LOWER_TAIL_FALLING",
+        "changed": true,
+        "reason": "冻结下沿 637.555；结构稳定 2/5 日"
+      }
+    },
+    {
+      "schemaVersion": "0.3.1",
+      "symbol": "SPY.US",
+      "ticker": "SPY",
+      "name": "SPDR S&P 500",
+      "sector": "Broad Market",
+      "cluster": "US Index",
+      "market": "US",
+      "tradingDate": "2026-12-11",
+      "state": "DOWNTREND_COVER_ZONE",
+      "bucket": "EDGE_OBSERVE",
+      "label": "空头回补区",
+      "action": "空头减仓，等待下沿收复",
+      "newPositionAllowed": false,
+      "entryEligibility": {
+        "structuralState": "DOWNTREND_COVER_ZONE",
+        "tailEntryLimit": null,
+        "tailEntryExpired": false,
+        "policy": "CURRENT_LOCATION_AND_NEAREST_FIRST_ZONE"
+      },
+      "candidateModule": null,
+      "riskModule": null,
+      "shortQualified": null,
+      "priority": 25,
+      "priorityBreakdown": [
+        {
+          "label": "边缘观察",
+          "points": 35,
+          "reason": "已靠近边缘，但尚无可执行确认"
+        },
+        {
+          "label": "高波动降级",
+          "points": -10,
+          "reason": "HV 历史百分位 p96"
+        }
+      ],
+      "stateReason": [
+        "此前发生下沿破位，当前回到下尾附近并较前收盘改善"
+      ],
+      "nextCondition": {
+        "targetState": "LOWER_TAIL_RECLAIMED",
+        "label": "下沿收复",
+        "condition": "日线收盘重新站上 705.724 并出现反转确认",
+        "distanceAtr": 0.03
+      },
+      "signalDirection": "OBSERVE",
+      "comparisonStates": {
+        "pct": "DOWNTREND_COVER_ZONE",
+        "atr": "LOWER_TAIL_FALLING"
+      },
+      "dataStatus": "FRESH",
+      "bars": 360,
+      "close": 705.29,
+      "atr": 12.481,
+      "atrPct": 1.77,
+      "hv20": 27.7,
+      "hvPercentile": 96,
+      "weeklyRegime": "DOWN",
+      "rangePositionPct": 19.5,
+      "distanceToLowerTailAtr": -0.03,
+      "distanceToUpperTailAtr": 4.6,
+      "gapAtr": 0.05,
+      "volumeRatio": 1.02,
+      "averageTurnover20": 43530752847,
+      "liquidityBand": "HIGH",
+      "eventDate": null,
+      "daysToEvent": null,
+      "holdingRule": null,
+      "eventRiskPolicy": null,
+      "stateMemory": {
+        "version": 1,
+        "lower": {
+          "boundary": 705.724,
+          "rangeLow": 686.75,
+          "rangeHigh": 781.62,
+          "atrAtLock": 12.630834506198777,
+          "lockedAt": "2026-12-10",
+          "lockedBy": "LOWER_TAIL_FALLING",
+          "ageSessions": 1,
+          "stableSessions": 2,
+          "trackedLow": 686.75
+        },
+        "upper": null,
+        "trend": null
+      },
+      "stateMemorySource": "COLD_REPLAY",
+      "locked": {
+        "lowerBoundary": 705.724,
+        "upperBoundary": null,
+        "atrAtLock": 12.631,
+        "lockedAt": "2026-12-10",
+        "lockedBy": "LOWER_TAIL_FALLING",
+        "lowerStableSessions": 2
+      },
+      "signalBoundary": {
+        "side": "LOWER",
+        "boundary": 705.724,
+        "structuralLow": 686.75,
+        "atrAtLock": 12.631,
+        "lockedAt": "2026-12-10",
+        "stableSessions": 2,
+        "reasonCode": "LOWER_LOCK_PENDING"
+      },
+      "tailMap": {
+        "provider": "rolling_range",
+        "version": "2026-12-11:60:20",
+        "lookback": 60,
+        "fraction": 0.2,
+        "rangeLow": 686.75,
+        "lowerTailTop": 705.724,
+        "midpoint": 734.185,
+        "upperTailBottom": 762.646,
+        "rangeHigh": 781.62
+      },
+      "atrTailMap": {
+        "state": "LOWER_TAIL_FALLING",
+        "bucket": "EDGE_OBSERVE",
+        "k": 1.5,
+        "lowerTailTop": 705.472,
+        "upperTailBottom": 762.898,
+        "shadowOnly": true
+      },
+      "breakout": null,
+      "management": {
+        "entryReference": 705.29,
+        "hardStop": null,
+        "firstZone": 734.185,
+        "secondZone": null,
+        "exitMethod": "空头减仓，等待下沿收复"
+      },
+      "blockers": [],
+      "role": "benchmark",
+      "event": null,
+      "refreshedAt": "2026-12-12T03:41:36.985Z",
+      "source": "Longbridge Securities",
+      "prevState": "RANGE_MIDDLE",
+      "previousObservationDate": "2026-12-04",
+      "transitionReason": [
+        "此前发生下沿破位，当前回到下尾附近并较前收盘改善"
+      ],
+      "riskFactors": {
+        "mDrawdown": null,
+        "mHv": 0.5,
+        "mWeekly": 1,
+        "groupAWithoutAccount": 0.5,
+        "headroomPortfolioPct": null,
+        "headroomClusterPct": null,
+        "headroomLiquidityPct": null,
+        "circuitBreaker": null,
+        "finalRiskPct": null,
+        "bindingConstraint": "ACCOUNT_INPUT_REQUIRED"
+      },
+      "change": {
+        "comparisonDate": "2026-12-04",
+        "from": "RANGE_MIDDLE",
+        "to": "DOWNTREND_COVER_ZONE",
+        "changed": true,
+        "reason": "此前发生下沿破位，当前回到下尾附近并较前收盘改善"
+      }
+    },
+    {
+      "schemaVersion": "0.3.1",
+      "symbol": "TSLA.US",
+      "ticker": "TSLA",
+      "name": "Tesla",
+      "sector": "Consumer Discretionary",
+      "cluster": "High-beta Growth",
+      "market": "US",
+      "tradingDate": "2026-12-11",
+      "state": "LOWER_TAIL_FALLING",
+      "bucket": "EDGE_OBSERVE",
+      "label": "下沿仍在下落",
+      "action": "只观察，不接飞刀",
+      "newPositionAllowed": false,
+      "entryEligibility": {
+        "structuralState": "LOWER_TAIL_FALLING",
+        "tailEntryLimit": null,
+        "tailEntryExpired": false,
+        "policy": "CURRENT_LOCATION_AND_NEAREST_FIRST_ZONE"
+      },
+      "candidateModule": null,
+      "riskModule": null,
+      "shortQualified": null,
+      "priority": 25,
+      "priorityBreakdown": [
+        {
+          "label": "边缘观察",
+          "points": 35,
+          "reason": "已靠近边缘，但尚无可执行确认"
+        },
+        {
+          "label": "高波动降级",
+          "points": -10,
+          "reason": "HV 历史百分位 p94"
+        }
+      ],
+      "stateReason": [
+        "冻结下沿 356.619；结构稳定 2/5 日"
+      ],
+      "nextCondition": {
+        "targetState": "LOWER_TAIL_RECLAIMED",
+        "label": "下沿收复",
+        "condition": "结构低点稳定满 5 日后，收盘站回冻结边界 356.619 并出现反转确认",
+        "distanceAtr": 0.41
+      },
+      "signalDirection": "OBSERVE",
+      "comparisonStates": {
+        "pct": "LOWER_TAIL_FALLING",
+        "atr": "LOWER_TAIL_FALLING"
+      },
+      "dataStatus": "FRESH",
+      "bars": 360,
+      "close": 349.17,
+      "atr": 18.334,
+      "atrPct": 5.25,
+      "hv20": 71.6,
+      "hvPercentile": 94,
+      "weeklyRegime": "RANGE",
+      "rangePositionPct": 11.9,
+      "distanceToLowerTailAtr": -0.41,
+      "distanceToUpperTailAtr": 3.43,
+      "gapAtr": 0.11,
+      "volumeRatio": 0.89,
+      "averageTurnover20": 13440317861,
+      "liquidityBand": "HIGH",
+      "eventDate": null,
+      "daysToEvent": null,
+      "holdingRule": null,
+      "eventRiskPolicy": null,
+      "stateMemory": {
+        "version": 1,
+        "lower": {
+          "boundary": 356.61899999999997,
+          "rangeLow": 338.15,
+          "rangeHigh": 430.495,
+          "atrAtLock": 18.806343325381057,
+          "lockedAt": "2026-12-10",
+          "lockedBy": "LOWER_TAIL_FALLING",
+          "ageSessions": 1,
+          "stableSessions": 2,
+          "trackedLow": 338.15
+        },
+        "upper": null,
+        "trend": null
+      },
+      "stateMemorySource": "COLD_REPLAY",
+      "locked": {
+        "lowerBoundary": 356.619,
+        "upperBoundary": null,
+        "atrAtLock": 18.806,
+        "lockedAt": "2026-12-10",
+        "lockedBy": "LOWER_TAIL_FALLING",
+        "lowerStableSessions": 2
+      },
+      "signalBoundary": {
+        "side": "LOWER",
+        "boundary": 356.619,
+        "structuralLow": 338.15,
+        "atrAtLock": 18.806,
+        "lockedAt": "2026-12-10",
+        "stableSessions": 2,
+        "reasonCode": "LOWER_LOCK_PENDING"
+      },
+      "tailMap": {
+        "provider": "rolling_range",
+        "version": "2026-12-11:60:20",
+        "lookback": 60,
+        "fraction": 0.2,
+        "rangeLow": 338.15,
+        "lowerTailTop": 356.619,
+        "midpoint": 384.322,
+        "upperTailBottom": 412.026,
+        "rangeHigh": 430.495
+      },
+      "atrTailMap": {
+        "state": "LOWER_TAIL_FALLING",
+        "bucket": "EDGE_OBSERVE",
+        "k": 1.5,
+        "lowerTailTop": 365.65,
+        "upperTailBottom": 402.995,
+        "shadowOnly": true
+      },
+      "breakout": null,
+      "management": {
+        "entryReference": 349.17,
+        "hardStop": null,
+        "firstZone": 384.322,
+        "secondZone": null,
+        "exitMethod": "只观察，不接飞刀"
+      },
+      "blockers": [],
+      "role": "research",
+      "event": null,
+      "refreshedAt": "2026-12-12T03:41:36.985Z",
+      "source": "Longbridge Securities",
+      "prevState": "TREND_ACCEPTED",
+      "previousObservationDate": "2026-12-04",
+      "transitionReason": [
+        "冻结下沿 356.619；结构稳定 2/5 日"
+      ],
+      "riskFactors": {
+        "mDrawdown": null,
+        "mHv": 0.5,
+        "mWeekly": 1,
+        "groupAWithoutAccount": 0.5,
+        "headroomPortfolioPct": null,
+        "headroomClusterPct": null,
+        "headroomLiquidityPct": null,
+        "circuitBreaker": null,
+        "finalRiskPct": null,
+        "bindingConstraint": "ACCOUNT_INPUT_REQUIRED"
+      },
+      "change": {
+        "comparisonDate": "2026-12-04",
+        "from": "TREND_ACCEPTED",
+        "to": "LOWER_TAIL_FALLING",
+        "changed": true,
+        "reason": "冻结下沿 356.619；结构稳定 2/5 日"
+      }
+    },
+    {
+      "schemaVersion": "0.3.1",
+      "symbol": "AAPL.US",
+      "ticker": "AAPL",
+      "name": "Apple",
+      "sector": "Technology",
+      "cluster": "Mega-cap Technology",
+      "market": "US",
+      "tradingDate": "2026-12-11",
+      "state": "RANGE_MIDDLE",
+      "bucket": "NO_TRADE_MIDDLE",
+      "label": "区间中部",
+      "action": "不开新仓",
+      "newPositionAllowed": false,
+      "entryEligibility": {
+        "structuralState": "RANGE_MIDDLE",
+        "tailEntryLimit": null,
+        "tailEntryExpired": false,
+        "policy": "CURRENT_LOCATION_AND_NEAREST_FIRST_ZONE"
+      },
+      "candidateModule": null,
+      "riskModule": null,
+      "shortQualified": null,
+      "priority": 0,
+      "priorityBreakdown": [],
+      "stateReason": [
+        "收盘位于下尾上界 332.222 与上尾下界 353.678 之间"
+      ],
+      "nextCondition": {
+        "targetState": "LOWER_TAIL_RECLAIMED",
+        "label": "下沿观察区",
+        "condition": "距下尾上界 0.86 ATR；触及后仍需收盘收复",
+        "distanceAtr": 0.86
+      },
+      "signalDirection": "OBSERVE",
+      "comparisonStates": {
+        "pct": "RANGE_MIDDLE",
+        "atr": "RANGE_MIDDLE"
+      },
+      "dataStatus": "FRESH",
+      "bars": 360,
+      "close": 338.65,
+      "atr": 7.444,
+      "atrPct": 2.2,
+      "hv20": 19.4,
+      "hvPercentile": 31,
+      "weeklyRegime": "UP",
+      "rangePositionPct": 38,
+      "distanceToLowerTailAtr": 0.86,
+      "distanceToUpperTailAtr": 2.02,
+      "gapAtr": 0,
+      "volumeRatio": 0.98,
+      "averageTurnover20": 14731628874,
+      "liquidityBand": "HIGH",
+      "eventDate": null,
+      "daysToEvent": null,
+      "holdingRule": null,
+      "eventRiskPolicy": null,
+      "stateMemory": {
+        "version": 1,
+        "lower": null,
+        "upper": null,
+        "trend": null
+      },
+      "stateMemorySource": "COLD_REPLAY",
+      "locked": {
+        "lowerBoundary": null,
+        "upperBoundary": null,
+        "atrAtLock": null,
+        "lockedAt": null,
+        "lockedBy": null,
+        "lowerStableSessions": null
+      },
+      "signalBoundary": null,
+      "tailMap": {
+        "provider": "rolling_range",
+        "version": "2026-12-11:60:20",
+        "lookback": 60,
+        "fraction": 0.2,
+        "rangeLow": 325.07,
+        "lowerTailTop": 332.222,
+        "midpoint": 342.95,
+        "upperTailBottom": 353.678,
+        "rangeHigh": 360.83
+      },
+      "atrTailMap": {
+        "state": "RANGE_MIDDLE",
+        "bucket": "NO_TRADE_MIDDLE",
+        "k": 1.5,
+        "lowerTailTop": 336.236,
+        "upperTailBottom": 349.664,
+        "shadowOnly": true
+      },
+      "breakout": null,
+      "management": {
+        "entryReference": 338.65,
+        "hardStop": null,
+        "firstZone": 342.95,
+        "secondZone": null,
+        "exitMethod": "不开新仓"
+      },
+      "blockers": [],
+      "role": "research",
+      "event": null,
+      "refreshedAt": "2026-12-12T03:41:36.985Z",
+      "source": "Longbridge Securities",
+      "prevState": "RANGE_MIDDLE",
+      "previousObservationDate": "2026-12-04",
+      "transitionReason": [
+        "收盘位于下尾上界 332.222 与上尾下界 353.678 之间"
+      ],
+      "riskFactors": {
+        "mDrawdown": null,
+        "mHv": 1,
+        "mWeekly": 1,
+        "groupAWithoutAccount": 1,
+        "headroomPortfolioPct": null,
+        "headroomClusterPct": null,
+        "headroomLiquidityPct": null,
+        "circuitBreaker": null,
+        "finalRiskPct": null,
+        "bindingConstraint": "ACCOUNT_INPUT_REQUIRED"
+      },
+      "change": {
+        "comparisonDate": "2026-12-04",
+        "from": "RANGE_MIDDLE",
+        "to": "RANGE_MIDDLE",
+        "changed": false,
+        "reason": "收盘位于下尾上界 332.222 与上尾下界 353.678 之间"
+      }
+    },
+    {
+      "schemaVersion": "0.3.1",
+      "symbol": "AMZN.US",
+      "ticker": "AMZN",
+      "name": "Amazon",
+      "sector": "Consumer Discretionary",
+      "cluster": "Mega-cap Internet",
+      "market": "US",
+      "tradingDate": "2026-12-11",
+      "state": "RANGE_MIDDLE",
+      "bucket": "NO_TRADE_MIDDLE",
+      "label": "区间中部",
+      "action": "不开新仓",
+      "newPositionAllowed": false,
+      "entryEligibility": {
+        "structuralState": "RANGE_MIDDLE",
+        "tailEntryLimit": null,
+        "tailEntryExpired": false,
+        "policy": "CURRENT_LOCATION_AND_NEAREST_FIRST_ZONE"
+      },
+      "candidateModule": null,
+      "riskModule": null,
+      "shortQualified": null,
+      "priority": 0,
+      "priorityBreakdown": [],
+      "stateReason": [
+        "收盘位于下尾上界 238.558 与上尾下界 266.145 之间"
+      ],
+      "nextCondition": {
+        "targetState": "UPPER_TAIL_DECISION",
+        "label": "上沿决策区",
+        "condition": "距上尾下界 1.58 ATR",
+        "distanceAtr": 1.58
+      },
+      "signalDirection": "OBSERVE",
+      "comparisonStates": {
+        "pct": "RANGE_MIDDLE",
+        "atr": "RANGE_MIDDLE"
+      },
+      "dataStatus": "FRESH",
+      "bars": 360,
+      "close": 252.39,
+      "atr": 8.706,
+      "atrPct": 3.45,
+      "hv20": 39.7,
+      "hvPercentile": 83,
+      "weeklyRegime": "DOWN",
+      "rangePositionPct": 50.1,
+      "distanceToLowerTailAtr": 1.59,
+      "distanceToUpperTailAtr": 1.58,
+      "gapAtr": 0.14,
+      "volumeRatio": 0.85,
+      "averageTurnover20": 10991706030,
+      "liquidityBand": "HIGH",
+      "eventDate": null,
+      "daysToEvent": null,
+      "holdingRule": null,
+      "eventRiskPolicy": null,
+      "stateMemory": {
+        "version": 1,
+        "lower": null,
+        "upper": null,
+        "trend": null
+      },
+      "stateMemorySource": "COLD_REPLAY",
+      "locked": {
+        "lowerBoundary": null,
+        "upperBoundary": null,
+        "atrAtLock": null,
+        "lockedAt": null,
+        "lockedBy": null,
+        "lowerStableSessions": null
+      },
+      "signalBoundary": null,
+      "tailMap": {
+        "provider": "rolling_range",
+        "version": "2026-12-11:60:20",
+        "lookback": 60,
+        "fraction": 0.2,
+        "rangeLow": 229.363,
+        "lowerTailTop": 238.558,
+        "midpoint": 252.351,
+        "upperTailBottom": 266.145,
+        "rangeHigh": 275.34
+      },
+      "atrTailMap": {
+        "state": "RANGE_MIDDLE",
+        "bucket": "NO_TRADE_MIDDLE",
+        "k": 1.5,
+        "lowerTailTop": 242.423,
+        "upperTailBottom": 262.28,
+        "shadowOnly": true
+      },
+      "breakout": null,
+      "management": {
+        "entryReference": 252.39,
+        "hardStop": null,
+        "firstZone": 252.351,
+        "secondZone": null,
+        "exitMethod": "不开新仓"
+      },
+      "blockers": [],
+      "role": "research",
+      "event": null,
+      "refreshedAt": "2026-12-12T03:41:36.985Z",
+      "source": "Longbridge Securities",
+      "prevState": "RANGE_MIDDLE",
+      "previousObservationDate": "2026-12-04",
+      "transitionReason": [
+        "收盘位于下尾上界 238.558 与上尾下界 266.145 之间"
+      ],
+      "riskFactors": {
+        "mDrawdown": null,
+        "mHv": 0.75,
+        "mWeekly": 1,
+        "groupAWithoutAccount": 0.75,
+        "headroomPortfolioPct": null,
+        "headroomClusterPct": null,
+        "headroomLiquidityPct": null,
+        "circuitBreaker": null,
+        "finalRiskPct": null,
+        "bindingConstraint": "ACCOUNT_INPUT_REQUIRED"
+      },
+      "change": {
+        "comparisonDate": "2026-12-04",
+        "from": "RANGE_MIDDLE",
+        "to": "RANGE_MIDDLE",
+        "changed": false,
+        "reason": "收盘位于下尾上界 238.558 与上尾下界 266.145 之间"
+      }
+    },
+    {
+      "schemaVersion": "0.3.1",
+      "symbol": "AVGO.US",
+      "ticker": "AVGO",
+      "name": "Broadcom",
+      "sector": "Semiconductors",
+      "cluster": "AI Semiconductors",
+      "market": "US",
+      "tradingDate": "2026-12-11",
+      "state": "RANGE_MIDDLE",
+      "bucket": "NO_TRADE_MIDDLE",
+      "label": "区间中部",
+      "action": "不开新仓",
+      "newPositionAllowed": false,
+      "entryEligibility": {
+        "structuralState": "RANGE_MIDDLE",
+        "tailEntryLimit": null,
+        "tailEntryExpired": false,
+        "policy": "CURRENT_LOCATION_AND_NEAREST_FIRST_ZONE"
+      },
+      "candidateModule": null,
+      "riskModule": null,
+      "shortQualified": null,
+      "priority": 0,
+      "priorityBreakdown": [],
+      "stateReason": [
+        "收盘位于下尾上界 298.568 与上尾下界 360.272 之间"
+      ],
+      "nextCondition": {
+        "targetState": "UPPER_TAIL_DECISION",
+        "label": "上沿决策区",
+        "condition": "距上尾下界 0.51 ATR",
+        "distanceAtr": 0.51
+      },
+      "signalDirection": "OBSERVE",
+      "comparisonStates": {
+        "pct": "RANGE_MIDDLE",
+        "atr": "RANGE_MIDDLE"
+      },
+      "dataStatus": "FRESH",
+      "bars": 360,
+      "close": 350.8,
+      "atr": 18.468,
+      "atrPct": 5.26,
+      "hv20": 78.2,
+      "hvPercentile": 95,
+      "weeklyRegime": "RANGE",
+      "rangePositionPct": 70.8,
+      "distanceToLowerTailAtr": 2.83,
+      "distanceToUpperTailAtr": 0.51,
+      "gapAtr": 0.4,
+      "volumeRatio": 1.85,
+      "averageTurnover20": 10531325939,
+      "liquidityBand": "HIGH",
+      "eventDate": null,
+      "daysToEvent": null,
+      "holdingRule": null,
+      "eventRiskPolicy": null,
+      "stateMemory": {
+        "version": 1,
+        "lower": null,
+        "upper": null,
+        "trend": null
+      },
+      "stateMemorySource": "COLD_REPLAY",
+      "locked": {
+        "lowerBoundary": null,
+        "upperBoundary": null,
+        "atrAtLock": null,
+        "lockedAt": null,
+        "lockedBy": null,
+        "lowerStableSessions": null
+      },
+      "signalBoundary": null,
+      "tailMap": {
+        "provider": "rolling_range",
+        "version": "2026-12-11:60:20",
+        "lookback": 60,
+        "fraction": 0.2,
+        "rangeLow": 278,
+        "lowerTailTop": 298.568,
+        "midpoint": 329.42,
+        "upperTailBottom": 360.272,
+        "rangeHigh": 380.84
+      },
+      "atrTailMap": {
+        "state": "RANGE_MIDDLE",
+        "bucket": "NO_TRADE_MIDDLE",
+        "k": 1.5,
+        "lowerTailTop": 305.702,
+        "upperTailBottom": 353.138,
+        "shadowOnly": true
+      },
+      "breakout": null,
+      "management": {
+        "entryReference": 350.8,
+        "hardStop": null,
+        "firstZone": 329.42,
+        "secondZone": null,
+        "exitMethod": "不开新仓"
+      },
+      "blockers": [],
+      "role": "research",
+      "event": null,
+      "refreshedAt": "2026-12-12T03:41:36.985Z",
+      "source": "Longbridge Securities",
+      "prevState": "RANGE_MIDDLE",
+      "previousObservationDate": "2026-12-04",
+      "transitionReason": [
+        "收盘位于下尾上界 298.568 与上尾下界 360.272 之间"
+      ],
+      "riskFactors": {
+        "mDrawdown": null,
+        "mHv": 0.5,
+        "mWeekly": 1,
+        "groupAWithoutAccount": 0.5,
+        "headroomPortfolioPct": null,
+        "headroomClusterPct": null,
+        "headroomLiquidityPct": null,
+        "circuitBreaker": null,
+        "finalRiskPct": null,
+        "bindingConstraint": "ACCOUNT_INPUT_REQUIRED"
+      },
+      "change": {
+        "comparisonDate": "2026-12-04",
+        "from": "RANGE_MIDDLE",
+        "to": "RANGE_MIDDLE",
+        "changed": false,
+        "reason": "收盘位于下尾上界 298.568 与上尾下界 360.272 之间"
+      }
+    },
+    {
+      "schemaVersion": "0.3.1",
+      "symbol": "IWM.US",
+      "ticker": "IWM",
+      "name": "iShares Russell 2000",
+      "sector": "Broad Market",
+      "cluster": "US Index",
+      "market": "US",
+      "tradingDate": "2026-12-11",
+      "state": "RANGE_MIDDLE",
+      "bucket": "NO_TRADE_MIDDLE",
+      "label": "区间中部",
+      "action": "不开新仓",
+      "newPositionAllowed": false,
+      "entryEligibility": {
+        "structuralState": "RANGE_MIDDLE",
+        "tailEntryLimit": null,
+        "tailEntryExpired": false,
+        "policy": "CURRENT_LOCATION_AND_NEAREST_FIRST_ZONE"
+      },
+      "candidateModule": null,
+      "riskModule": null,
+      "shortQualified": null,
+      "priority": 0,
+      "priorityBreakdown": [],
+      "stateReason": [
+        "收盘位于下尾上界 262.844 与上尾下界 282.416 之间"
+      ],
+      "nextCondition": {
+        "targetState": "LOWER_TAIL_RECLAIMED",
+        "label": "下沿观察区",
+        "condition": "距下尾上界 0.08 ATR；触及后仍需收盘收复",
+        "distanceAtr": 0.08
+      },
+      "signalDirection": "OBSERVE",
+      "comparisonStates": {
+        "pct": "RANGE_MIDDLE",
+        "atr": "LOWER_TAIL_FALLING"
+      },
+      "dataStatus": "FRESH",
+      "bars": 360,
+      "close": 263.25,
+      "atr": 4.995,
+      "atrPct": 1.9,
+      "hv20": 25,
+      "hvPercentile": 89,
+      "weeklyRegime": "DOWN",
+      "rangePositionPct": 21.2,
+      "distanceToLowerTailAtr": 0.08,
+      "distanceToUpperTailAtr": 3.84,
+      "gapAtr": 0.05,
+      "volumeRatio": 1.12,
+      "averageTurnover20": 7029305683,
+      "liquidityBand": "HIGH",
+      "eventDate": null,
+      "daysToEvent": null,
+      "holdingRule": null,
+      "eventRiskPolicy": null,
+      "stateMemory": {
+        "version": 1,
+        "lower": null,
+        "upper": null,
+        "trend": null
+      },
+      "stateMemorySource": "COLD_REPLAY",
+      "locked": {
+        "lowerBoundary": null,
+        "upperBoundary": null,
+        "atrAtLock": null,
+        "lockedAt": null,
+        "lockedBy": null,
+        "lowerStableSessions": null
+      },
+      "signalBoundary": null,
+      "tailMap": {
+        "provider": "rolling_range",
+        "version": "2026-12-11:60:20",
+        "lookback": 60,
+        "fraction": 0.2,
+        "rangeLow": 256.32,
+        "lowerTailTop": 262.844,
+        "midpoint": 272.63,
+        "upperTailBottom": 282.416,
+        "rangeHigh": 288.94
+      },
+      "atrTailMap": {
+        "state": "LOWER_TAIL_FALLING",
+        "bucket": "EDGE_OBSERVE",
+        "k": 1.5,
+        "lowerTailTop": 263.813,
+        "upperTailBottom": 281.447,
+        "shadowOnly": true
+      },
+      "breakout": null,
+      "management": {
+        "entryReference": 263.25,
+        "hardStop": null,
+        "firstZone": 272.63,
+        "secondZone": null,
+        "exitMethod": "不开新仓"
+      },
+      "blockers": [],
+      "role": "benchmark",
+      "event": null,
+      "refreshedAt": "2026-12-12T03:41:36.985Z",
+      "source": "Longbridge Securities",
+      "prevState": "RANGE_MIDDLE",
+      "previousObservationDate": "2026-12-04",
+      "transitionReason": [
+        "收盘位于下尾上界 262.844 与上尾下界 282.416 之间"
+      ],
+      "riskFactors": {
+        "mDrawdown": null,
+        "mHv": 0.75,
+        "mWeekly": 1,
+        "groupAWithoutAccount": 0.75,
+        "headroomPortfolioPct": null,
+        "headroomClusterPct": null,
+        "headroomLiquidityPct": null,
+        "circuitBreaker": null,
+        "finalRiskPct": null,
+        "bindingConstraint": "ACCOUNT_INPUT_REQUIRED"
+      },
+      "change": {
+        "comparisonDate": "2026-12-04",
+        "from": "RANGE_MIDDLE",
+        "to": "RANGE_MIDDLE",
+        "changed": false,
+        "reason": "收盘位于下尾上界 262.844 与上尾下界 282.416 之间"
+      }
+    },
+    {
+      "schemaVersion": "0.3.1",
+      "symbol": "LLY.US",
+      "ticker": "LLY",
+      "name": "Eli Lilly",
+      "sector": "Healthcare",
+      "cluster": "Large-cap Healthcare",
+      "market": "US",
+      "tradingDate": "2026-12-11",
+      "state": "RANGE_MIDDLE",
+      "bucket": "NO_TRADE_MIDDLE",
+      "label": "区间中部",
+      "action": "不开新仓",
+      "newPositionAllowed": false,
+      "entryEligibility": {
+        "structuralState": "RANGE_MIDDLE",
+        "tailEntryLimit": null,
+        "tailEntryExpired": false,
+        "policy": "CURRENT_LOCATION_AND_NEAREST_FIRST_ZONE"
+      },
+      "candidateModule": null,
+      "riskModule": null,
+      "shortQualified": null,
+      "priority": 0,
+      "priorityBreakdown": [],
+      "stateReason": [
+        "收盘位于下尾上界 1198.932 与上尾下界 1406.171 之间"
+      ],
+      "nextCondition": {
+        "targetState": "UPPER_TAIL_DECISION",
+        "label": "上沿决策区",
+        "condition": "距上尾下界 0.79 ATR",
+        "distanceAtr": 0.79
+      },
+      "signalDirection": "OBSERVE",
+      "comparisonStates": {
+        "pct": "RANGE_MIDDLE",
+        "atr": "RANGE_MIDDLE"
+      },
+      "dataStatus": "FRESH",
+      "bars": 360,
+      "close": 1374.86,
+      "atr": 39.563,
+      "atrPct": 2.88,
+      "hv20": 25.8,
+      "hvPercentile": 13,
+      "weeklyRegime": "UP",
+      "rangePositionPct": 70.9,
+      "distanceToLowerTailAtr": 4.45,
+      "distanceToUpperTailAtr": 0.79,
+      "gapAtr": 0.05,
+      "volumeRatio": 0.97,
+      "averageTurnover20": 4179431879,
+      "liquidityBand": "HIGH",
+      "eventDate": null,
+      "daysToEvent": null,
+      "holdingRule": null,
+      "eventRiskPolicy": null,
+      "stateMemory": {
+        "version": 1,
+        "lower": null,
+        "upper": null,
+        "trend": null
+      },
+      "stateMemorySource": "COLD_REPLAY",
+      "locked": {
+        "lowerBoundary": null,
+        "upperBoundary": null,
+        "atrAtLock": null,
+        "lockedAt": null,
+        "lockedBy": null,
+        "lowerStableSessions": null
+      },
+      "signalBoundary": null,
+      "tailMap": {
+        "provider": "rolling_range",
+        "version": "2026-12-11:60:20",
+        "lookback": 60,
+        "fraction": 0.2,
+        "rangeLow": 1129.853,
+        "lowerTailTop": 1198.932,
+        "midpoint": 1302.552,
+        "upperTailBottom": 1406.171,
+        "rangeHigh": 1475.25
+      },
+      "atrTailMap": {
+        "state": "RANGE_MIDDLE",
+        "bucket": "NO_TRADE_MIDDLE",
+        "k": 1.5,
+        "lowerTailTop": 1189.198,
+        "upperTailBottom": 1415.905,
+        "shadowOnly": true
+      },
+      "breakout": null,
+      "management": {
+        "entryReference": 1374.86,
+        "hardStop": null,
+        "firstZone": 1302.552,
+        "secondZone": null,
+        "exitMethod": "不开新仓"
+      },
+      "blockers": [],
+      "role": "research",
+      "event": null,
+      "refreshedAt": "2026-12-12T03:41:36.985Z",
+      "source": "Longbridge Securities",
+      "prevState": "TREND_ACCEPTED",
+      "previousObservationDate": "2026-12-04",
+      "transitionReason": [
+        "收盘位于下尾上界 1198.932 与上尾下界 1406.171 之间"
+      ],
+      "riskFactors": {
+        "mDrawdown": null,
+        "mHv": 1,
+        "mWeekly": 1,
+        "groupAWithoutAccount": 1,
+        "headroomPortfolioPct": null,
+        "headroomClusterPct": null,
+        "headroomLiquidityPct": null,
+        "circuitBreaker": null,
+        "finalRiskPct": null,
+        "bindingConstraint": "ACCOUNT_INPUT_REQUIRED"
+      },
+      "change": {
+        "comparisonDate": "2026-12-04",
+        "from": "TREND_ACCEPTED",
+        "to": "RANGE_MIDDLE",
+        "changed": true,
+        "reason": "收盘位于下尾上界 1198.932 与上尾下界 1406.171 之间"
+      }
+    },
+    {
+      "schemaVersion": "0.3.1",
+      "symbol": "META.US",
+      "ticker": "META",
+      "name": "Meta Platforms",
+      "sector": "Communication",
+      "cluster": "Mega-cap Internet",
+      "market": "US",
+      "tradingDate": "2026-12-11",
+      "state": "RANGE_MIDDLE",
+      "bucket": "NO_TRADE_MIDDLE",
+      "label": "区间中部",
+      "action": "不开新仓",
+      "newPositionAllowed": false,
+      "entryEligibility": {
+        "structuralState": "RANGE_MIDDLE",
+        "tailEntryLimit": null,
+        "tailEntryExpired": false,
+        "policy": "CURRENT_LOCATION_AND_NEAREST_FIRST_ZONE"
+      },
+      "candidateModule": null,
+      "riskModule": null,
+      "shortQualified": null,
+      "priority": 0,
+      "priorityBreakdown": [],
+      "stateReason": [
+        "收盘位于下尾上界 602.908 与上尾下界 735.591 之间"
+      ],
+      "nextCondition": {
+        "targetState": "UPPER_TAIL_DECISION",
+        "label": "上沿决策区",
+        "condition": "距上尾下界 1.9 ATR",
+        "distanceAtr": 1.9
+      },
+      "signalDirection": "OBSERVE",
+      "comparisonStates": {
+        "pct": "RANGE_MIDDLE",
+        "atr": "RANGE_MIDDLE"
+      },
+      "dataStatus": "FRESH",
+      "bars": 360,
+      "close": 687.34,
+      "atr": 25.358,
+      "atrPct": 3.69,
+      "hv20": 50,
+      "hvPercentile": 77,
+      "weeklyRegime": "RANGE",
+      "rangePositionPct": 58.2,
+      "distanceToLowerTailAtr": 3.33,
+      "distanceToUpperTailAtr": 1.9,
+      "gapAtr": 0.74,
+      "volumeRatio": 1.46,
+      "averageTurnover20": 9571700773,
+      "liquidityBand": "HIGH",
+      "eventDate": null,
+      "daysToEvent": null,
+      "holdingRule": null,
+      "eventRiskPolicy": null,
+      "stateMemory": {
+        "version": 1,
+        "lower": null,
+        "upper": null,
+        "trend": null
+      },
+      "stateMemorySource": "COLD_REPLAY",
+      "locked": {
+        "lowerBoundary": null,
+        "upperBoundary": null,
+        "atrAtLock": null,
+        "lockedAt": null,
+        "lockedBy": null,
+        "lowerStableSessions": null
+      },
+      "signalBoundary": null,
+      "tailMap": {
+        "provider": "rolling_range",
+        "version": "2026-12-11:60:20",
+        "lookback": 60,
+        "fraction": 0.2,
+        "rangeLow": 558.68,
+        "lowerTailTop": 602.908,
+        "midpoint": 669.249,
+        "upperTailBottom": 735.591,
+        "rangeHigh": 779.819
+      },
+      "atrTailMap": {
+        "state": "RANGE_MIDDLE",
+        "bucket": "NO_TRADE_MIDDLE",
+        "k": 1.5,
+        "lowerTailTop": 596.717,
+        "upperTailBottom": 741.782,
+        "shadowOnly": true
+      },
+      "breakout": null,
+      "management": {
+        "entryReference": 687.34,
+        "hardStop": null,
+        "firstZone": 669.249,
+        "secondZone": null,
+        "exitMethod": "不开新仓"
+      },
+      "blockers": [],
+      "role": "research",
+      "event": null,
+      "refreshedAt": "2026-12-12T03:41:36.985Z",
+      "source": "Longbridge Securities",
+      "prevState": "RANGE_MIDDLE",
+      "previousObservationDate": "2026-12-04",
+      "transitionReason": [
+        "收盘位于下尾上界 602.908 与上尾下界 735.591 之间"
+      ],
+      "riskFactors": {
+        "mDrawdown": null,
+        "mHv": 0.75,
+        "mWeekly": 1,
+        "groupAWithoutAccount": 0.75,
+        "headroomPortfolioPct": null,
+        "headroomClusterPct": null,
+        "headroomLiquidityPct": null,
+        "circuitBreaker": null,
+        "finalRiskPct": null,
+        "bindingConstraint": "ACCOUNT_INPUT_REQUIRED"
+      },
+      "change": {
+        "comparisonDate": "2026-12-04",
+        "from": "RANGE_MIDDLE",
+        "to": "RANGE_MIDDLE",
+        "changed": false,
+        "reason": "收盘位于下尾上界 602.908 与上尾下界 735.591 之间"
+      }
+    },
+    {
+      "schemaVersion": "0.3.1",
+      "symbol": "MU.US",
+      "ticker": "MU",
+      "name": "Micron Tech",
+      "sector": "Semiconductors",
+      "cluster": "AI Semiconductors",
+      "market": "US",
+      "tradingDate": "2026-12-11",
+      "state": "RANGE_MIDDLE",
+      "bucket": "NO_TRADE_MIDDLE",
+      "label": "区间中部",
+      "action": "不开新仓",
+      "newPositionAllowed": false,
+      "entryEligibility": {
+        "structuralState": "RANGE_MIDDLE",
+        "tailEntryLimit": null,
+        "tailEntryExpired": false,
+        "policy": "CURRENT_LOCATION_AND_NEAREST_FIRST_ZONE"
+      },
+      "candidateModule": null,
+      "riskModule": null,
+      "shortQualified": null,
+      "priority": 0,
+      "priorityBreakdown": [],
+      "stateReason": [
+        "收盘位于下尾上界 660.204 与上尾下界 996.424 之间"
+      ],
+      "nextCondition": {
+        "targetState": "LOWER_TAIL_RECLAIMED",
+        "label": "下沿观察区",
+        "condition": "距下尾上界 1.57 ATR；触及后仍需收盘收复",
+        "distanceAtr": 1.57
+      },
+      "signalDirection": "OBSERVE",
+      "comparisonStates": {
+        "pct": "RANGE_MIDDLE",
+        "atr": "RANGE_MIDDLE"
+      },
+      "dataStatus": "FRESH",
+      "bars": 360,
+      "close": 756.75,
+      "atr": 61.656,
+      "atrPct": 8.15,
+      "hv20": 124.3,
+      "hvPercentile": 93,
+      "weeklyRegime": "DOWN",
+      "rangePositionPct": 37.2,
+      "distanceToLowerTailAtr": 1.57,
+      "distanceToUpperTailAtr": 3.89,
+      "gapAtr": 0.29,
+      "volumeRatio": 1.15,
+      "averageTurnover20": 26348424841,
+      "liquidityBand": "HIGH",
+      "eventDate": "2026-12-17",
+      "daysToEvent": 6,
+      "holdingRule": null,
+      "eventRiskPolicy": {
+        "policy": "PRE_FUNDED_EVENT_GAP",
+        "gapReserveMultiplier": 2.5,
+        "appliesWithinCalendarDays": 10
+      },
+      "stateMemory": {
+        "version": 1,
+        "lower": null,
+        "upper": null,
+        "trend": null
+      },
+      "stateMemorySource": "COLD_REPLAY",
+      "locked": {
+        "lowerBoundary": null,
+        "upperBoundary": null,
+        "atrAtLock": null,
+        "lockedAt": null,
+        "lockedBy": null,
+        "lowerStableSessions": null
+      },
+      "signalBoundary": null,
+      "tailMap": {
+        "provider": "rolling_range",
+        "version": "2026-12-11:60:20",
+        "lookback": 60,
+        "fraction": 0.2,
+        "rangeLow": 548.13,
+        "lowerTailTop": 660.204,
+        "midpoint": 828.314,
+        "upperTailBottom": 996.424,
+        "rangeHigh": 1108.498
+      },
+      "atrTailMap": {
+        "state": "RANGE_MIDDLE",
+        "bucket": "NO_TRADE_MIDDLE",
+        "k": 1.5,
+        "lowerTailTop": 640.614,
+        "upperTailBottom": 1016.014,
+        "shadowOnly": true
+      },
+      "breakout": null,
+      "management": {
+        "entryReference": 756.75,
+        "hardStop": null,
+        "firstZone": 828.314,
+        "secondZone": null,
+        "exitMethod": "不开新仓"
+      },
+      "blockers": [],
+      "role": "research",
+      "event": {
+        "date": "2026-12-17",
+        "timing": "after",
+        "label": "2027 财年第 1 季度业绩披露"
+      },
+      "refreshedAt": "2026-12-12T03:41:36.985Z",
+      "source": "Longbridge Securities",
+      "prevState": "RANGE_MIDDLE",
+      "previousObservationDate": "2026-12-04",
+      "transitionReason": [
+        "收盘位于下尾上界 660.204 与上尾下界 996.424 之间"
+      ],
+      "riskFactors": {
+        "mDrawdown": null,
+        "mHv": 0.5,
+        "mWeekly": 1,
+        "groupAWithoutAccount": 0.5,
+        "headroomPortfolioPct": null,
+        "headroomClusterPct": null,
+        "headroomLiquidityPct": null,
+        "circuitBreaker": null,
+        "finalRiskPct": null,
+        "bindingConstraint": "ACCOUNT_INPUT_REQUIRED"
+      },
+      "change": {
+        "comparisonDate": "2026-12-04",
+        "from": "RANGE_MIDDLE",
+        "to": "RANGE_MIDDLE",
+        "changed": false,
+        "reason": "收盘位于下尾上界 660.204 与上尾下界 996.424 之间"
+      }
+    },
+    {
+      "schemaVersion": "0.3.1",
+      "symbol": "UNH.US",
+      "ticker": "UNH",
+      "name": "Unitedhealth",
+      "sector": "Healthcare",
+      "cluster": "Large-cap Healthcare",
+      "market": "US",
+      "tradingDate": "2026-12-11",
+      "state": "RANGE_MIDDLE",
+      "bucket": "NO_TRADE_MIDDLE",
+      "label": "区间中部",
+      "action": "不开新仓",
+      "newPositionAllowed": false,
+      "entryEligibility": {
+        "structuralState": "RANGE_MIDDLE",
+        "tailEntryLimit": null,
+        "tailEntryExpired": false,
+        "policy": "CURRENT_LOCATION_AND_NEAREST_FIRST_ZONE"
+      },
+      "candidateModule": null,
+      "riskModule": null,
+      "shortQualified": null,
+      "priority": 0,
+      "priorityBreakdown": [],
+      "stateReason": [
+        "收盘位于下尾上界 338.434 与上尾下界 402.474 之间"
+      ],
+      "nextCondition": {
+        "targetState": "LOWER_TAIL_RECLAIMED",
+        "label": "下沿观察区",
+        "condition": "距下尾上界 0.27 ATR；触及后仍需收盘收复",
+        "distanceAtr": 0.27
+      },
+      "signalDirection": "OBSERVE",
+      "comparisonStates": {
+        "pct": "RANGE_MIDDLE",
+        "atr": "RANGE_MIDDLE"
+      },
+      "dataStatus": "FRESH",
+      "bars": 360,
+      "close": 341.69,
+      "atr": 12.052,
+      "atrPct": 3.53,
+      "hv20": 52.9,
+      "hvPercentile": 91,
+      "weeklyRegime": "DOWN",
+      "rangePositionPct": 23.1,
+      "distanceToLowerTailAtr": 0.27,
+      "distanceToUpperTailAtr": 5.04,
+      "gapAtr": 0.04,
+      "volumeRatio": 0.97,
+      "averageTurnover20": 2899990719,
+      "liquidityBand": "HIGH",
+      "eventDate": null,
+      "daysToEvent": null,
+      "holdingRule": null,
+      "eventRiskPolicy": null,
+      "stateMemory": {
+        "version": 1,
+        "lower": null,
+        "upper": null,
+        "trend": null
+      },
+      "stateMemorySource": "COLD_REPLAY",
+      "locked": {
+        "lowerBoundary": null,
+        "upperBoundary": null,
+        "atrAtLock": null,
+        "lockedAt": null,
+        "lockedBy": null,
+        "lowerStableSessions": null
+      },
+      "signalBoundary": null,
+      "tailMap": {
+        "provider": "rolling_range",
+        "version": "2026-12-11:60:20",
+        "lookback": 60,
+        "fraction": 0.2,
+        "rangeLow": 317.088,
+        "lowerTailTop": 338.434,
+        "midpoint": 370.454,
+        "upperTailBottom": 402.474,
+        "rangeHigh": 423.82
+      },
+      "atrTailMap": {
+        "state": "RANGE_MIDDLE",
+        "bucket": "NO_TRADE_MIDDLE",
+        "k": 1.5,
+        "lowerTailTop": 335.167,
+        "upperTailBottom": 405.741,
+        "shadowOnly": true
+      },
+      "breakout": null,
+      "management": {
+        "entryReference": 341.69,
+        "hardStop": null,
+        "firstZone": 370.454,
+        "secondZone": null,
+        "exitMethod": "不开新仓"
+      },
+      "blockers": [],
+      "role": "research",
+      "event": null,
+      "refreshedAt": "2026-12-12T03:41:36.985Z",
+      "source": "Longbridge Securities",
+      "prevState": "RANGE_MIDDLE",
+      "previousObservationDate": "2026-12-04",
+      "transitionReason": [
+        "收盘位于下尾上界 338.434 与上尾下界 402.474 之间"
+      ],
+      "riskFactors": {
+        "mDrawdown": null,
+        "mHv": 0.5,
+        "mWeekly": 1,
+        "groupAWithoutAccount": 0.5,
+        "headroomPortfolioPct": null,
+        "headroomClusterPct": null,
+        "headroomLiquidityPct": null,
+        "circuitBreaker": null,
+        "finalRiskPct": null,
+        "bindingConstraint": "ACCOUNT_INPUT_REQUIRED"
+      },
+      "change": {
+        "comparisonDate": "2026-12-04",
+        "from": "RANGE_MIDDLE",
+        "to": "RANGE_MIDDLE",
+        "changed": false,
+        "reason": "收盘位于下尾上界 338.434 与上尾下界 402.474 之间"
+      }
+    }
+  ],
+  "eventCalendar": {
+    "status": "VERIFIED",
+    "coveredSymbols": [
+      "SPY.US",
+      "QQQ.US",
+      "IWM.US",
+      "DIA.US",
+      "AAPL.US",
+      "MSFT.US",
+      "NVDA.US",
+      "AVGO.US",
+      "AMD.US",
+      "MU.US",
+      "GOOGL.US",
+      "META.US",
+      "AMZN.US",
+      "NFLX.US",
+      "TSLA.US",
+      "CRM.US",
+      "ORCL.US",
+      "JPM.US",
+      "BAC.US",
+      "GS.US",
+      "V.US",
+      "MA.US",
+      "LLY.US",
+      "UNH.US",
+      "WMT.US",
+      "COST.US",
+      "HD.US",
+      "XOM.US",
+      "CVX.US",
+      "SPXC.US"
+    ],
+    "errors": [],
+    "from": "2026-12-11",
+    "through": "2027-01-01"
+  },
+  "disclaimer": "研究影子运行，不是投资建议，不自动下单。状态与参数尚未完成样本外验证。",
+  "observationContext": {
+    "previousObservationDate": "2026-12-04",
+    "gapTradingSessions": 4,
+    "plannedNonRunSessions": 4,
+    "missingScheduledSessions": 0,
+    "countBasis": "available_calendar_dates_between_complete_observations"
+  },
+  "status": "COMPLETE",
+  "schedule": {
+    "version": "weekly-close-v1",
+    "effectiveFrom": "2026-11-10",
+    "frequency": "weekly",
+    "timezone": "America/New_York",
+    "sampleUnit": "signal_observation",
+    "forwardUnit": "trading_session"
+  }
+}
