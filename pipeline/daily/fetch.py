@@ -29,6 +29,13 @@ LAST_ENDPOINT = {}
 LAST_QUALITY = {}
 LAST_HISTORY = {}
 YAHOO_BASES = ("https://query1.finance.yahoo.com", "https://query2.finance.yahoo.com")
+# Incident-specific quarantine. Both continuous-series responses repeated the
+# previous session's volume on this date. Keep the raw values traceable; do not
+# replace them with volumes or settlements from a different contract feed.
+_YAHOO_FUTURES_VOLUME_HOLD = {
+    ("NQ=F", "2026-12-11"): 817846,
+    ("ES=F", "2026-12-11"): 2140161,
+}
 DAILY_HISTORY_START = "1900-01-01"
 CRYPTO_HISTORY_START = "2017-01-01"
 REFERENCE_ASSETS = frozenset(s.lower() for s in CRYPTO)
@@ -115,7 +122,7 @@ def fetch_binance(pair, interval="4h", bars=None, start=CRYPTO_HISTORY_START):
     raise RuntimeError("all Binance endpoints failed\n" + "\n".join(errors))
 
 
-def _parse_yahoo(d, now=None, quality=None, history=None):
+def _parse_yahoo(d, now=None, quality=None, history=None, symbol=None):
     """Use completed daily sessions only; Yahoo may append a live duplicate."""
     now = time.time() if now is None else now
     chart = d["chart"]
@@ -171,6 +178,14 @@ def _parse_yahoo(d, now=None, quality=None, history=None):
             return value if math.isfinite(value) and value >= 0 else None
         sessions[day] = [first_stamp, field("open", ratio), field("high", ratio),
                          lo * ratio, c * ratio, field("volume")]
+    for day, row in tuple(sessions.items()):
+        held = _YAHOO_FUTURES_VOLUME_HOLD.get((symbol, day.isoformat()))
+        # A genuinely revised positive volume releases only that symbol/date.
+        if held is not None and (row[5] is None or row[5] <= 0 or row[5] == held):
+            del sessions[day]
+            if quality is not None:
+                quality["quarantinedVolumeRows"] = quality.get("quarantinedVolumeRows", 0) + 1
+
     rows = [sessions[day] for day in sorted(sessions)]
     if not rows or any(rows[i][0] >= rows[i + 1][0] for i in range(len(rows) - 1)):
         raise ValueError("empty or non-monotonic completed Yahoo history")
@@ -202,7 +217,7 @@ def fetch_yahoo(symbol, rng=None, interval="1d", start=DAILY_HISTORY_START):
             granularity = result[0].get("meta", {}).get("dataGranularity") if result else None
             if granularity and granularity != interval:
                 raise ValueError(f"Requested {interval}, received {granularity}")
-            data = _parse_yahoo(raw, now=now, quality=quality, history=history)
+            data = _parse_yahoo(raw, now=now, quality=quality, history=history, symbol=symbol)
             history["requestedStart"] = start if rng is None else None
             history.update(ticker=symbol, sourceUrl=f"https://finance.yahoo.com/quote/{quote(symbol, safe='')}/history/",
                            ingestQuality=quality)

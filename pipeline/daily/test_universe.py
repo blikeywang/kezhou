@@ -107,6 +107,32 @@ class CompletedCandlesTests(unittest.TestCase):
         with self.assertRaises(ValueError):
             fetch._parse_yahoo(payload, stamp("2026-11-04T23:00:00"))
 
+    def test_quarantine_for_specific_futures_day_and_volume(self):
+        for symbol, held in (("NQ=F", 817846), ("ES=F", 2140161)):
+            for candidate, expected in ((held, 2), (None, 2), (0, 2), (held - 10, 3)):
+                with self.subTest(symbol=symbol, volume=candidate):
+                    payload = yahoo_payload()
+                    result = payload["chart"]["result"][0]
+                    result["meta"]["instrumentType"] = "FUTURE"
+                    result["meta"].pop("currentTradingPeriod", None)
+                    result["timestamp"] = [stamp("2026-12-10T15:00:00"),
+                                           stamp("2026-12-11T15:00:00"),
+                                           stamp("2026-12-14T15:00:00")]
+                    q = result["indicators"]["quote"][0]
+                    q.update(open=[100, 101, 102], high=[108, 109, 110],
+                             close=[103, 104, 105], low=[98, 99, 100],
+                             volume=[held, candidate, held])
+                    quality, history = {}, {}
+                    times, _, _ = fetch._parse_yahoo(
+                        payload, stamp("2026-12-15T15:00:00"), quality, history, symbol)
+                    self.assertEqual(len(times), expected)
+                    self.assertEqual(times[-1], result["timestamp"][-1])
+                    self.assertEqual(quality.get("quarantinedVolumeRows", 0), 3 - expected)
+                    self.assertEqual([row[0] for row in history["bars"]], times)
+                    other, _, _ = fetch._parse_yahoo(
+                        payload, stamp("2026-12-15T15:00:00"), symbol="YM=F")
+                    self.assertEqual(other, result["timestamp"])
+
     def test_binance_uses_close_time(self):
         rows = [[1000, "9", "12", "9", "10", "1", 1999],
                 [2000, "10", "12", "10", "11", "1", 2999]]
