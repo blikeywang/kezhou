@@ -19,7 +19,8 @@ const snapshot = JSON.parse(await readFile(new URL("./vendor/incomeos/data/resea
 const rawFullSnapshot = JSON.parse(await readFile(new URL("./vendor/incomeos/data/incomeos-full.json", import.meta.url), "utf8"));
 // Explicitly trusted synthetic execution fixture tests calculation logic, not the
 // freshness/executability of the mutable published research snapshot.
-const fullSnapshot = {...rawFullSnapshot, asOf:new Date().toISOString(), mode:"live", publicationMode:"verified_test_fixture", executionAllowed:true, dataQuality:{...rawFullSnapshot.dataQuality,publicationReady:true,publicationErrors:[]},
+const replayFixture = JSON.parse(await readFile(new URL("./fixtures/incomeos-engine-2026-11-13.json", import.meta.url), "utf8"));
+const fullSnapshot = {...replayFixture, asOf:new Date().toISOString(), mode:"live", publicationMode:"verified_test_fixture", executionAllowed:true, dataQuality:{...replayFixture.dataQuality,publicationReady:true,publicationErrors:[]},
  options:[{symbol:"SPY.US",ticker:"SPY",executionAllowed:true,put:{executionAllowed:true,action:"REVIEW_CASH",gates:[],cashRequired:73000}},{symbol:"JPM.US",ticker:"JPM",executionAllowed:true,put:{executionAllowed:true,action:"WAIT_VALUATION",gates:["底层估值闸门未通过"],cashRequired:30000}}]};
 const operationHistory = JSON.parse(await readFile(new URL("./vendor/incomeos/data/operation-history.json", import.meta.url), "utf8"));
 
@@ -181,4 +182,23 @@ test("Friday operation snapshots are date-addressable model records, not broker 
   assert.equal(latest.month, latest.actionDate.slice(0, 7));
   assert.ok(Math.abs(latest.allocation.reduce((sum, item) => sum + item.weight, 0) - 1) < 1e-9);
   assert.ok(latest.notes.some((note) => note.includes("不代表 IBKR 已实际成交")));
+});
+
+test("published research shape does not assert transient market outcomes", () => {
+  const live = rawFullSnapshot;
+  assert.equal(live.assets.length, live.universe.candidateCount);
+  assert.equal(new Set(live.assets.map(a => a.symbol)).size, live.assets.length);
+  assert.equal(live.assets.filter(a => a.selectedTop50).length, live.universe.top50Count);
+  if (live.publicationMode !== "research_partial") return;
+  assert.equal(live.executionAllowed, false);
+  assert.equal(live.dataQuality.publicationReady, false);
+  assert.equal(live.dataQuality.researchPublicationReady, true);
+  for (const a of live.executionAssets ?? []) assert.equal(a.executionAllowed, false);
+  for (const row of live.options ?? []) {
+    assert.equal(row.executionAllowed, false);
+    for (const side of [row.call, row.put].filter(Boolean)) {
+      assert.equal(side.executionAllowed, false);
+      assert.equal(side.action, "RESEARCH_ONLY");
+    }
+  }
 });

@@ -335,12 +335,22 @@ class PortalBuildTests(unittest.TestCase):
         self.assertEqual(full_snapshot["universe"]["candidateCount"], 71)
         self.assertEqual(full_snapshot["universe"]["top50Count"], 50)
         self.assertGreaterEqual(full_snapshot["universe"]["challengerCount"], 20)
-        self.assertGreaterEqual(full_snapshot["optionDataQuality"]["usable"], 15)
-        self.assertEqual(full_snapshot["executionAssets"][0]["ticker"], "SPYM")
-        self.assertEqual(full_snapshot["executionAssets"][0]["proxyFor"], "SPY")
-        jpm = next(asset for asset in full_snapshot["assets"] if asset["ticker"] == "JPM")
-        self.assertEqual(jpm["status"], "VALUATION_WAIT")
-        self.assertGreaterEqual(jpm["valuation"]["historicalPercentile"], 95)
+        self.assertIsInstance(full_snapshot["options"], list)
+        self.assertIsInstance(full_snapshot["optionDataQuality"]["errors"], list)
+        if full_snapshot.get("publicationMode") == "research_partial":
+            self.assertIs(full_snapshot["executionAllowed"], False)
+            self.assertIs(full_snapshot["dataQuality"]["publicationReady"], False)
+            self.assertIs(full_snapshot["dataQuality"]["researchPublicationReady"], True)
+            for row in full_snapshot["options"]:
+                self.assertIs(row["executionAllowed"], False)
+                for side in ("call", "put"):
+                    if row.get(side):
+                        self.assertIs(row[side]["executionAllowed"], False)
+                        self.assertEqual(row[side]["action"], "RESEARCH_ONLY")
+        else:
+            self.assertGreaterEqual(full_snapshot["optionDataQuality"]["usable"], 15)
+            self.assertTrue(any(asset.get("ticker") == "SPYM" and asset.get("proxyFor") == "SPY"
+                                for asset in full_snapshot["executionAssets"]))
 
         snapshot = json.loads((self.site / "incomeos" / "data" / "research-snapshot.json").read_text())
         self.assertEqual(snapshot["schema"], "traderhome_incomeos_growth_cycle_v1")

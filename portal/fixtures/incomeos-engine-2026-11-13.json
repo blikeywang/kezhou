@@ -1,0 +1,1064 @@
+{
+ "sourceDate": "2026-11-13",
+ "universe": {
+  "candidateCount": 71,
+  "originalCount": 50,
+  "challengerCount": 21,
+  "investableCount": 66,
+  "top50Count": 50,
+  "benchmarkCount": 5,
+  "methodology": "候选池每周统一计算长期复利、盈利与预期、质量、估值、风险、股息和流动性；覆盖式收益 ETF 仅作为基准，不占 Top 50 投资席位。"
+ },
+ "portfolio": {
+  "weights": [
+   {
+    "symbol": "SPY.US",
+    "weight": 0.32,
+    "role": "宽基核心",
+    "ticker": "SPY",
+    "name": "SPDR S&P 500 ETF",
+    "score": 81,
+    "sector": "Broad Market"
+   },
+   {
+    "symbol": "SCHD.US",
+    "weight": 0.13,
+    "role": "股息质量",
+    "ticker": "SCHD",
+    "name": "Schwab US Dividend Equity ETF",
+    "score": 82,
+    "sector": "Dividend ETF"
+   },
+   {
+    "symbol": "QQQ.US",
+    "weight": 0.08,
+    "role": "成长宽基",
+    "ticker": "QQQ",
+    "name": "Invesco QQQ",
+    "score": 79,
+    "sector": "Technology"
+   },
+   {
+    "symbol": "SGOV.US",
+    "weight": 0.12,
+    "role": "现金/期权准备",
+    "ticker": "SGOV",
+    "name": "iShares 0-3 Month Treasury Bond ETF",
+    "score": 80,
+    "sector": "Cash / T-Bill"
+   },
+   {
+    "symbol": "MA.US",
+    "weight": 0.07,
+    "role": "Financials 复利卫星",
+    "ticker": "MA",
+    "name": "Mastercard",
+    "score": 83,
+    "sector": "Financials"
+   },
+   {
+    "symbol": "LLY.US",
+    "weight": 0.07,
+    "role": "Healthcare 复利卫星",
+    "ticker": "LLY",
+    "name": "Eli Lilly",
+    "score": 88,
+    "sector": "Healthcare"
+   },
+   {
+    "symbol": "ADP.US",
+    "weight": 0.07,
+    "role": "Industrials 复利卫星",
+    "ticker": "ADP",
+    "name": "Automatic Data Processing",
+    "score": 83,
+    "sector": "Industrials"
+   },
+   {
+    "symbol": "MSFT.US",
+    "weight": 0.07,
+    "role": "Technology 复利卫星",
+    "ticker": "MSFT",
+    "name": "Microsoft",
+    "score": 87,
+    "sector": "Technology"
+   },
+   {
+    "symbol": "GOOGL.US",
+    "weight": 0.07,
+    "role": "Communication 复利卫星",
+    "ticker": "GOOGL",
+    "name": "Alphabet",
+    "score": 87,
+    "sector": "Communication"
+   }
+  ]
+ },
+ "assets": [
+  {
+   "symbol": "LLY.US",
+   "ticker": "LLY",
+   "kind": "Stock",
+   "selectedTop50": true,
+   "status": "COMPOUNDER",
+   "price": 1443.5,
+   "scores": {
+    "total": 88
+   },
+   "valuation": {
+    "historicalPercentile": 33.3
+   }
+  },
+  {
+   "symbol": "MSFT.US",
+   "ticker": "MSFT",
+   "kind": "Stock",
+   "selectedTop50": true,
+   "status": "COMPOUNDER",
+   "price": 523.88,
+   "scores": {
+    "total": 87
+   },
+   "valuation": {
+    "historicalPercentile": 23.3
+   }
+  },
+  {
+   "symbol": "GOOGL.US",
+   "ticker": "GOOGL",
+   "kind": "Stock",
+   "selectedTop50": true,
+   "status": "COMPOUNDER",
+   "price": 295.77,
+   "scores": {
+    "total": 87
+   },
+   "valuation": {
+    "historicalPercentile": 1.7
+   }
+  },
+  {
+   "symbol": "AVGO.US",
+   "ticker": "AVGO",
+   "kind": "Stock",
+   "selectedTop50": true,
+   "status": "COMPOUNDER",
+   "price": 347.01,
+   "scores": {
+    "total": 85
+   },
+   "valuation": {
+    "historicalPercentile": 48.3
+   }
+  },
+  {
+   "symbol": "COST.US",
+   "ticker": "COST",
+   "kind": "Stock",
+   "selectedTop50": true,
+   "status": "VALUATION_WAIT",
+   "price": 1106.21,
+   "scores": {
+    "total": 83
+   },
+   "valuation": {
+    "historicalPercentile": 80
+   }
+  },
+  {
+   "symbol": "MA.US",
+   "ticker": "MA",
+   "kind": "Stock",
+   "selectedTop50": true,
+   "status": "COMPOUNDER",
+   "price": 661.19,
+   "scores": {
+    "total": 83
+   },
+   "valuation": {
+    "historicalPercentile": 26.7
+   }
+  },
+  {
+   "symbol": "ADP.US",
+   "ticker": "ADP",
+   "kind": "Stock",
+   "selectedTop50": true,
+   "status": "COMPOUNDER",
+   "price": 309.93,
+   "scores": {
+    "total": 83
+   },
+   "valuation": {
+    "historicalPercentile": 30
+   }
+  },
+  {
+   "symbol": "SCHD.US",
+   "ticker": "SCHD",
+   "kind": "ETF",
+   "selectedTop50": true,
+   "status": "COMPOUNDER",
+   "price": 36.12,
+   "scores": {
+    "total": 82
+   },
+   "valuation": {}
+  },
+  {
+   "symbol": "PGR.US",
+   "ticker": "PGR",
+   "kind": "Stock",
+   "selectedTop50": true,
+   "status": "COMPOUNDER",
+   "price": 235.78,
+   "scores": {
+    "total": 82
+   },
+   "valuation": {
+    "historicalPercentile": 18.3
+   }
+  },
+  {
+   "symbol": "SPY.US",
+   "ticker": "SPY",
+   "kind": "ETF",
+   "selectedTop50": true,
+   "status": "COMPOUNDER",
+   "price": 754.37,
+   "scores": {
+    "total": 81
+   },
+   "valuation": {}
+  },
+  {
+   "symbol": "NVDA.US",
+   "ticker": "NVDA",
+   "kind": "Stock",
+   "selectedTop50": true,
+   "status": "COMPOUNDER",
+   "price": 162.85,
+   "scores": {
+    "total": 81
+   },
+   "valuation": {
+    "historicalPercentile": 0
+   }
+  },
+  {
+   "symbol": "SGOV.US",
+   "ticker": "SGOV",
+   "kind": "ETF",
+   "selectedTop50": true,
+   "status": "COMPOUNDER",
+   "price": 100.56,
+   "scores": {
+    "total": 80
+   },
+   "valuation": {}
+  },
+  {
+   "symbol": "NEE.US",
+   "ticker": "NEE",
+   "kind": "Stock",
+   "selectedTop50": true,
+   "status": "COMPOUNDER",
+   "price": 85.12,
+   "scores": {
+    "total": 80
+   },
+   "valuation": {
+    "historicalPercentile": 3.3
+   }
+  },
+  {
+   "symbol": "AAPL.US",
+   "ticker": "AAPL",
+   "kind": "Stock",
+   "selectedTop50": true,
+   "status": "VALUATION_WAIT",
+   "price": 356.27,
+   "scores": {
+    "total": 80
+   },
+   "valuation": {
+    "historicalPercentile": 98.3
+   }
+  },
+  {
+   "symbol": "AMZN.US",
+   "ticker": "AMZN",
+   "kind": "Stock",
+   "selectedTop50": true,
+   "status": "COMPOUNDER",
+   "price": 266.66,
+   "scores": {
+    "total": 80
+   },
+   "valuation": {
+    "historicalPercentile": 5.3
+   }
+  },
+  {
+   "symbol": "MU.US",
+   "ticker": "MU",
+   "kind": "Stock",
+   "selectedTop50": true,
+   "status": "COMPOUNDER",
+   "price": 778.31,
+   "scores": {
+    "total": 80
+   },
+   "valuation": {
+    "historicalPercentile": 25
+   }
+  },
+  {
+   "symbol": "AMGN.US",
+   "ticker": "AMGN",
+   "kind": "Stock",
+   "selectedTop50": true,
+   "status": "COMPOUNDER",
+   "price": 465.67,
+   "scores": {
+    "total": 80
+   },
+   "valuation": {
+    "historicalPercentile": 75
+   }
+  },
+  {
+   "symbol": "TXN.US",
+   "ticker": "TXN",
+   "kind": "Stock",
+   "selectedTop50": true,
+   "status": "VALUATION_WAIT",
+   "price": 303.6,
+   "scores": {
+    "total": 80
+   },
+   "valuation": {
+    "historicalPercentile": 90
+   }
+  },
+  {
+   "symbol": "QQQ.US",
+   "ticker": "QQQ",
+   "kind": "ETF",
+   "selectedTop50": true,
+   "status": "COMPOUNDER",
+   "price": 679.89,
+   "scores": {
+    "total": 79
+   },
+   "valuation": {}
+  },
+  {
+   "symbol": "VYM.US",
+   "ticker": "VYM",
+   "kind": "ETF",
+   "selectedTop50": true,
+   "status": "COMPOUNDER",
+   "price": 164.92,
+   "scores": {
+    "total": 79
+   },
+   "valuation": {}
+  },
+  {
+   "symbol": "GS.US",
+   "ticker": "GS",
+   "kind": "Stock",
+   "selectedTop50": true,
+   "status": "VALUATION_WAIT",
+   "price": 916.56,
+   "scores": {
+    "total": 79
+   },
+   "valuation": {
+    "historicalPercentile": 90
+   }
+  },
+  {
+   "symbol": "DIA.US",
+   "ticker": "DIA",
+   "kind": "ETF",
+   "selectedTop50": true,
+   "status": "COMPOUNDER",
+   "price": 523.15,
+   "scores": {
+    "total": 78
+   },
+   "valuation": {}
+  },
+  {
+   "symbol": "JPM.US",
+   "ticker": "JPM",
+   "kind": "Stock",
+   "selectedTop50": true,
+   "status": "VALUATION_WAIT",
+   "price": 346.19,
+   "scores": {
+    "total": 78
+   },
+   "valuation": {
+    "historicalPercentile": 95
+   }
+  },
+  {
+   "symbol": "CAT.US",
+   "ticker": "CAT",
+   "kind": "Stock",
+   "selectedTop50": true,
+   "status": "COMPOUNDER",
+   "price": 600.2,
+   "scores": {
+    "total": 78
+   },
+   "valuation": {
+    "historicalPercentile": 76.7
+   }
+  },
+  {
+   "symbol": "VIG.US",
+   "ticker": "VIG",
+   "kind": "ETF",
+   "selectedTop50": true,
+   "status": "COMPOUNDER",
+   "price": 251.82,
+   "scores": {
+    "total": 77
+   },
+   "valuation": {}
+  },
+  {
+   "symbol": "DGRO.US",
+   "ticker": "DGRO",
+   "kind": "ETF",
+   "selectedTop50": true,
+   "status": "COMPOUNDER",
+   "price": 82.05,
+   "scores": {
+    "total": 77
+   },
+   "valuation": {}
+  },
+  {
+   "symbol": "QCOM.US",
+   "ticker": "QCOM",
+   "kind": "Stock",
+   "selectedTop50": true,
+   "status": "COMPOUNDER",
+   "price": 172.47,
+   "scores": {
+    "total": 77
+   },
+   "valuation": {
+    "historicalPercentile": 21.7
+   }
+  },
+  {
+   "symbol": "KO.US",
+   "ticker": "KO",
+   "kind": "Stock",
+   "selectedTop50": true,
+   "status": "VALUATION_WAIT",
+   "price": 99.25,
+   "scores": {
+    "total": 75
+   },
+   "valuation": {
+    "historicalPercentile": 96.7
+   }
+  },
+  {
+   "symbol": "CVX.US",
+   "ticker": "CVX",
+   "kind": "Stock",
+   "selectedTop50": true,
+   "status": "COMPOUNDER",
+   "price": 219.89,
+   "scores": {
+    "total": 75
+   },
+   "valuation": {
+    "historicalPercentile": 61.7
+   }
+  },
+  {
+   "symbol": "MS.US",
+   "ticker": "MS",
+   "kind": "Stock",
+   "selectedTop50": true,
+   "status": "VALUATION_WAIT",
+   "price": 190.65,
+   "scores": {
+    "total": 75
+   },
+   "valuation": {
+    "historicalPercentile": 88.3
+   }
+  },
+  {
+   "symbol": "ORCL.US",
+   "ticker": "ORCL",
+   "kind": "Stock",
+   "selectedTop50": true,
+   "status": "COMPOUNDER",
+   "price": 125.35,
+   "scores": {
+    "total": 74
+   },
+   "valuation": {
+    "historicalPercentile": 0
+   }
+  },
+  {
+   "symbol": "BRK.B.US",
+   "ticker": "BRK.B",
+   "kind": "Stock",
+   "selectedTop50": true,
+   "status": "VALUATION_WAIT",
+   "price": 592.94,
+   "scores": {
+    "total": 74
+   },
+   "valuation": {
+    "historicalPercentile": 93.3
+   }
+  },
+  {
+   "symbol": "V.US",
+   "ticker": "V",
+   "kind": "Stock",
+   "selectedTop50": true,
+   "status": "VALUATION_WAIT",
+   "price": 425.76,
+   "scores": {
+    "total": 74
+   },
+   "valuation": {
+    "historicalPercentile": 93.3
+   }
+  },
+  {
+   "symbol": "CME.US",
+   "ticker": "CME",
+   "kind": "Stock",
+   "selectedTop50": true,
+   "status": "COMPOUNDER",
+   "price": 317.97,
+   "scores": {
+    "total": 74
+   },
+   "valuation": {
+    "historicalPercentile": 68.3
+   }
+  },
+  {
+   "symbol": "IWM.US",
+   "ticker": "IWM",
+   "kind": "ETF",
+   "selectedTop50": true,
+   "status": "COMPOUNDER",
+   "price": 277.54,
+   "scores": {
+    "total": 72
+   },
+   "valuation": {}
+  },
+  {
+   "symbol": "WMT.US",
+   "ticker": "WMT",
+   "kind": "Stock",
+   "selectedTop50": true,
+   "status": "VALUATION_WAIT",
+   "price": 128.09,
+   "scores": {
+    "total": 72
+   },
+   "valuation": {
+    "historicalPercentile": 91.7
+   }
+  },
+  {
+   "symbol": "PG.US",
+   "ticker": "PG",
+   "kind": "Stock",
+   "selectedTop50": true,
+   "status": "QUALIFIED",
+   "price": 169.8,
+   "scores": {
+    "total": 71
+   },
+   "valuation": {
+    "historicalPercentile": 56.7
+   }
+  },
+  {
+   "symbol": "PEP.US",
+   "ticker": "PEP",
+   "kind": "Stock",
+   "selectedTop50": true,
+   "status": "QUALIFIED",
+   "price": 145.44,
+   "scores": {
+    "total": 70
+   },
+   "valuation": {
+    "historicalPercentile": 3.3
+   }
+  },
+  {
+   "symbol": "AMD.US",
+   "ticker": "AMD",
+   "kind": "Stock",
+   "selectedTop50": true,
+   "status": "QUALIFIED",
+   "price": 534.06,
+   "scores": {
+    "total": 70
+   },
+   "valuation": {
+    "historicalPercentile": 50.9
+   }
+  },
+  {
+   "symbol": "ABBV.US",
+   "ticker": "ABBV",
+   "kind": "Stock",
+   "selectedTop50": true,
+   "status": "QUALIFIED",
+   "price": 295.03,
+   "scores": {
+    "total": 69
+   },
+   "valuation": {
+    "historicalPercentile": 48.3
+   }
+  },
+  {
+   "symbol": "XOM.US",
+   "ticker": "XOM",
+   "kind": "Stock",
+   "selectedTop50": true,
+   "status": "VALUATION_WAIT",
+   "price": 170.59,
+   "scores": {
+    "total": 69
+   },
+   "valuation": {
+    "historicalPercentile": 83.1
+   }
+  },
+  {
+   "symbol": "BLK.US",
+   "ticker": "BLK",
+   "kind": "Stock",
+   "selectedTop50": true,
+   "status": "VALUATION_WAIT",
+   "price": 1222.91,
+   "scores": {
+    "total": 69
+   },
+   "valuation": {
+    "historicalPercentile": 91.7
+   }
+  },
+  {
+   "symbol": "CRM.US",
+   "ticker": "CRM",
+   "kind": "Stock",
+   "selectedTop50": true,
+   "status": "CYCLE_WATCH",
+   "price": 217.84,
+   "scores": {
+    "total": 68
+   },
+   "valuation": {
+    "historicalPercentile": 1.7
+   }
+  },
+  {
+   "symbol": "ETN.US",
+   "ticker": "ETN",
+   "kind": "Stock",
+   "selectedTop50": true,
+   "status": "QUALIFIED",
+   "price": 352.97,
+   "scores": {
+    "total": 68
+   },
+   "valuation": {
+    "historicalPercentile": 68.3
+   }
+  },
+  {
+   "symbol": "LIN.US",
+   "ticker": "LIN",
+   "kind": "Stock",
+   "selectedTop50": true,
+   "status": "QUALIFIED",
+   "price": 526.06,
+   "scores": {
+    "total": 67
+   },
+   "valuation": {
+    "historicalPercentile": 58.3
+   }
+  },
+  {
+   "symbol": "META.US",
+   "ticker": "META",
+   "kind": "Stock",
+   "selectedTop50": true,
+   "status": "CYCLE_WATCH",
+   "price": 641.69,
+   "scores": {
+    "total": 66
+   },
+   "valuation": {
+    "historicalPercentile": 25
+   }
+  },
+  {
+   "symbol": "COP.US",
+   "ticker": "COP",
+   "kind": "Stock",
+   "selectedTop50": true,
+   "status": "VALUATION_WAIT",
+   "price": 142.28,
+   "scores": {
+    "total": 66
+   },
+   "valuation": {
+    "historicalPercentile": 80
+   }
+  },
+  {
+   "symbol": "BAC.US",
+   "ticker": "BAC",
+   "kind": "Stock",
+   "selectedTop50": true,
+   "status": "QUALIFIED",
+   "price": 51.02,
+   "scores": {
+    "total": 65
+   },
+   "valuation": {
+    "historicalPercentile": 70
+   }
+  },
+  {
+   "symbol": "UNH.US",
+   "ticker": "UNH",
+   "kind": "Stock",
+   "selectedTop50": true,
+   "status": "QUALIFIED",
+   "price": 407.46,
+   "scores": {
+    "total": 64
+   },
+   "valuation": {
+    "historicalPercentile": 41.7
+   }
+  },
+  {
+   "symbol": "HD.US",
+   "ticker": "HD",
+   "kind": "Stock",
+   "selectedTop50": true,
+   "status": "QUALIFIED",
+   "price": 348.69,
+   "scores": {
+    "total": 63
+   },
+   "valuation": {
+    "historicalPercentile": 66.7
+   }
+  },
+  {
+   "symbol": "JNJ.US",
+   "ticker": "JNJ",
+   "kind": "Stock",
+   "selectedTop50": false,
+   "status": "VALUATION_WAIT",
+   "price": 285.75,
+   "scores": {
+    "total": 60
+   },
+   "valuation": {
+    "historicalPercentile": 100
+   }
+  },
+  {
+   "symbol": "VZ.US",
+   "ticker": "VZ",
+   "kind": "Stock",
+   "selectedTop50": false,
+   "status": "CYCLE_WATCH",
+   "price": 46.36,
+   "scores": {
+    "total": 60
+   },
+   "valuation": {
+    "historicalPercentile": 70
+   }
+  },
+  {
+   "symbol": "WFC.US",
+   "ticker": "WFC",
+   "kind": "Stock",
+   "selectedTop50": false,
+   "status": "VALUATION_WAIT",
+   "price": 86.05,
+   "scores": {
+    "total": 60
+   },
+   "valuation": {
+    "historicalPercentile": 95
+   }
+  },
+  {
+   "symbol": "MO.US",
+   "ticker": "MO",
+   "kind": "Stock",
+   "selectedTop50": false,
+   "status": "WATCH",
+   "price": 78.64,
+   "scores": {
+    "total": 58
+   },
+   "valuation": {
+    "historicalPercentile": 78.3
+   }
+  },
+  {
+   "symbol": "MCD.US",
+   "ticker": "MCD",
+   "kind": "Stock",
+   "selectedTop50": false,
+   "status": "WATCH",
+   "price": 271.97,
+   "scores": {
+    "total": 57
+   },
+   "valuation": {
+    "historicalPercentile": 6.7
+   }
+  },
+  {
+   "symbol": "T.US",
+   "ticker": "T",
+   "kind": "Stock",
+   "selectedTop50": false,
+   "status": "CYCLE_WATCH",
+   "price": 22.18,
+   "scores": {
+    "total": 55
+   },
+   "valuation": {
+    "historicalPercentile": 70.8
+   }
+  },
+  {
+   "symbol": "PM.US",
+   "ticker": "PM",
+   "kind": "Stock",
+   "selectedTop50": false,
+   "status": "VALUATION_WAIT",
+   "price": 198.96,
+   "scores": {
+    "total": 55
+   },
+   "valuation": {
+    "historicalPercentile": 83.3
+   }
+  },
+  {
+   "symbol": "O.US",
+   "ticker": "O",
+   "kind": "Stock",
+   "selectedTop50": false,
+   "status": "WATCH",
+   "price": 58.82,
+   "scores": {
+    "total": 54
+   },
+   "valuation": {
+    "historicalPercentile": 5
+   }
+  },
+  {
+   "symbol": "TLT.US",
+   "ticker": "TLT",
+   "kind": "ETF",
+   "selectedTop50": false,
+   "status": "CYCLE_WATCH",
+   "price": 79.38,
+   "scores": {
+    "total": 53
+   },
+   "valuation": {}
+  },
+  {
+   "symbol": "ACN.US",
+   "ticker": "ACN",
+   "kind": "Stock",
+   "selectedTop50": false,
+   "status": "WATCH",
+   "price": 250.49,
+   "scores": {
+    "total": 53
+   },
+   "valuation": {
+    "historicalPercentile": 11.7
+   }
+  },
+  {
+   "symbol": "LOW.US",
+   "ticker": "LOW",
+   "kind": "Stock",
+   "selectedTop50": false,
+   "status": "WATCH",
+   "price": 227.73,
+   "scores": {
+    "total": 48
+   },
+   "valuation": {
+    "historicalPercentile": 58.3
+   }
+  },
+  {
+   "symbol": "NFLX.US",
+   "ticker": "NFLX",
+   "kind": "Stock",
+   "selectedTop50": false,
+   "status": "WATCH",
+   "price": 62.15,
+   "scores": {
+    "total": 48
+   },
+   "valuation": {
+    "historicalPercentile": 6.7
+   }
+  },
+  {
+   "symbol": "MRK.US",
+   "ticker": "MRK",
+   "kind": "Stock",
+   "selectedTop50": false,
+   "status": "VALUATION_WAIT",
+   "price": 147.76,
+   "scores": {
+    "total": 47
+   },
+   "valuation": {
+    "historicalPercentile": 91.7
+   }
+  },
+  {
+   "symbol": "PFE.US",
+   "ticker": "PFE",
+   "kind": "Stock",
+   "selectedTop50": false,
+   "status": "VALUATION_WAIT",
+   "price": 28.89,
+   "scores": {
+    "total": 44
+   },
+   "valuation": {
+    "historicalPercentile": 90.9
+   }
+  },
+  {
+   "symbol": "TSLA.US",
+   "ticker": "TSLA",
+   "kind": "Stock",
+   "selectedTop50": false,
+   "status": "VALUATION_WAIT",
+   "price": 390.22,
+   "scores": {
+    "total": 40
+   },
+   "valuation": {
+    "historicalPercentile": 98.3
+   }
+  },
+  {
+   "symbol": "COIN.US",
+   "ticker": "COIN",
+   "kind": "Stock",
+   "selectedTop50": false,
+   "status": "CYCLE_WATCH",
+   "price": 127.645,
+   "scores": {
+    "total": 20
+   },
+   "valuation": {}
+  },
+  {
+   "symbol": "JEPI.US",
+   "ticker": "JEPI",
+   "kind": "Benchmark",
+   "selectedTop50": false,
+   "status": "BENCHMARK",
+   "price": 57.96,
+   "scores": {
+    "total": 81
+   },
+   "valuation": {}
+  },
+  {
+   "symbol": "JEPQ.US",
+   "ticker": "JEPQ",
+   "kind": "Benchmark",
+   "selectedTop50": false,
+   "status": "BENCHMARK",
+   "price": 56.19,
+   "scores": {
+    "total": 75
+   },
+   "valuation": {}
+  },
+  {
+   "symbol": "QQQI.US",
+   "ticker": "QQQI",
+   "kind": "Benchmark",
+   "selectedTop50": false,
+   "status": "BENCHMARK",
+   "price": 51.13,
+   "scores": {
+    "total": 83
+   },
+   "valuation": {}
+  },
+  {
+   "symbol": "SPYI.US",
+   "ticker": "SPYI",
+   "kind": "Benchmark",
+   "selectedTop50": false,
+   "status": "BENCHMARK",
+   "price": 52.48,
+   "scores": {
+    "total": 79
+   },
+   "valuation": {}
+  },
+  {
+   "symbol": "DIVO.US",
+   "ticker": "DIVO",
+   "kind": "Benchmark",
+   "selectedTop50": false,
+   "status": "BENCHMARK",
+   "price": 47.42,
+   "scores": {
+    "total": 83
+   },
+   "valuation": {}
+  }
+ ],
+ "dataQuality": {
+  "publicationReady": false
+ }
+}
