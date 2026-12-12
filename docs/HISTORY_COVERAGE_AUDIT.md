@@ -1,6 +1,6 @@
 # Historical Data Coverage Audit
 
-Generated: 2026-12-12T22:12:22Z
+Generated: 2026-12-12T22:38:09Z
 
 Fresh data is not proof of complete lifetime history. No series is certified as fully verified.
 Network genesis is not a market-price start. Provider firstTradeDate is not independent IPO evidence.
