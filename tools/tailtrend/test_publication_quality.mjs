@@ -72,3 +72,16 @@ test('ordinary same-day refresh cannot replace a revision with the old official 
  assert.doesNotThrow(()=>assertNoRevisionDowngrade(latest,'2026-11-10'));
  assert.doesNotThrow(()=>assertNoRevisionDowngrade({dataAsOf:'2026-11-09'},'2026-11-09'));
 });
+
+const from='2026-12-11';
+const prior={counter_id:'ST/US/COST',date:'2026.12.10 (美东)',ext:{local_date:'2026-12-10'}};
+const current={counter_id:'ST/US/COST',date:'2026.12.11 (美东)',ext:{local_date:'2026-12-11'}};
+const response=(events,groupDate=from)=>({date:from,list:[{date:groupDate,infos:events}],next_date:''});
+test('calendar ignores only a validated previous local date grouped under query start',()=>{
+ assert.deepEqual(validatedCalendarEvents(response([prior,current]),['COST.US'],{from}).map(x=>x.date),[from]);
+ assert.throws(()=>validatedCalendarEvents(response([prior],'2026-12-12'),['COST.US'],{from}));
+ assert.throws(()=>validatedCalendarEvents(response([{...prior,date:'2026.12.09 (美东)'}]),['COST.US'],{from}));
+ assert.throws(()=>validatedCalendarEvents(response([{...prior,counter_id:'ST/US/OTHER'}]),['COST.US'],{from}));
+ assert.throws(()=>validatedCalendarEvents(response([prior,current]),['COST.US'],{from,limit:2}),/truncated/);
+ assert.throws(()=>validatedCalendarEvents({...response([prior]),total:2},['COST.US'],{from}),/truncated/);
+});
