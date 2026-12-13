@@ -1,0 +1,61 @@
+{
+ "schema": "traderhome_daily_report_v1",
+ "date": "2026-12-12",
+ "archival": {
+  "stage": "evening",
+  "marketDataDatesPreserved": true,
+  "generatedAt": "2026-12-12T11:37:54.000Z",
+  "executionAllowed": false
+ },
+ "evening": {
+  "date": "2026-12-12",
+  "collected": "2026-12-12 19:31",
+  "offline": false,
+  "classes": [
+   {
+    "name": "A股",
+    "date": "2026-12-11",
+    "temp": "平",
+    "phase": null,
+    "change": "不变"
+   },
+   {
+    "name": "ETF基金",
+    "date": "2026-12-11",
+    "temp": "平",
+    "phase": null,
+    "change": "不变"
+   },
+   {
+    "name": "美国ETF",
+    "date": "2026-12-11",
+    "temp": "平",
+    "phase": null,
+    "change": "凉 → 平"
+   },
+   {
+    "name": "美股",
+    "date": "2026-12-11",
+    "temp": "凉",
+    "phase": null,
+    "change": "不变"
+   },
+   {
+    "name": "商品期货",
+    "date": "2026-12-11",
+    "temp": "凉",
+    "phase": null,
+    "change": "不变"
+   },
+   {
+    "name": "加密币",
+    "date": "2026-12-11",
+    "temp": "凉",
+    "phase": null,
+    "change": "不变"
+   }
+  ],
+  "warmToHot": [],
+  "s1": []
+ }
+}

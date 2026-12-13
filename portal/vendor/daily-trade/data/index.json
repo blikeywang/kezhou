@@ -1,9 +1,19 @@
 {
  "schema": "traderhome_daily_index_v1",
- "exportedAt": "2026-12-12T02:54:22.771Z",
- "sourceStamp": "2026-12-11:842ea9d42f34d809",
- "latest": "2026-12-11",
+ "exportedAt": "2026-12-13T00:09:09.449Z",
+ "sourceStamp": "2026-12-12:17abf7bd24b83564",
+ "latest": "2026-12-12",
  "days": [
+  {
+   "date": "2026-12-12",
+   "stance": null,
+   "riskCap": null,
+   "headline": "历史晚间快照（非实时、不可执行）；六类行情数据日：12 月 11 日。",
+   "counts": null,
+   "freshness": null,
+   "hasMorning": false,
+   "hasEvening": true
+  },
   {
    "date": "2026-12-11",
    "stance": "历史快照",
