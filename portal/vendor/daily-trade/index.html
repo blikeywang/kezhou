@@ -56,6 +56,9 @@
     .dt-kpi dt { color: var(--th-muted); font-size: var(--th-fs-xs); }
     .dt-kpi dd { margin: 4px 0 0; color: var(--th-text); font-size: var(--th-fs-2xl); font-weight: 700; line-height: 1.15; }
     .dt-kpi small { display: block; margin-top: 4px; color: var(--th-muted); font-size: var(--th-fs-xs); line-height: 1.4; }
+    .dt-kpi-temp { position: relative; overflow: hidden; padding-left: 18px; }
+    .dt-kpi-temp::before { content: ""; position: absolute; inset: 0 auto 0 0; width: 4px; background: var(--c, var(--th-line-strong)); }
+    .dt-kpi-temp small.dt-changed { color: var(--th-text); font-weight: 600; }
     .dt-meter { position: relative; height: 6px; margin-top: 8px; border-radius: 3px; background: var(--th-surface-3); }
     .dt-meter i { position: absolute; inset: 0 auto 0 0; border-radius: 3px; background: var(--viz-s1); }
 
@@ -571,6 +574,13 @@
         return '<tr><td class="sym">' + esc(r.symbol) + "</td><td>" + esc(r.market) + '</td><td style="white-space:nowrap">' + score(r.score) + esc(r.agreement) + '</td><td class="note">' + esc(r.evidence) + "</td>" + (withEntry ? '<td class="note">' + esc(r.entry || "—") + "</td>" : "") + "</tr>";
       });
     }
+    function renderEveningKpis(e) {
+      // A day with only the evening report: show its six classes instead of empty morning counters.
+      $("dtKpis").innerHTML = e.classes.map(function (c) {
+        var changed = c.change && c.change !== "不变";
+        return '<div class="dt-kpi dt-kpi-temp" style="--c:' + tempColor(c.temp) + '"><dt>' + esc(c.name) + "</dt><dd>" + esc(c.temp || "—") + "</dd><small" + (changed ? ' class="dt-changed"' : "") + ">" + (changed ? "较前次 " + esc(c.change) : "较前次不变") + " · 数据日 " + esc(String(c.date || "—").slice(5)) + "</small></div>";
+      }).join("");
+    }
     function renderKpis(entry, m) {
       var c = (entry && entry.counts) || {}, f = (entry && entry.freshness) || {};
       var cap = m && m.riskCap != null ? m.riskCap : null;
@@ -588,12 +598,16 @@
     function renderDay() {
       var day = state.day || {}, m = day.morning, e = day.evening;
       var entry = state.index.filter(function (d) { return d.date === state.date; })[0];
-      $("dtStanceKicker").textContent = state.date + " · 早报立场";
-      $("dtStance").textContent = m && m.stance ? m.stance.label : (m ? "未标注立场" : "这一天没有早报");
-      $("dtSummary").textContent = m && m.stance ? m.stance.summary || "" : "";
-      var hl = $("dtHeadline"); hl.hidden = !(m && m.headline); hl.textContent = m && m.headline ? "一句话结论：" + m.headline : "";
+      var eveningOnly = !m && e && e.classes && e.classes.length;
+      $("dtStanceKicker").textContent = state.date + (eveningOnly ? " · 晚报复核" : " · 早报立场");
+      $("dtStance").textContent = m && m.stance ? m.stance.label : (m ? "未标注立场" : eveningOnly ? "这一天只有晚报" : "这一天没有早报");
+      $("dtSummary").textContent = m && m.stance ? m.stance.summary || "" : eveningOnly ? "早报没有生成，所以没有立场和候选。右边是晚报对六个大类的冷热复核，颜色越红越热、越蓝越冷。" : "";
+      var hl = $("dtHeadline"), hlText = m && m.headline ? "一句话结论：" + m.headline : eveningOnly && entry && entry.headline ? entry.headline : "";
+      hl.hidden = !hlText; hl.textContent = hlText;
       $("dtHas").textContent = (m ? "早报 ✓" : "早报 —") + "　" + (e ? "晚报 ✓" : "晚报 —");
-      renderKpis(entry, m);
+      $("dtStance").closest(".dt-hero").classList.toggle("dt-hero-evening", !!eveningOnly);
+      $("dtDetailTitle").closest("section").hidden = !m;
+      if (eveningOnly) renderEveningKpis(e); else renderKpis(entry, m);
       drawAge(m); drawSurf(m);
       var risk = m && m.risk || {};
       $("dtRiskConclusion").textContent = risk.conclusion || "这一天还没有风险三问。";

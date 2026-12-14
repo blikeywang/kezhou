@@ -405,3 +405,12 @@ html[data-th-stage="home"] .th-sys footer small { text-wrap: balance; }
 html[data-th-stage="tailtrend"] .tt-hero__status[data-expired][data-waiting] .tt-live-dot { color: var(--th-warn); }
 html[data-th-stage="tailtrend"] .tt-hero__status[data-expired][data-waiting] .tt-live-dot::before { background: var(--th-warn) !important; }
 html[data-th-stage="tailtrend"] #ttStaleBanner.th-notice { margin: 0 0 20px; }
+
+/* IncomeOS: Chinese labels read badly in a monospace face; keep mono for figures and tickers only. */
+html[data-th-stage="incomeos"] :is(.io-tabs button, .io-filter-group button, .io-toolbar-group button, .io-table th, .io-eyebrow, .io-label, .io-subhead span, .io-panel-head span, .io-do-grid span, .io-risk-card > span, .io-data-grid span, .io-guardrail-grid span, .io-engine-grid span, .io-module-map span, .io-roadmap span, .io-status b, .io-meta b, .io-history-index a, .io-week-links a, .io-rule-grid strong) {
+  font-family: var(--th-font);
+  letter-spacing: .02em;
+}
+html[data-th-stage="incomeos"] .io-tabs button,
+html[data-th-stage="incomeos"] .io-filter-group button { font-size: var(--th-fs-sm); font-weight: 600; }
+html[data-th-stage="incomeos"] .io-eyebrow { letter-spacing: .08em; }
