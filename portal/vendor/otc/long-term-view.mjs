@@ -46,10 +46,11 @@ export function mountLongTerm(selectAsset){
     note.append(byAuthor,tag('small','这是作者对该标的的判定，不是系统独立确认的触发事件。'));
    }
    if(report?.authorConditionStatus==='reported_unspecified'&&report.authorDualConditionStatus==='unspecified'){
-    const byAuthor=tag('small');byAuthor.append(tag('strong',e.date+' 原页：「已触达条件」，未说明是哪一项。'));note.append(byAuthor);
+    const byAuthor=tag('small');const words=typeof report.sourceText==='string'?report.sourceText.trim():'';
+    byAuthor.append(tag('strong',e.date+(words?' 原页：「'+words+'」，未说明是哪一项。':' 原页未说明满足的是哪一项。')));note.append(byAuthor);
     const prior=report.previousExplicitReport;
     const earlier=prior&&book.editions.find(p=>p.date===prior.date&&p.date<e.date&&p.source===prior.source);
-    if(earlier?.authorObservations?.some(o=>o.asset===r.id&&o.level===r.value&&o.source===earlier.source&&o.reportedOn===earlier.date&&o.authorDualConditionStatus==='reported_met'))note.append(tag('small',earlier.date+' 作者曾明确标注「已触达双条件」；本期不另记触发，也不据此撤销前日报告。'));
+    if(earlier?.authorObservations?.some(o=>o.asset===r.id&&o.level===r.value&&o.source===earlier.source&&o.reportedOn===earlier.date&&o.authorDualConditionStatus==='reported_met'))note.append(tag('small',earlier.date+' 作者曾明确标注「已触达双条件」；本期不另记触发，也不据此撤销该日记录。'));
    }
    if(r.candidate)note.append(tag('small','当日负转正仅为跨缺页候选'));
    else if(r.nodes.length)note.append(tag('small','最近确认负转正：'+r.nodes.at(-1).date));
