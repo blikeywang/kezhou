@@ -1,9 +1,29 @@
 {
  "schema": "traderhome_daily_index_v1",
- "exportedAt": "2026-12-13T00:09:09.449Z",
- "sourceStamp": "2026-12-12:17abf7bd24b83564",
- "latest": "2026-12-12",
+ "exportedAt": "2026-12-15T01:18:42.128Z",
+ "sourceStamp": "2026-12-14:f3828ac3ab908b02",
+ "latest": "2026-12-14",
  "days": [
+  {
+   "date": "2026-12-14",
+   "stance": "历史快照",
+   "riskCap": null,
+   "headline": "历史早间快照（非实时、不可执行）。各数据日期及缺口见下方。",
+   "counts": {
+    "buy": 0,
+    "sell": 0,
+    "divergence": 0,
+    "unconfirmed": 0,
+    "buyPoints": 0,
+    "surfConfirmed": 0
+   },
+   "freshness": {
+    "fresh": 2,
+    "total": 11
+   },
+   "hasMorning": true,
+   "hasEvening": false
+  },
   {
    "date": "2026-12-12",
    "stance": null,
