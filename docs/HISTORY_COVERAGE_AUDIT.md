@@ -1,6 +1,6 @@
 # Historical Data Coverage Audit
 
-Generated: 2026-12-15T19:52:44Z
+Generated: 2026-12-16T02:35:04Z
 
 Fresh data is not proof of complete lifetime history. No series is certified as fully verified.
 Network genesis is not a market-price start. Provider firstTradeDate is not independent IPO evidence.
@@ -12,36 +12,36 @@ US ADRs, SPAC predecessors, when-issued trades and corporate reorganizations may
 
 | Symbol | Series | Actual first | Actual last | Bars | Verified lifecycle reference | Start status | Suspected gaps | OHLC-invalid bars |
 |---|---|---|---|---:|---|---|---:|---:|
-| BTC | base: Binance 4h | 2017-08-17 | 2026-12-15 | 20429 | [2009-01-03 (network)](https://github.com/bitcoin/bips/blob/master/bip-0085.mediawiki) | network-not-price | 16 | 0 |
-| BTC | primary: Binance 1d | 2017-08-17 | 2026-12-14 | 3407 | [2009-01-03 (network)](https://github.com/bitcoin/bips/blob/master/bip-0085.mediawiki) | network-not-price | 0 | 0 |
-| BTC | usd: Coin Metrics 1d | 2010-07-18 | 2026-12-14 | 5994 | [2009-01-03 (network)](https://github.com/bitcoin/bips/blob/master/bip-0085.mediawiki) | network-not-price | 0 | n/a (close-only) |
-| ETH | base: Binance 4h | 2017-08-17 | 2026-12-15 | 20429 | [2015-07-30 (network)](https://blog.ethereum.org/2015/07/30/ethereum-launches) | network-not-price | 16 | 0 |
-| ETH | primary: Binance 1d | 2017-08-17 | 2026-12-14 | 3407 | [2015-07-30 (network)](https://blog.ethereum.org/2015/07/30/ethereum-launches) | network-not-price | 0 | 0 |
-| ETH | usd: Coin Metrics 1d | 2015-08-08 | 2026-12-14 | 4147 | [2015-07-30 (network)](https://blog.ethereum.org/2015/07/30/ethereum-launches) | network-not-price | 0 | n/a (close-only) |
-| SOL | base: Binance 4h | 2020-08-11 | 2026-12-15 | 13905 | unverified | unverified | 0 | 0 |
-| SOL | primary: Binance 1d | 2020-08-11 | 2026-12-14 | 2317 | unverified | unverified | 0 | 0 |
-| SOL | usd: Coin Metrics 1d | 2020-04-10 | 2026-12-14 | 2440 | unverified | unverified | 0 | n/a (close-only) |
-| BNB | base: Binance 4h | 2017-11-06 | 2026-12-15 | 19944 | unverified | unverified | 16 | 0 |
-| BNB | primary: Binance 1d | 2017-11-06 | 2026-12-14 | 3326 | unverified | unverified | 0 | 0 |
-| BNB | usd: Coin Metrics 1d | 2017-07-15 | 2026-12-14 | 3440 | unverified | unverified | 0 | n/a (close-only) |
-| XRP | base: Binance 4h | 2018-05-04 | 2026-12-15 | 18875 | unverified | unverified | 9 | 0 |
-| XRP | primary: Binance 1d | 2018-05-04 | 2026-12-14 | 3147 | unverified | unverified | 0 | 0 |
-| XRP | usd: Coin Metrics 1d | 2014-08-15 | 2026-12-14 | 4505 | unverified | unverified | 0 | n/a (close-only) |
-| DOGE | base: Binance 4h | 2019-07-05 | 2026-12-15 | 16319 | unverified | unverified | 2 | 0 |
-| DOGE | primary: Binance 1d | 2019-07-05 | 2026-12-14 | 2720 | unverified | unverified | 0 | 0 |
-| DOGE | usd: Coin Metrics 1d | 2014-01-23 | 2026-12-14 | 4709 | unverified | unverified | 0 | n/a (close-only) |
-| ADA | base: Binance 4h | 2018-04-17 | 2026-12-15 | 18978 | unverified | unverified | 9 | 0 |
-| ADA | primary: Binance 1d | 2018-04-17 | 2026-12-14 | 3164 | unverified | unverified | 0 | 0 |
-| ADA | usd: Coin Metrics 1d | 2017-12-01 | 2026-12-14 | 3301 | unverified | unverified | 0 | n/a (close-only) |
-| AVAX | base: Binance 4h | 2020-09-22 | 2026-12-15 | 13653 | unverified | unverified | 0 | 0 |
-| AVAX | primary: Binance 1d | 2020-09-22 | 2026-12-14 | 2275 | unverified | unverified | 0 | 0 |
-| AVAX | usd: Coin Metrics 1d | 2020-09-23 | 2026-12-14 | 2274 | unverified | unverified | 0 | n/a (close-only) |
-| LINK | base: Binance 4h | 2019-01-16 | 2026-12-15 | 17337 | unverified | unverified | 5 | 0 |
-| LINK | primary: Binance 1d | 2019-01-16 | 2026-12-14 | 2890 | unverified | unverified | 0 | 0 |
-| LINK | usd: Coin Metrics 1d | 2017-09-29 | 2026-12-14 | 3364 | unverified | unverified | 0 | n/a (close-only) |
-| LTC | base: Binance 4h | 2017-12-13 | 2026-12-15 | 19722 | unverified | unverified | 16 | 0 |
-| LTC | primary: Binance 1d | 2017-12-13 | 2026-12-14 | 3289 | unverified | unverified | 0 | 0 |
-| LTC | usd: Coin Metrics 1d | 2013-04-01 | 2026-12-14 | 5006 | unverified | unverified | 0 | n/a (close-only) |
+| BTC | base: Binance 4h | 2017-08-17 | 2026-12-15 | 20431 | [2009-01-03 (network)](https://github.com/bitcoin/bips/blob/master/bip-0085.mediawiki) | network-not-price | 16 | 0 |
+| BTC | primary: Binance 1d | 2017-08-17 | 2026-12-15 | 3408 | [2009-01-03 (network)](https://github.com/bitcoin/bips/blob/master/bip-0085.mediawiki) | network-not-price | 0 | 0 |
+| BTC | usd: Coin Metrics 1d | 2010-07-18 | 2026-12-15 | 5995 | [2009-01-03 (network)](https://github.com/bitcoin/bips/blob/master/bip-0085.mediawiki) | network-not-price | 0 | n/a (close-only) |
+| ETH | base: Binance 4h | 2017-08-17 | 2026-12-15 | 20431 | [2015-07-30 (network)](https://blog.ethereum.org/2015/07/30/ethereum-launches) | network-not-price | 16 | 0 |
+| ETH | primary: Binance 1d | 2017-08-17 | 2026-12-15 | 3408 | [2015-07-30 (network)](https://blog.ethereum.org/2015/07/30/ethereum-launches) | network-not-price | 0 | 0 |
+| ETH | usd: Coin Metrics 1d | 2015-08-08 | 2026-12-15 | 4148 | [2015-07-30 (network)](https://blog.ethereum.org/2015/07/30/ethereum-launches) | network-not-price | 0 | n/a (close-only) |
+| SOL | base: Binance 4h | 2020-08-11 | 2026-12-15 | 13907 | unverified | unverified | 0 | 0 |
+| SOL | primary: Binance 1d | 2020-08-11 | 2026-12-15 | 2318 | unverified | unverified | 0 | 0 |
+| SOL | usd: Coin Metrics 1d | 2020-04-10 | 2026-12-15 | 2441 | unverified | unverified | 0 | n/a (close-only) |
+| BNB | base: Binance 4h | 2017-11-06 | 2026-12-15 | 19946 | unverified | unverified | 16 | 0 |
+| BNB | primary: Binance 1d | 2017-11-06 | 2026-12-15 | 3327 | unverified | unverified | 0 | 0 |
+| BNB | usd: Coin Metrics 1d | 2017-07-15 | 2026-12-15 | 3441 | unverified | unverified | 0 | n/a (close-only) |
+| XRP | base: Binance 4h | 2018-05-04 | 2026-12-15 | 18877 | unverified | unverified | 9 | 0 |
+| XRP | primary: Binance 1d | 2018-05-04 | 2026-12-15 | 3148 | unverified | unverified | 0 | 0 |
+| XRP | usd: Coin Metrics 1d | 2014-08-15 | 2026-12-15 | 4506 | unverified | unverified | 0 | n/a (close-only) |
+| DOGE | base: Binance 4h | 2019-07-05 | 2026-12-15 | 16321 | unverified | unverified | 2 | 0 |
+| DOGE | primary: Binance 1d | 2019-07-05 | 2026-12-15 | 2721 | unverified | unverified | 0 | 0 |
+| DOGE | usd: Coin Metrics 1d | 2014-01-23 | 2026-12-15 | 4710 | unverified | unverified | 0 | n/a (close-only) |
+| ADA | base: Binance 4h | 2018-04-17 | 2026-12-15 | 18980 | unverified | unverified | 9 | 0 |
+| ADA | primary: Binance 1d | 2018-04-17 | 2026-12-15 | 3165 | unverified | unverified | 0 | 0 |
+| ADA | usd: Coin Metrics 1d | 2017-12-01 | 2026-12-15 | 3302 | unverified | unverified | 0 | n/a (close-only) |
+| AVAX | base: Binance 4h | 2020-09-22 | 2026-12-15 | 13655 | unverified | unverified | 0 | 0 |
+| AVAX | primary: Binance 1d | 2020-09-22 | 2026-12-15 | 2276 | unverified | unverified | 0 | 0 |
+| AVAX | usd: Coin Metrics 1d | 2020-09-23 | 2026-12-15 | 2275 | unverified | unverified | 0 | n/a (close-only) |
+| LINK | base: Binance 4h | 2019-01-16 | 2026-12-15 | 17339 | unverified | unverified | 5 | 0 |
+| LINK | primary: Binance 1d | 2019-01-16 | 2026-12-15 | 2891 | unverified | unverified | 0 | 0 |
+| LINK | usd: Coin Metrics 1d | 2017-09-29 | 2026-12-15 | 3365 | unverified | unverified | 0 | n/a (close-only) |
+| LTC | base: Binance 4h | 2017-12-13 | 2026-12-15 | 19724 | unverified | unverified | 16 | 0 |
+| LTC | primary: Binance 1d | 2017-12-13 | 2026-12-15 | 3290 | unverified | unverified | 0 | 0 |
+| LTC | usd: Coin Metrics 1d | 2013-04-01 | 2026-12-15 | 5007 | unverified | unverified | 0 | n/a (close-only) |
 | AAPL | base: Yahoo Finance 1d | 1980-12-12 | 2026-12-14 | 11594 | [1980-12-12 (ipo)](https://investor.apple.com/faq./default.aspx) | start-reached | 0 | 0 |
 | AAPL | primary: Yahoo Finance 1d | 1980-12-12 | 2026-12-14 | 11594 | [1980-12-12 (ipo)](https://investor.apple.com/faq./default.aspx) | start-reached | 0 | 0 |
 | NVDA | base: Yahoo Finance 1d | 1999-01-22 | 2026-12-14 | 7017 | [1999-01-22 (ipo)](https://investor.nvidia.com/investor-resources/faqs/default.aspx?sh_print=yes) | start-reached | 0 | 0 |
@@ -138,14 +138,14 @@ US ADRs, SPAC predecessors, when-issued trades and corporate reorganizations may
 | BABA | primary: Yahoo Finance 1d | 2014-09-19 | 2026-12-14 | 3077 | unverified | unverified | 0 | 0 |
 | PDD | base: Yahoo Finance 1d | 2018-07-26 | 2026-12-14 | 2108 | unverified | unverified | 0 | 0 |
 | PDD | primary: Yahoo Finance 1d | 2018-07-26 | 2026-12-14 | 2108 | unverified | unverified | 0 | 0 |
-| NDX | base: Yahoo Finance 1d | 1985-10-01 | 2026-12-14 | 10381 | unverified | unverified | 0 | 0 |
-| NDX | primary: Yahoo Finance 1d | 1985-10-01 | 2026-12-14 | 10381 | unverified | unverified | 0 | 0 |
-| SPX | base: Yahoo Finance 1d | 1927-12-30 | 2026-12-14 | 24856 | unverified | unverified | 0 | 0 |
-| SPX | primary: Yahoo Finance 1d | 1927-12-30 | 2026-12-14 | 24856 | unverified | unverified | 0 | 0 |
-| DJI | base: Yahoo Finance 1d | 1992-01-02 | 2026-12-14 | 8800 | unverified | unverified | 0 | 0 |
-| DJI | primary: Yahoo Finance 1d | 1992-01-02 | 2026-12-14 | 8800 | unverified | unverified | 0 | 0 |
-| RUT | base: Yahoo Finance 1d | 1987-09-10 | 2026-12-14 | 9890 | unverified | unverified | 0 | 0 |
-| RUT | primary: Yahoo Finance 1d | 1987-09-10 | 2026-12-14 | 9890 | unverified | unverified | 0 | 0 |
+| NDX | base: Yahoo Finance 1d | 1985-10-01 | 2026-12-15 | 10382 | unverified | unverified | 0 | 0 |
+| NDX | primary: Yahoo Finance 1d | 1985-10-01 | 2026-12-15 | 10382 | unverified | unverified | 0 | 0 |
+| SPX | base: Yahoo Finance 1d | 1927-12-30 | 2026-12-15 | 24857 | unverified | unverified | 0 | 0 |
+| SPX | primary: Yahoo Finance 1d | 1927-12-30 | 2026-12-15 | 24857 | unverified | unverified | 0 | 0 |
+| DJI | base: Yahoo Finance 1d | 1992-01-02 | 2026-12-15 | 8801 | unverified | unverified | 0 | 0 |
+| DJI | primary: Yahoo Finance 1d | 1992-01-02 | 2026-12-15 | 8801 | unverified | unverified | 0 | 0 |
+| RUT | base: Yahoo Finance 1d | 1987-09-10 | 2026-12-15 | 9891 | unverified | unverified | 0 | 0 |
+| RUT | primary: Yahoo Finance 1d | 1987-09-10 | 2026-12-15 | 9891 | unverified | unverified | 0 | 0 |
 | QQQ | base: Yahoo Finance 1d | 1999-03-10 | 2026-12-14 | 6985 | unverified | unverified | 0 | 0 |
 | QQQ | primary: Yahoo Finance 1d | 1999-03-10 | 2026-12-14 | 6985 | unverified | unverified | 0 | 0 |
 | SPY | base: Yahoo Finance 1d | 1993-01-29 | 2026-12-14 | 8527 | unverified | unverified | 0 | 0 |
