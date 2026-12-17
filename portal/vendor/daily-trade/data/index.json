@@ -1,9 +1,49 @@
 {
  "schema": "traderhome_daily_index_v1",
- "exportedAt": "2026-12-15T13:55:12.487Z",
- "sourceStamp": "2026-12-15:06767a6004a64b00",
- "latest": "2026-12-15",
+ "exportedAt": "2026-12-17T01:26:13.472Z",
+ "sourceStamp": "2026-12-17:315c7562b7efa5e",
+ "latest": "2026-12-17",
  "days": [
+  {
+   "date": "2026-12-17",
+   "stance": "早间快照",
+   "riskCap": null,
+   "headline": "12 月 17 日 08:29 早报快照。保留各类行情的数据日期，候选信号未公开。",
+   "counts": {
+    "buy": 0,
+    "sell": 0,
+    "divergence": 0,
+    "unconfirmed": 0,
+    "buyPoints": 0,
+    "surfConfirmed": 0
+   },
+   "freshness": {
+    "fresh": 0,
+    "total": 3
+   },
+   "hasMorning": true,
+   "hasEvening": false
+  },
+  {
+   "date": "2026-12-16",
+   "stance": "午后补刊",
+   "riskCap": null,
+   "headline": "12 月 16 日午后补刊，非上午原件。无经交叉确认的买卖候选。",
+   "counts": {
+    "buy": 0,
+    "sell": 0,
+    "divergence": 0,
+    "unconfirmed": 0,
+    "buyPoints": 0,
+    "surfConfirmed": 0
+   },
+   "freshness": {
+    "fresh": 0,
+    "total": 1
+   },
+   "hasMorning": true,
+   "hasEvening": false
+  },
   {
    "date": "2026-12-15",
    "stance": null,

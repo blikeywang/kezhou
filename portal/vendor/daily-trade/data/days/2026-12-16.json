@@ -1,0 +1,83 @@
+{
+ "schema": "traderhome_daily_report_v1",
+ "date": "2026-12-16",
+ "archival": {
+  "stage": "afternoon-supplement",
+  "marketDataDatesPreserved": true,
+  "generatedAt": "2026-12-16T07:29:57.000Z",
+  "executionAllowed": false
+ },
+ "morning": {
+  "date": "2026-12-16",
+  "headline": "12 月 16 日午后补刊，非上午原件。无经交叉确认的买卖候选。",
+  "stance": {
+   "label": "午后补刊",
+   "summary": "15:29（北京时间）补采。缺少当日早间快照，不能回推盘前判断。"
+  },
+  "riskCap": null,
+  "freshness": [
+   {
+    "name": "趋势冷热",
+    "date": "2026-12-15",
+    "state": "最近完整晚间采集",
+    "ageDays": 1
+   }
+  ],
+  "classes": [
+   {
+    "name": "A股",
+    "temp": "平",
+    "phase": null,
+    "date": "2026-12-15"
+   },
+   {
+    "name": "ETF基金",
+    "temp": "平",
+    "phase": null,
+    "date": "2026-12-15"
+   },
+   {
+    "name": "美股",
+    "temp": "凉",
+    "phase": null,
+    "date": "2026-12-14"
+   },
+   {
+    "name": "美国ETF",
+    "temp": "凉",
+    "phase": null,
+    "date": "2026-12-14"
+   },
+   {
+    "name": "商品期货",
+    "temp": "凉",
+    "phase": null,
+    "date": "2026-12-15"
+   },
+   {
+    "name": "加密币",
+    "temp": "凉",
+    "phase": null,
+    "date": "2026-12-14"
+   }
+  ],
+  "buys": [],
+  "sells": [],
+  "divergences": [],
+  "unconfirmed": [],
+  "surf": [],
+  "buyPoints": [],
+  "buyPointScanNote": "公开版不含交易候选",
+  "buyPointErrors": 0,
+  "risk": {
+   "conclusion": null,
+   "questions": [],
+   "liquidity": [],
+   "slowMissing": 0,
+   "slowTotal": 0
+  },
+  "crypto": [],
+  "changes": [],
+  "gaps": []
+ }
+}
