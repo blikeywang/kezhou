@@ -1,10 +1,14 @@
 {
   "schema": "traderhome_tailtrend_snapshot_index_v1",
   "version": 1,
-  "updatedAt": "2026-12-12T03:41:36.985Z",
-  "latestDataAsOf": "2026-12-11",
-  "latestCompleteDataAsOf": "2026-12-11",
+  "updatedAt": "2026-12-18T21:42:07.275Z",
+  "latestDataAsOf": "2026-12-18",
+  "latestCompleteDataAsOf": "2026-12-18",
   "notScheduledDates": [
+    "2026-12-17",
+    "2026-12-16",
+    "2026-12-15",
+    "2026-12-14",
     "2026-12-10",
     "2026-12-09",
     "2026-12-08",
@@ -88,6 +92,308 @@
     "2026-08-13"
   ],
   "entries": [
+    {
+      "dataAsOf": "2026-12-18",
+      "status": "COMPLETE",
+      "file": "snapshots/2026-12-18.json",
+      "runAt": "2026-12-18T21:42:07.275Z",
+      "engineVersion": "ea249835d32cd3122fa80e6daf6bf54c5ca2b472",
+      "engineSourceHash": "52ba29622d20f10b502e5c455c91fb4401e6c5cfe7d9cb3a0db4e1287b2240e8",
+      "paramsHash": "51eef8b0961306a43386dd29a282ff25392becab2c32cf42fab32a587d848228",
+      "summary": {
+        "records": 30,
+        "actionable": 2,
+        "blocked": 1,
+        "bucketCounts": {
+          "TAIL_RECLAIM_WATCH": 2,
+          "TREND_ACCEPTED_WATCH": 1,
+          "EDGE_OBSERVE": 15,
+          "NO_TRADE_MIDDLE": 12
+        },
+        "stateCounts": {
+          "LOWER_TAIL_RECLAIMED": 2,
+          "TREND_ACCEPTED": 1,
+          "LOWER_TAIL_FALLING": 12,
+          "UPPER_TAIL_DECISION": 2,
+          "DOWNTREND_COVER_ZONE": 1,
+          "RANGE_MIDDLE": 12
+        }
+      },
+      "health": {
+        "fresh": 30,
+        "cached": 0,
+        "stale": 0,
+        "error": 0,
+        "missing": [],
+        "errors": []
+      },
+      "transitions": [
+        {
+          "symbol": "GS.US",
+          "from": "DOWNTREND_COVER_ZONE",
+          "to": "LOWER_TAIL_RECLAIMED",
+          "at": "2026-12-18",
+          "reason": "盘中触及下尾后，收盘重新站上冻结边界 821.912；结构低点已稳定 11 个交易日；收盘高于开盘"
+        },
+        {
+          "symbol": "IWM.US",
+          "from": "RANGE_MIDDLE",
+          "to": "LOWER_TAIL_RECLAIMED",
+          "at": "2026-12-18",
+          "reason": "盘中触及下尾后，收盘重新站上冻结边界 261.793；结构低点已稳定 5 个交易日；收盘高于开盘"
+        },
+        {
+          "symbol": "AVGO.US",
+          "from": "RANGE_MIDDLE",
+          "to": "TREND_ACCEPTED",
+          "at": "2026-12-18",
+          "reason": "2/2 个确认收盘留在冻结缓冲线 385.502 外"
+        },
+        {
+          "symbol": "AAPL.US",
+          "from": "RANGE_MIDDLE",
+          "to": "LOWER_TAIL_FALLING",
+          "at": "2026-12-18",
+          "reason": "冻结下沿 332.222；结构稳定 2/5 日"
+        },
+        {
+          "symbol": "BAC.US",
+          "from": "DOWNTREND_COVER_ZONE",
+          "to": "LOWER_TAIL_FALLING",
+          "at": "2026-12-18",
+          "reason": "冻结下沿 47.821；结构稳定 2/5 日"
+        },
+        {
+          "symbol": "CRM.US",
+          "from": "LOWER_TAIL_BREAKDOWN",
+          "to": "LOWER_TAIL_FALLING",
+          "at": "2026-12-18",
+          "reason": "冻结下沿 172.819；结构稳定 3/5 日"
+        },
+        {
+          "symbol": "CVX.US",
+          "from": "EVENT_QUARANTINE",
+          "to": "LOWER_TAIL_FALLING",
+          "at": "2026-12-18",
+          "reason": "冻结下沿 199.964；结构稳定 2/5 日"
+        },
+        {
+          "symbol": "UNH.US",
+          "from": "RANGE_MIDDLE",
+          "to": "LOWER_TAIL_FALLING",
+          "at": "2026-12-18",
+          "reason": "冻结下沿 338.434；结构稳定 4/5 日"
+        },
+        {
+          "symbol": "XOM.US",
+          "from": "EVENT_QUARANTINE",
+          "to": "LOWER_TAIL_FALLING",
+          "at": "2026-12-18",
+          "reason": "冻结下沿 154.606；结构稳定 2/5 日"
+        },
+        {
+          "symbol": "AMD.US",
+          "from": "LOWER_TAIL_FALLING",
+          "to": "RANGE_MIDDLE",
+          "at": "2026-12-18",
+          "reason": "收盘位于下尾上界 428.024 与上尾下界 600.896 之间"
+        },
+        {
+          "symbol": "COST.US",
+          "from": "UPPER_TAIL_REJECTED",
+          "to": "RANGE_MIDDLE",
+          "at": "2026-12-18",
+          "reason": "收盘位于下尾上界 909.824 与上尾下界 1066.293 之间"
+        },
+        {
+          "symbol": "HD.US",
+          "from": "UPPER_TAIL_DECISION",
+          "to": "RANGE_MIDDLE",
+          "at": "2026-12-18",
+          "reason": "收盘位于下尾上界 292.951 与上尾下界 345.758 之间"
+        },
+        {
+          "symbol": "ORCL.US",
+          "from": "DOWNTREND_COVER_ZONE",
+          "to": "RANGE_MIDDLE",
+          "at": "2026-12-18",
+          "reason": "收盘位于下尾上界 103.512 与上尾下界 137.238 之间"
+        },
+        {
+          "symbol": "QQQ.US",
+          "from": "LOWER_TAIL_FALLING",
+          "to": "RANGE_MIDDLE",
+          "at": "2026-12-18",
+          "reason": "收盘位于下尾上界 637.555 与上尾下界 731.534 之间"
+        },
+        {
+          "symbol": "SPY.US",
+          "from": "DOWNTREND_COVER_ZONE",
+          "to": "RANGE_MIDDLE",
+          "at": "2026-12-18",
+          "reason": "收盘位于下尾上界 703.465 与上尾下界 760.206 之间"
+        },
+        {
+          "symbol": "TSLA.US",
+          "from": "LOWER_TAIL_FALLING",
+          "to": "RANGE_MIDDLE",
+          "at": "2026-12-18",
+          "reason": "收盘位于下尾上界 356.619 与上尾下界 412.026 之间"
+        },
+        {
+          "symbol": "WMT.US",
+          "from": "TREND_ACCEPTED",
+          "to": "RANGE_MIDDLE",
+          "at": "2026-12-18",
+          "reason": "收盘位于下尾上界 109.131 与上尾下界 126.976 之间"
+        }
+      ],
+      "schedule": {
+        "version": "weekly-close-v1",
+        "effectiveFrom": "2026-11-10",
+        "frequency": "weekly",
+        "timezone": "America/New_York",
+        "sampleUnit": "signal_observation",
+        "forwardUnit": "trading_session"
+      },
+      "missingReason": null
+    },
+    {
+      "dataAsOf": "2026-12-17",
+      "status": "NOT_SCHEDULED",
+      "file": "snapshots/2026-12-17.json",
+      "runAt": "2026-12-18T21:42:07.275Z",
+      "engineVersion": "ea249835d32cd3122fa80e6daf6bf54c5ca2b472",
+      "engineSourceHash": "52ba29622d20f10b502e5c455c91fb4401e6c5cfe7d9cb3a0db4e1287b2240e8",
+      "paramsHash": "51eef8b0961306a43386dd29a282ff25392becab2c32cf42fab32a587d848228",
+      "summary": {
+        "records": 0,
+        "actionable": 0,
+        "blocked": 0,
+        "bucketCounts": {},
+        "stateCounts": {}
+      },
+      "health": {
+        "fresh": 0,
+        "cached": 0,
+        "stale": 0,
+        "error": 0,
+        "missing": [],
+        "errors": []
+      },
+      "transitions": [],
+      "schedule": {
+        "version": "weekly-close-v1",
+        "effectiveFrom": "2026-11-10",
+        "frequency": "weekly",
+        "timezone": "America/New_York",
+        "sampleUnit": "signal_observation",
+        "forwardUnit": "trading_session"
+      },
+      "missingReason": null
+    },
+    {
+      "dataAsOf": "2026-12-16",
+      "status": "NOT_SCHEDULED",
+      "file": "snapshots/2026-12-16.json",
+      "runAt": "2026-12-18T21:42:07.275Z",
+      "engineVersion": "ea249835d32cd3122fa80e6daf6bf54c5ca2b472",
+      "engineSourceHash": "52ba29622d20f10b502e5c455c91fb4401e6c5cfe7d9cb3a0db4e1287b2240e8",
+      "paramsHash": "51eef8b0961306a43386dd29a282ff25392becab2c32cf42fab32a587d848228",
+      "summary": {
+        "records": 0,
+        "actionable": 0,
+        "blocked": 0,
+        "bucketCounts": {},
+        "stateCounts": {}
+      },
+      "health": {
+        "fresh": 0,
+        "cached": 0,
+        "stale": 0,
+        "error": 0,
+        "missing": [],
+        "errors": []
+      },
+      "transitions": [],
+      "schedule": {
+        "version": "weekly-close-v1",
+        "effectiveFrom": "2026-11-10",
+        "frequency": "weekly",
+        "timezone": "America/New_York",
+        "sampleUnit": "signal_observation",
+        "forwardUnit": "trading_session"
+      },
+      "missingReason": null
+    },
+    {
+      "dataAsOf": "2026-12-15",
+      "status": "NOT_SCHEDULED",
+      "file": "snapshots/2026-12-15.json",
+      "runAt": "2026-12-18T21:42:07.275Z",
+      "engineVersion": "ea249835d32cd3122fa80e6daf6bf54c5ca2b472",
+      "engineSourceHash": "52ba29622d20f10b502e5c455c91fb4401e6c5cfe7d9cb3a0db4e1287b2240e8",
+      "paramsHash": "51eef8b0961306a43386dd29a282ff25392becab2c32cf42fab32a587d848228",
+      "summary": {
+        "records": 0,
+        "actionable": 0,
+        "blocked": 0,
+        "bucketCounts": {},
+        "stateCounts": {}
+      },
+      "health": {
+        "fresh": 0,
+        "cached": 0,
+        "stale": 0,
+        "error": 0,
+        "missing": [],
+        "errors": []
+      },
+      "transitions": [],
+      "schedule": {
+        "version": "weekly-close-v1",
+        "effectiveFrom": "2026-11-10",
+        "frequency": "weekly",
+        "timezone": "America/New_York",
+        "sampleUnit": "signal_observation",
+        "forwardUnit": "trading_session"
+      },
+      "missingReason": null
+    },
+    {
+      "dataAsOf": "2026-12-14",
+      "status": "NOT_SCHEDULED",
+      "file": "snapshots/2026-12-14.json",
+      "runAt": "2026-12-18T21:42:07.275Z",
+      "engineVersion": "ea249835d32cd3122fa80e6daf6bf54c5ca2b472",
+      "engineSourceHash": "52ba29622d20f10b502e5c455c91fb4401e6c5cfe7d9cb3a0db4e1287b2240e8",
+      "paramsHash": "51eef8b0961306a43386dd29a282ff25392becab2c32cf42fab32a587d848228",
+      "summary": {
+        "records": 0,
+        "actionable": 0,
+        "blocked": 0,
+        "bucketCounts": {},
+        "stateCounts": {}
+      },
+      "health": {
+        "fresh": 0,
+        "cached": 0,
+        "stale": 0,
+        "error": 0,
+        "missing": [],
+        "errors": []
+      },
+      "transitions": [],
+      "schedule": {
+        "version": "weekly-close-v1",
+        "effectiveFrom": "2026-11-10",
+        "frequency": "weekly",
+        "timezone": "America/New_York",
+        "sampleUnit": "signal_observation",
+        "forwardUnit": "trading_session"
+      },
+      "missingReason": null
+    },
     {
       "dataAsOf": "2026-12-11",
       "status": "COMPLETE",
