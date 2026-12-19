@@ -1,0 +1,353 @@
+{
+ "schema": "traderhome_daily_report_v1",
+ "date": "2026-12-18",
+ "morning": {
+  "date": "2026-12-18",
+  "headline": null,
+  "stance": {
+   "label": "防御等待",
+   "summary": "今天的首要动作是等待与保留现金；不把单一 P/C、IV、原始 Buy 或未确认冲浪形态当成下单触发。"
+  },
+  "riskCap": 0.25,
+  "freshness": [
+   {
+    "name": "场外指数",
+    "date": "2026-12-16",
+    "state": "来源过期（2 自然日）",
+    "ageDays": null
+   },
+   {
+    "name": "趋势冷热",
+    "date": "2026-12-16",
+    "state": "偏旧（2 自然日）",
+    "ageDays": null
+   },
+   {
+    "name": "s1",
+    "date": "2026-09-12",
+    "state": "偏旧（97 自然日）",
+    "ageDays": null
+   },
+   {
+    "name": "s1冲浪筛选",
+    "date": "2026-09-12",
+    "state": "偏旧（97 自然日）",
+    "ageDays": null
+   },
+   {
+    "name": "13买点",
+    "date": "2026-11-11",
+    "state": "本次扫描失败·历史审计（37 自然日）",
+    "ageDays": null
+   },
+   {
+    "name": "NQ/ES期权报价/IV",
+    "date": "2026-08-04",
+    "state": "偏旧（136 自然日）",
+    "ageDays": null
+   },
+   {
+    "name": "美股/ETF期权面",
+    "date": "2026-12-17",
+    "state": "可用（1 自然日）",
+    "ageDays": null
+   },
+   {
+    "name": "s1 3/5日强制流量排查",
+    "date": "2026-12-18",
+    "state": "最新（0 自然日）",
+    "ageDays": null
+   },
+   {
+    "name": "BTC/ETH期权面",
+    "date": "2026-12-18",
+    "state": "最新（0 自然日）",
+    "ageDays": null
+   },
+   {
+    "name": "市场风险三开关",
+    "date": "2026-12-16",
+    "state": "部分覆盖（2 自然日）",
+    "ageDays": null
+   },
+   {
+    "name": "CME 具名产品日终量/OI",
+    "date": "2026-12-16",
+    "state": "日终汇总·滞后（初步或最终见来源）",
+    "ageDays": null
+   }
+  ],
+  "classes": [
+   {
+    "name": "美股",
+    "temp": "平",
+    "phase": null,
+    "date": "2026-12-17"
+   },
+   {
+    "name": "美国ETF",
+    "temp": "平",
+    "phase": null,
+    "date": "2026-12-17"
+   },
+   {
+    "name": "商品期货",
+    "temp": "平",
+    "phase": null,
+    "date": "2026-12-17"
+   },
+   {
+    "name": "ETF基金",
+    "temp": "平",
+    "phase": null,
+    "date": "2026-12-17"
+   },
+   {
+    "name": "A股",
+    "temp": "平",
+    "phase": null,
+    "date": "2026-12-17"
+   },
+   {
+    "name": "加密币",
+    "temp": "凉",
+    "phase": null,
+    "date": "2026-12-16"
+   }
+  ],
+  "buys": [
+   {
+    "symbol": "AMZN",
+    "market": "美股",
+    "agreement": "单支持 (+1)",
+    "score": 1,
+    "evidence": "标的冷热 AMZN=温；大类冷热 美股=平；场外当日来源过期，不作交叉确认；冲浪筛选 形成中·待次日B确认 63.7/100",
+    "entry": "无当日 13买点"
+   },
+   {
+    "symbol": "SHOP",
+    "market": "美股",
+    "agreement": "单支持 (+1)",
+    "score": 1,
+    "evidence": "标的冷热 SHOP=温；大类冷热 美股=平；场外当日来源过期，不作交叉确认；冲浪筛选 非冲浪形态 45.1/100",
+    "entry": "无当日 13买点"
+   }
+  ],
+  "sells": [],
+  "divergences": [
+   {
+    "symbol": "BTDR",
+    "market": "美股",
+    "agreement": "背离/降级 (-1)",
+    "score": -1,
+    "evidence": "标的冷热 BTDR=凉；大类冷热 美股=平；场外当日来源过期，不作交叉确认；冲浪筛选 非冲浪形态 48.1/100",
+    "entry": null
+   },
+   {
+    "symbol": "CRM",
+    "market": "美股",
+    "agreement": "背离/降级 (-1)",
+    "score": -1,
+    "evidence": "标的冷热 CRM=寒；大类冷热 美股=平；场外当日来源过期，不作交叉确认；冲浪筛选 非冲浪形态 41.6/100",
+    "entry": null
+   },
+   {
+    "symbol": "MSTR",
+    "market": "美股",
+    "agreement": "背离/降级 (-1)",
+    "score": -1,
+    "evidence": "标的冷热 MSTR=凉；大类冷热 美股=平；场外当日来源过期，不作交叉确认；冲浪筛选 非冲浪形态 57.7/100",
+    "entry": null
+   },
+   {
+    "symbol": "NIO",
+    "market": "美股",
+    "agreement": "背离/降级 (-1)",
+    "score": -1,
+    "evidence": "标的冷热 NIO=凉；大类冷热 美股=平；场外当日来源过期，不作交叉确认；冲浪筛选 非冲浪形态 54.5/100",
+    "entry": null
+   }
+  ],
+  "unconfirmed": [
+   {
+    "symbol": "ALAB",
+    "market": "美股",
+    "signal": "Buy",
+    "agreement": "待确认 (+0)",
+    "score": 0
+   },
+   {
+    "symbol": "APH",
+    "market": "美股",
+    "signal": "Buy",
+    "agreement": "待确认 (+0)",
+    "score": 0
+   },
+   {
+    "symbol": "PDD",
+    "market": "美股",
+    "signal": "Buy",
+    "agreement": "待确认 (+0)",
+    "score": 0
+   }
+  ],
+  "surf": [
+   {
+    "symbol": "AMZN.US",
+    "status": "形成中·待次日B确认",
+    "score": 63.7,
+    "window": "2026-09-02→2026-09-11 (7日)",
+    "next": "下一份可用S1快照仍保留同一归一代码的Buy，并且价格不破震荡下沿。"
+   },
+   {
+    "symbol": "ALAB.US",
+    "status": "非冲浪形态",
+    "score": 57.8,
+    "window": "2026-09-04→2026-09-11 (5日)",
+    "next": "当前未通过：quiet_range、small_daily_moves、flat_base_slope；等待新的下跌后低波动震荡结构。"
+   },
+   {
+    "symbol": "MSTR.US",
+    "status": "非冲浪形态",
+    "score": 57.7,
+    "window": "2026-09-01→2026-09-11 (8日)",
+    "next": "当前未通过：quiet_range、small_daily_moves；等待新的下跌后低波动震荡结构。"
+   },
+   {
+    "symbol": "NIO.US",
+    "status": "非冲浪形态",
+    "score": 54.5,
+    "window": "2026-09-04→2026-09-11 (5日)",
+    "next": "当前未通过：red_green_alternation、flat_base_slope；等待新的下跌后低波动震荡结构。"
+   },
+   {
+    "symbol": "APH.US",
+    "status": "非冲浪形态",
+    "score": 51.2,
+    "window": "2026-09-03→2026-09-11 (6日)",
+    "next": "当前未通过：small_daily_moves、no_signal_day_chase；等待新的下跌后低波动震荡结构。"
+   },
+   {
+    "symbol": "BTDR.US",
+    "status": "非冲浪形态",
+    "score": 48.1,
+    "window": "2026-08-31→2026-09-11 (9日)",
+    "next": "当前未通过：quiet_range、small_daily_moves、flat_base_slope；等待新的下跌后低波动震荡结构。"
+   },
+   {
+    "symbol": "SHOP.US",
+    "status": "非冲浪形态",
+    "score": 45.1,
+    "window": "2026-09-04→2026-09-11 (5日)",
+    "next": "当前未通过：quiet_range、small_daily_moves、flat_base_slope、no_further_breakdown；等待新的下跌后低波动震荡结构。"
+   },
+   {
+    "symbol": "CRM.US",
+    "status": "非冲浪形态",
+    "score": 41.6,
+    "window": "2026-09-04→2026-09-11 (5日)",
+    "next": "当前未通过：prior_decline、red_green_alternation、flat_base_slope；等待新的下跌后低波动震荡结构。"
+   },
+   {
+    "symbol": "PDD.US",
+    "status": "非冲浪形态",
+    "score": 41.5,
+    "window": "2026-09-03→2026-09-11 (6日)",
+    "next": "当前未通过：red_green_alternation、flat_base_slope、no_further_breakdown；等待新的下跌后低波动震荡结构。"
+   }
+  ],
+  "buyPoints": [],
+  "buyPointScanNote": "只读规则程序未能启动，实际扫描 0 只。最近成功扫描为 2026-11-11，留存 9 条历史记录。今日候选价、代理止损和闭合 K 线时间缺失。",
+  "buyPointErrors": 1,
+  "risk": {
+   "conclusion": "结论：数据不足观察；覆盖 部分覆盖。 关键变量缺失/偏旧，按数据质量将风险倍率上限降至 0.25。",
+   "questions": [
+    {
+     "question": "现在在哪？（定位洗盘区）",
+     "state": "缺失"
+    },
+    {
+     "question": "油够不够？（检查准备金与流动性）",
+     "state": "绿色"
+    },
+    {
+     "question": "铃响没响？（检查资本开支二阶导）",
+     "state": "缺失"
+    }
+   ],
+   "liquidity": [
+    {
+     "name": "银行准备金余额",
+     "value": "$2.996T",
+     "date": "2026-12-16 / weekly",
+     "state": "绿色"
+    },
+    {
+     "name": "SOFR - IORB",
+     "value": "+3.0 bp",
+     "date": "2026-12-16 / daily",
+     "state": "黄色观察"
+    },
+    {
+     "name": "美国财政部一般账户（TGA）",
+     "value": "$0.924T",
+     "date": "2026-12-16 / weekly",
+     "state": "绿色"
+    },
+    {
+     "name": "临时回购操作总额代理",
+     "value": "$0M",
+     "date": "2026-12-17 / daily",
+     "state": "未见操作余额"
+    }
+   ],
+   "slowMissing": 7,
+   "slowTotal": 7
+  },
+  "crypto": [
+   {
+    "symbol": "BTC",
+    "spot": 45225.39,
+    "dvol": 67.21,
+    "hv30": 80.03,
+    "ivHv": 0.84,
+    "volPc": 0.76,
+    "oiPc": 0.8,
+    "tenor": "7.322D 2026-12-25",
+    "atmIv": 68.15,
+    "rr25": -16.03
+   },
+   {
+    "symbol": "ETH",
+    "spot": 1451.85,
+    "dvol": 71.48,
+    "hv30": 74.31,
+    "ivHv": 0.96,
+    "volPc": 0.73,
+    "oiPc": 0.57,
+    "tenor": "7.322D 2026-12-25",
+    "atmIv": 67.1,
+    "rr25": -10.88
+   }
+  ],
+  "changes": [
+   "收到用户提供的当日场外/潜力原页，且页面日期、原始价位和交易所映射通过校验后，才重启对应潜力区观察。",
+   "s1、趋势/场外与闭合价格结构至少两路同向，且 13 买点达到可复核级别时，才反证“无多体系 Buy”。",
+   "只有同步报价、尺寸、Greeks 和多时点的 NQ/ES 完整链恢复后，才重新判断盘中结构。历史点位始终不作触发。"
+  ],
+  "gaps": [
+   "趋势冷热：偏旧（2 自然日）",
+   "s1：偏旧（97 自然日）",
+   "s1冲浪筛选：偏旧（97 自然日）",
+   "13买点：本次扫描失败·历史审计（37 自然日）",
+   "NQ/ES期权报价/IV：偏旧（136 自然日）",
+   "市场风险三开关：部分覆盖（2 自然日）",
+   "市场风险三开关：部分覆盖；下游云厂商资本开支官方季度篮子不足；可审计的价格/筹码结构位置分类缺失；",
+   "最近采集尝试 2026-12-18T08:21:53+08:00；",
+   "s1 3/5日强制流量排查覆盖不完整：近期信号 0，报价预检 0，深扫 0，ΔOI确认 0",
+   "场外指数当日来源不可用：12月18日仅核查本地入库记录",
+   "每日潜力区来源不可用：12月18日仅核查本地入库记录",
+   "s1 当日同步未采用：s1 HTML 无法读取数据日或声明数量；继续使用最近一次通过校验的 2026-09-12 明细"
+  ]
+ }
+}
