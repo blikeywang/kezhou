@@ -1,6 +1,6 @@
 # Historical Data Coverage Audit
 
-Generated: 2026-12-20T12:47:42Z
+Generated: 2026-12-21T06:17:46Z
 
 Fresh data is not proof of complete lifetime history. No series is certified as fully verified.
 Network genesis is not a market-price start. Provider firstTradeDate is not independent IPO evidence.
@@ -12,36 +12,36 @@ US ADRs, SPAC predecessors, when-issued trades and corporate reorganizations may
 
 | Symbol | Series | Actual first | Actual last | Bars | Verified lifecycle reference | Start status | Suspected gaps | OHLC-invalid bars |
 |---|---|---|---|---:|---|---|---:|---:|
-| BTC | base: Binance 4h | 2017-08-17 | 2026-12-20 | 20458 | [2009-01-03 (network)](https://github.com/bitcoin/bips/blob/master/bip-0085.mediawiki) | network-not-price | 16 | 0 |
-| BTC | primary: Binance 1d | 2017-08-17 | 2026-12-19 | 3412 | [2009-01-03 (network)](https://github.com/bitcoin/bips/blob/master/bip-0085.mediawiki) | network-not-price | 0 | 0 |
-| BTC | usd: Coin Metrics 1d | 2010-07-18 | 2026-12-19 | 5999 | [2009-01-03 (network)](https://github.com/bitcoin/bips/blob/master/bip-0085.mediawiki) | network-not-price | 0 | n/a (close-only) |
-| ETH | base: Binance 4h | 2017-08-17 | 2026-12-20 | 20458 | [2015-07-30 (network)](https://blog.ethereum.org/2015/07/30/ethereum-launches) | network-not-price | 16 | 0 |
-| ETH | primary: Binance 1d | 2017-08-17 | 2026-12-19 | 3412 | [2015-07-30 (network)](https://blog.ethereum.org/2015/07/30/ethereum-launches) | network-not-price | 0 | 0 |
-| ETH | usd: Coin Metrics 1d | 2015-08-08 | 2026-12-19 | 4152 | [2015-07-30 (network)](https://blog.ethereum.org/2015/07/30/ethereum-launches) | network-not-price | 0 | n/a (close-only) |
-| SOL | base: Binance 4h | 2020-08-11 | 2026-12-20 | 13934 | unverified | unverified | 0 | 0 |
-| SOL | primary: Binance 1d | 2020-08-11 | 2026-12-19 | 2322 | unverified | unverified | 0 | 0 |
-| SOL | usd: Coin Metrics 1d | 2020-04-10 | 2026-12-19 | 2445 | unverified | unverified | 0 | n/a (close-only) |
-| BNB | base: Binance 4h | 2017-11-06 | 2026-12-20 | 19973 | unverified | unverified | 16 | 0 |
-| BNB | primary: Binance 1d | 2017-11-06 | 2026-12-19 | 3331 | unverified | unverified | 0 | 0 |
-| BNB | usd: Coin Metrics 1d | 2017-07-15 | 2026-12-19 | 3445 | unverified | unverified | 0 | n/a (close-only) |
-| XRP | base: Binance 4h | 2018-05-04 | 2026-12-20 | 18904 | unverified | unverified | 9 | 0 |
-| XRP | primary: Binance 1d | 2018-05-04 | 2026-12-19 | 3152 | unverified | unverified | 0 | 0 |
-| XRP | usd: Coin Metrics 1d | 2014-08-15 | 2026-12-19 | 4510 | unverified | unverified | 0 | n/a (close-only) |
-| DOGE | base: Binance 4h | 2019-07-05 | 2026-12-20 | 16348 | unverified | unverified | 2 | 0 |
-| DOGE | primary: Binance 1d | 2019-07-05 | 2026-12-19 | 2725 | unverified | unverified | 0 | 0 |
-| DOGE | usd: Coin Metrics 1d | 2014-01-23 | 2026-12-19 | 4714 | unverified | unverified | 0 | n/a (close-only) |
-| ADA | base: Binance 4h | 2018-04-17 | 2026-12-20 | 19007 | unverified | unverified | 9 | 0 |
-| ADA | primary: Binance 1d | 2018-04-17 | 2026-12-19 | 3169 | unverified | unverified | 0 | 0 |
-| ADA | usd: Coin Metrics 1d | 2017-12-01 | 2026-12-19 | 3306 | unverified | unverified | 0 | n/a (close-only) |
-| AVAX | base: Binance 4h | 2020-09-22 | 2026-12-20 | 13682 | unverified | unverified | 0 | 0 |
-| AVAX | primary: Binance 1d | 2020-09-22 | 2026-12-19 | 2280 | unverified | unverified | 0 | 0 |
-| AVAX | usd: Coin Metrics 1d | 2020-09-23 | 2026-12-19 | 2279 | unverified | unverified | 0 | n/a (close-only) |
-| LINK | base: Binance 4h | 2019-01-16 | 2026-12-20 | 17366 | unverified | unverified | 5 | 0 |
-| LINK | primary: Binance 1d | 2019-01-16 | 2026-12-19 | 2895 | unverified | unverified | 0 | 0 |
-| LINK | usd: Coin Metrics 1d | 2017-09-29 | 2026-12-19 | 3369 | unverified | unverified | 0 | n/a (close-only) |
-| LTC | base: Binance 4h | 2017-12-13 | 2026-12-20 | 19751 | unverified | unverified | 16 | 0 |
-| LTC | primary: Binance 1d | 2017-12-13 | 2026-12-19 | 3294 | unverified | unverified | 0 | 0 |
-| LTC | usd: Coin Metrics 1d | 2013-04-01 | 2026-12-19 | 5011 | unverified | unverified | 0 | n/a (close-only) |
+| BTC | base: Binance 4h | 2017-08-17 | 2026-12-21 | 20462 | [2009-01-03 (network)](https://github.com/bitcoin/bips/blob/master/bip-0085.mediawiki) | network-not-price | 16 | 0 |
+| BTC | primary: Binance 1d | 2017-08-17 | 2026-12-20 | 3413 | [2009-01-03 (network)](https://github.com/bitcoin/bips/blob/master/bip-0085.mediawiki) | network-not-price | 0 | 0 |
+| BTC | usd: Coin Metrics 1d | 2010-07-18 | 2026-12-20 | 6000 | [2009-01-03 (network)](https://github.com/bitcoin/bips/blob/master/bip-0085.mediawiki) | network-not-price | 0 | n/a (close-only) |
+| ETH | base: Binance 4h | 2017-08-17 | 2026-12-21 | 20462 | [2015-07-30 (network)](https://blog.ethereum.org/2015/07/30/ethereum-launches) | network-not-price | 16 | 0 |
+| ETH | primary: Binance 1d | 2017-08-17 | 2026-12-20 | 3413 | [2015-07-30 (network)](https://blog.ethereum.org/2015/07/30/ethereum-launches) | network-not-price | 0 | 0 |
+| ETH | usd: Coin Metrics 1d | 2015-08-08 | 2026-12-20 | 4153 | [2015-07-30 (network)](https://blog.ethereum.org/2015/07/30/ethereum-launches) | network-not-price | 0 | n/a (close-only) |
+| SOL | base: Binance 4h | 2020-08-11 | 2026-12-21 | 13938 | unverified | unverified | 0 | 0 |
+| SOL | primary: Binance 1d | 2020-08-11 | 2026-12-20 | 2323 | unverified | unverified | 0 | 0 |
+| SOL | usd: Coin Metrics 1d | 2020-04-10 | 2026-12-20 | 2446 | unverified | unverified | 0 | n/a (close-only) |
+| BNB | base: Binance 4h | 2017-11-06 | 2026-12-21 | 19977 | unverified | unverified | 16 | 0 |
+| BNB | primary: Binance 1d | 2017-11-06 | 2026-12-20 | 3332 | unverified | unverified | 0 | 0 |
+| BNB | usd: Coin Metrics 1d | 2017-07-15 | 2026-12-20 | 3446 | unverified | unverified | 0 | n/a (close-only) |
+| XRP | base: Binance 4h | 2018-05-04 | 2026-12-21 | 18908 | unverified | unverified | 9 | 0 |
+| XRP | primary: Binance 1d | 2018-05-04 | 2026-12-20 | 3153 | unverified | unverified | 0 | 0 |
+| XRP | usd: Coin Metrics 1d | 2014-08-15 | 2026-12-20 | 4511 | unverified | unverified | 0 | n/a (close-only) |
+| DOGE | base: Binance 4h | 2019-07-05 | 2026-12-21 | 16352 | unverified | unverified | 2 | 0 |
+| DOGE | primary: Binance 1d | 2019-07-05 | 2026-12-20 | 2726 | unverified | unverified | 0 | 0 |
+| DOGE | usd: Coin Metrics 1d | 2014-01-23 | 2026-12-20 | 4715 | unverified | unverified | 0 | n/a (close-only) |
+| ADA | base: Binance 4h | 2018-04-17 | 2026-12-21 | 19011 | unverified | unverified | 9 | 0 |
+| ADA | primary: Binance 1d | 2018-04-17 | 2026-12-20 | 3170 | unverified | unverified | 0 | 0 |
+| ADA | usd: Coin Metrics 1d | 2017-12-01 | 2026-12-20 | 3307 | unverified | unverified | 0 | n/a (close-only) |
+| AVAX | base: Binance 4h | 2020-09-22 | 2026-12-21 | 13686 | unverified | unverified | 0 | 0 |
+| AVAX | primary: Binance 1d | 2020-09-22 | 2026-12-20 | 2281 | unverified | unverified | 0 | 0 |
+| AVAX | usd: Coin Metrics 1d | 2020-09-23 | 2026-12-20 | 2280 | unverified | unverified | 0 | n/a (close-only) |
+| LINK | base: Binance 4h | 2019-01-16 | 2026-12-21 | 17370 | unverified | unverified | 5 | 0 |
+| LINK | primary: Binance 1d | 2019-01-16 | 2026-12-20 | 2896 | unverified | unverified | 0 | 0 |
+| LINK | usd: Coin Metrics 1d | 2017-09-29 | 2026-12-20 | 3370 | unverified | unverified | 0 | n/a (close-only) |
+| LTC | base: Binance 4h | 2017-12-13 | 2026-12-21 | 19755 | unverified | unverified | 16 | 0 |
+| LTC | primary: Binance 1d | 2017-12-13 | 2026-12-20 | 3295 | unverified | unverified | 0 | 0 |
+| LTC | usd: Coin Metrics 1d | 2013-04-01 | 2026-12-20 | 5012 | unverified | unverified | 0 | n/a (close-only) |
 | AAPL | base: Yahoo Finance 1d | 1980-12-12 | 2026-12-18 | 11598 | [1980-12-12 (ipo)](https://investor.apple.com/faq./default.aspx) | start-reached | 0 | 0 |
 | AAPL | primary: Yahoo Finance 1d | 1980-12-12 | 2026-12-18 | 11598 | [1980-12-12 (ipo)](https://investor.apple.com/faq./default.aspx) | start-reached | 0 | 0 |
 | NVDA | base: Yahoo Finance 1d | 1999-01-22 | 2026-12-18 | 7021 | [1999-01-22 (ipo)](https://investor.nvidia.com/investor-resources/faqs/default.aspx?sh_print=yes) | start-reached | 0 | 0 |
