@@ -1,6 +1,6 @@
 # Historical Data Coverage Audit
 
-Generated: 2026-12-22T04:04:54Z
+Generated: 2026-12-22T07:03:13Z
 
 Fresh data is not proof of complete lifetime history. No series is certified as fully verified.
 Network genesis is not a market-price start. Provider firstTradeDate is not independent IPO evidence.
@@ -154,18 +154,18 @@ US ADRs, SPAC predecessors, when-issued trades and corporate reorganizations may
 | IWM | primary: Yahoo Finance 1d | 2000-05-26 | 2026-12-21 | 6682 | unverified | unverified | 0 | 0 |
 | DIA | base: Yahoo Finance 1d | 1998-01-20 | 2026-12-21 | 7276 | unverified | unverified | 0 | 0 |
 | DIA | primary: Yahoo Finance 1d | 1998-01-20 | 2026-12-21 | 7276 | unverified | unverified | 0 | 0 |
-| NQ | base: Yahoo Finance 1d | 2000-09-18 | 2026-12-18 | 6629 | [1999-06-21 (product)](https://www.cmegroup.com/media-room/historical-first-trade-dates.html) | missing-early | not audited | 24 |
-| NQ | primary: Yahoo Finance 1d | 2000-09-18 | 2026-12-18 | 6629 | [1999-06-21 (product)](https://www.cmegroup.com/media-room/historical-first-trade-dates.html) | missing-early | not audited | 24 |
-| ES | base: Yahoo Finance 1d | 2000-09-18 | 2026-12-18 | 6629 | [1997-09-09 (product)](https://www.cmegroup.com/media-room/historical-first-trade-dates.html) | missing-early | not audited | 10 |
-| ES | primary: Yahoo Finance 1d | 2000-09-18 | 2026-12-18 | 6629 | [1997-09-09 (product)](https://www.cmegroup.com/media-room/historical-first-trade-dates.html) | missing-early | not audited | 10 |
-| YM | base: Yahoo Finance 1d | 2002-04-05 | 2026-12-18 | 6220 | unverified | unverified | not audited | 7 |
-| YM | primary: Yahoo Finance 1d | 2002-04-05 | 2026-12-18 | 6220 | unverified | unverified | not audited | 7 |
-| RTY | base: Yahoo Finance 1d | 2017-07-10 | 2026-12-18 | 2379 | unverified | unverified | not audited | 0 |
-| RTY | primary: Yahoo Finance 1d | 2017-07-10 | 2026-12-18 | 2379 | unverified | unverified | not audited | 0 |
-| GC | base: Yahoo Finance 1d | 2000-08-30 | 2026-12-18 | 6602 | unverified | unverified | not audited | 441 |
-| GC | primary: Yahoo Finance 1d | 2000-08-30 | 2026-12-18 | 6602 | unverified | unverified | not audited | 441 |
-| SI | base: Yahoo Finance 1d | 2000-08-30 | 2026-12-18 | 6603 | unverified | unverified | not audited | 243 |
-| SI | primary: Yahoo Finance 1d | 2000-08-30 | 2026-12-18 | 6603 | unverified | unverified | not audited | 243 |
+| NQ | base: Yahoo Finance 1d | 2000-09-18 | 2026-12-21 | 6630 | [1999-06-21 (product)](https://www.cmegroup.com/media-room/historical-first-trade-dates.html) | missing-early | not audited | 24 |
+| NQ | primary: Yahoo Finance 1d | 2000-09-18 | 2026-12-21 | 6630 | [1999-06-21 (product)](https://www.cmegroup.com/media-room/historical-first-trade-dates.html) | missing-early | not audited | 24 |
+| ES | base: Yahoo Finance 1d | 2000-09-18 | 2026-12-21 | 6630 | [1997-09-09 (product)](https://www.cmegroup.com/media-room/historical-first-trade-dates.html) | missing-early | not audited | 10 |
+| ES | primary: Yahoo Finance 1d | 2000-09-18 | 2026-12-21 | 6630 | [1997-09-09 (product)](https://www.cmegroup.com/media-room/historical-first-trade-dates.html) | missing-early | not audited | 10 |
+| YM | base: Yahoo Finance 1d | 2002-04-05 | 2026-12-21 | 6221 | unverified | unverified | not audited | 7 |
+| YM | primary: Yahoo Finance 1d | 2002-04-05 | 2026-12-21 | 6221 | unverified | unverified | not audited | 7 |
+| RTY | base: Yahoo Finance 1d | 2017-07-10 | 2026-12-21 | 2380 | unverified | unverified | not audited | 0 |
+| RTY | primary: Yahoo Finance 1d | 2017-07-10 | 2026-12-21 | 2380 | unverified | unverified | not audited | 0 |
+| GC | base: Yahoo Finance 1d | 2000-08-30 | 2026-12-21 | 6603 | unverified | unverified | not audited | 441 |
+| GC | primary: Yahoo Finance 1d | 2000-08-30 | 2026-12-21 | 6603 | unverified | unverified | not audited | 441 |
+| SI | base: Yahoo Finance 1d | 2000-08-30 | 2026-12-21 | 6604 | unverified | unverified | not audited | 243 |
+| SI | primary: Yahoo Finance 1d | 2000-08-30 | 2026-12-21 | 6604 | unverified | unverified | not audited | 243 |
 | GLD | base: Yahoo Finance 1d | 2004-11-18 | 2026-12-21 | 5557 | unverified | unverified | 0 | 0 |
 | GLD | primary: Yahoo Finance 1d | 2004-11-18 | 2026-12-21 | 5557 | unverified | unverified | 0 | 0 |
 | SLV | base: Yahoo Finance 1d | 2006-04-28 | 2026-12-21 | 5195 | unverified | unverified | 0 | 0 |
