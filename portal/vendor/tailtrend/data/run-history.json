@@ -4,6 +4,224 @@
   "frameworkVersion": "0.3.1",
   "records": [
     {
+      "asOf": "2026-12-24T19:40:05.932Z",
+      "tradingDate": "2026-12-24",
+      "mode": "complete",
+      "summary": {
+        "records": 30,
+        "actionable": 2,
+        "blocked": 2,
+        "bucketCounts": {
+          "TAIL_RECLAIM_WATCH": 1,
+          "TREND_ACCEPTED_WATCH": 1,
+          "BREAKOUT_CANDIDATE_WATCH": 2,
+          "EDGE_OBSERVE": 5,
+          "NO_TRADE_MIDDLE": 21
+        },
+        "stateCounts": {
+          "LOWER_TAIL_RECLAIMED": 1,
+          "TREND_ACCEPTED": 1,
+          "BREAKOUT_CANDIDATE": 2,
+          "UPPER_TAIL_DECISION": 2,
+          "LOWER_TAIL_FALLING": 1,
+          "DOWNTREND_COVER_ZONE": 2,
+          "RANGE_MIDDLE": 21
+        }
+      },
+      "dataQuality": {
+        "fresh": 30,
+        "cached": 0,
+        "stale": 0,
+        "error": 0,
+        "missing": [],
+        "errors": []
+      },
+      "transitions": [
+        {
+          "symbol": "GOOGL.US",
+          "from": "LOWER_TAIL_FALLING",
+          "to": "LOWER_TAIL_RECLAIMED",
+          "at": "2026-12-24",
+          "reason": "盘中触及下尾后，收盘重新站上冻结边界 282.792；结构低点已稳定 6 个交易日；收盘高于开盘"
+        },
+        {
+          "symbol": "MA.US",
+          "from": "UPPER_TAIL_DECISION",
+          "to": "BREAKOUT_CANDIDATE",
+          "at": "2026-12-24",
+          "reason": "收盘已越过旧上沿与 0.25 ATR 缓冲，但接受窗口尚未完成"
+        },
+        {
+          "symbol": "V.US",
+          "from": "UPPER_TAIL_DECISION",
+          "to": "BREAKOUT_CANDIDATE",
+          "at": "2026-12-24",
+          "reason": "收盘已越过旧上沿与 0.25 ATR 缓冲，但接受窗口尚未完成"
+        },
+        {
+          "symbol": "AMZN.US",
+          "from": "RANGE_MIDDLE",
+          "to": "UPPER_TAIL_DECISION",
+          "at": "2026-12-24",
+          "reason": "收盘位于上尾决策区 266.145–275.34"
+        },
+        {
+          "symbol": "CRM.US",
+          "from": "LOWER_TAIL_FALLING",
+          "to": "DOWNTREND_COVER_ZONE",
+          "at": "2026-12-24",
+          "reason": "此前发生下沿破位，当前回到下尾附近并较前收盘改善"
+        },
+        {
+          "symbol": "META.US",
+          "from": "RANGE_MIDDLE",
+          "to": "UPPER_TAIL_DECISION",
+          "at": "2026-12-24",
+          "reason": "收盘位于上尾决策区 728.169–770.653"
+        },
+        {
+          "symbol": "AAPL.US",
+          "from": "LOWER_TAIL_FALLING",
+          "to": "RANGE_MIDDLE",
+          "at": "2026-12-24",
+          "reason": "收盘位于下尾上界 330.726 与上尾下界 353.304 之间"
+        },
+        {
+          "symbol": "CVX.US",
+          "from": "LOWER_TAIL_FALLING",
+          "to": "RANGE_MIDDLE",
+          "at": "2026-12-24",
+          "reason": "收盘位于下尾上界 199.268 与上尾下界 225.723 之间"
+        },
+        {
+          "symbol": "DIA.US",
+          "from": "LOWER_TAIL_FALLING",
+          "to": "RANGE_MIDDLE",
+          "at": "2026-12-24",
+          "reason": "收盘位于下尾上界 486.568 与上尾下界 522.724 之间"
+        },
+        {
+          "symbol": "GS.US",
+          "from": "LOWER_TAIL_RECLAIMED",
+          "to": "RANGE_MIDDLE",
+          "at": "2026-12-24",
+          "reason": "收盘位于下尾上界 801.313 与上尾下界 900.71 之间"
+        },
+        {
+          "symbol": "IWM.US",
+          "from": "LOWER_TAIL_RECLAIMED",
+          "to": "RANGE_MIDDLE",
+          "at": "2026-12-24",
+          "reason": "收盘位于下尾上界 261.241 与上尾下界 279.079 之间"
+        },
+        {
+          "symbol": "JPM.US",
+          "from": "LOWER_TAIL_FALLING",
+          "to": "RANGE_MIDDLE",
+          "at": "2026-12-24",
+          "reason": "收盘位于下尾上界 302.432 与上尾下界 345.458 之间"
+        },
+        {
+          "symbol": "MSFT.US",
+          "from": "LOWER_TAIL_FALLING",
+          "to": "RANGE_MIDDLE",
+          "at": "2026-12-24",
+          "reason": "收盘位于下尾上界 446.554 与上尾下界 530.204 之间"
+        },
+        {
+          "symbol": "NFLX.US",
+          "from": "LOWER_TAIL_FALLING",
+          "to": "RANGE_MIDDLE",
+          "at": "2026-12-24",
+          "reason": "收盘位于下尾上界 59.862 与上尾下界 69.768 之间"
+        },
+        {
+          "symbol": "SPXC.US",
+          "from": "LOWER_TAIL_FALLING",
+          "to": "RANGE_MIDDLE",
+          "at": "2026-12-24",
+          "reason": "收盘位于下尾上界 144.538 与上尾下界 171.502 之间"
+        },
+        {
+          "symbol": "UNH.US",
+          "from": "LOWER_TAIL_FALLING",
+          "to": "RANGE_MIDDLE",
+          "at": "2026-12-24",
+          "reason": "收盘位于下尾上界 338.434 与上尾下界 402.474 之间"
+        },
+        {
+          "symbol": "XOM.US",
+          "from": "LOWER_TAIL_FALLING",
+          "to": "RANGE_MIDDLE",
+          "at": "2026-12-24",
+          "reason": "收盘位于下尾上界 154.006 与上尾下界 178.986 之间"
+        }
+      ]
+    },
+    {
+      "asOf": "2026-12-24T19:40:05.932Z",
+      "tradingDate": "2026-12-23",
+      "mode": "not_scheduled",
+      "summary": {
+        "records": 0,
+        "actionable": 0,
+        "blocked": 0,
+        "bucketCounts": {},
+        "stateCounts": {}
+      },
+      "dataQuality": {
+        "fresh": 0,
+        "cached": 0,
+        "stale": 0,
+        "error": 0,
+        "missing": [],
+        "errors": []
+      },
+      "transitions": []
+    },
+    {
+      "asOf": "2026-12-24T19:40:05.932Z",
+      "tradingDate": "2026-12-22",
+      "mode": "not_scheduled",
+      "summary": {
+        "records": 0,
+        "actionable": 0,
+        "blocked": 0,
+        "bucketCounts": {},
+        "stateCounts": {}
+      },
+      "dataQuality": {
+        "fresh": 0,
+        "cached": 0,
+        "stale": 0,
+        "error": 0,
+        "missing": [],
+        "errors": []
+      },
+      "transitions": []
+    },
+    {
+      "asOf": "2026-12-24T19:40:05.932Z",
+      "tradingDate": "2026-12-21",
+      "mode": "not_scheduled",
+      "summary": {
+        "records": 0,
+        "actionable": 0,
+        "blocked": 0,
+        "bucketCounts": {},
+        "stateCounts": {}
+      },
+      "dataQuality": {
+        "fresh": 0,
+        "cached": 0,
+        "stale": 0,
+        "error": 0,
+        "missing": [],
+        "errors": []
+      },
+      "transitions": []
+    },
+    {
       "asOf": "2026-12-18T21:42:07.275Z",
       "tradingDate": "2026-12-18",
       "mode": "complete",
