@@ -537,7 +537,8 @@ function renderCalls(data) {
   const research = !executionSnapshotAllowed(data);
   const callTimes = optionTimeNote(data.options.map((row) => row.call).filter(Boolean));
   setTableNote("#callSourceNote", callTimes.text);
-  $("#callRows").innerHTML = data.options.map((row) => {
+  // A refresh can find no suitable call for a ticker (call is null); list only tickers that have one.
+  $("#callRows").innerHTML = data.options.filter((row) => row.call).map((row) => {
     const call = row.call;
     const position = state.ibkrAccount?.positions.find((item) => String(item.symbol).replace(/\s.+$/, "") === row.ticker && item.asset_class === "STK");
     const shares = Math.max(0, Number(position?.quantity) || 0), covered = Math.floor(shares / 100);
