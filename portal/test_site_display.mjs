@@ -111,6 +111,29 @@ test("grouping the check messages keeps every subject and merges the same proble
   assert.equal(groups[0].subjects.length >= groups.at(-1).subjects.length, true, "largest group first");
 });
 
+// The option checks first appeared in the 2026-12-11 snapshot: a leg without a field
+// ("MA.US call: …"), a chain message that is not about the stock quote, and one line with no symbol.
+test("option check messages are grouped and worded in Chinese, not shown as raw English", () => {
+  const groups = groupIssues([
+    "SPY.US: no usable 28-49 DTE option surface",
+    "option coverage incomplete",
+    "MA.US call: invalid two-sided market",
+    "SCHD.US call: invalid two-sided market",
+    "SCHD.US put: invalid two-sided market",
+    "SCHD.US put depth: source timestamp unavailable; freshness unverified",
+    "SPY.US: no usable 28-49 DTE option surface",
+  ]);
+  const byTitle = Object.fromEntries(groups.map((group) => [group.title, group.subjects]));
+  assert.deepEqual(byTitle["期权：没有有效的双边盘口（缺买价或卖价，或卖价低于买价）"], ["MA Call", "SCHD Call", "SCHD Put"], "three legs, one problem");
+  assert.deepEqual(byTitle["期权：28–49 DTE 内没有可用的到期日（期权链缺 IV）"], ["SPY"], "an option-chain message is not filed under 报价, and counts once");
+  assert.deepEqual(byTitle["期权覆盖不完整：扫描的标的没有全部取到可用的期权数据"], []);
+  assert.deepEqual(byTitle["期权盘口：没有来源时间，无法确认是不是最新的"], ["SCHD Put"], "a leg with a field keeps its own group");
+  assert.equal(groups.length, 4);
+  for (const group of groups) assert.doesNotMatch(group.title, /[a-z]{4,}\s+[a-z]{4,}/, `still raw English: ${group.title}`);
+  const twoSided = groups.find((group) => group.title.startsWith("期权：没有有效的双边盘口"));
+  assert.deepEqual(twoSided.messages, ["MA.US call: invalid two-sided market", "SCHD.US call: invalid two-sided market", "SCHD.US put: invalid two-sided market"], "the original lines stay with their group");
+});
+
 // Runs against whatever snapshot is currently published. It only checks that the summary loses
 // nothing and that a research edition is labelled — it makes no assumption about which checks
 // the data pipeline reports, so a new message format can never block a publish from here.
@@ -122,8 +145,11 @@ test("the published snapshot's quality messages are all accounted for after grou
   assert.ok(groups.length <= Math.max(1, messages.length), "never more groups than messages");
   for (const message of messages) {
     const ticker = message.match(/^([A-Z][A-Z0-9.]*?)(?:\.US)?[\s:]/)?.[1];
-    const found = groups.some((group) => group.title === message || group.subjects.some((subject) => subject === ticker || subject.startsWith(`${ticker} `)));
-    assert.ok(found, `lost: ${message}`);
+    const home = groups.filter((group) => group.messages.includes(message));
+    assert.equal(home.length, 1, `lost or filed twice: ${message}`);
+    // Shown word for word, or its symbol is listed under the group.
+    const kept = home[0].title === message || !ticker || home[0].subjects.some((subject) => subject === ticker || subject.startsWith(`${ticker} `));
+    assert.ok(kept, `symbol lost: ${message}`);
   }
   if (isResearch(published)) {
     assert.ok(sourceGaps(published).quotesMissing <= (published.assets ?? []).length);

@@ -110,39 +110,56 @@ export function optionRowTimes(leg, { depthPerRow }) {
   return parts.join(" · ");
 }
 
-const FIELD_LABELS = { quote: "报价", depth: "期权盘口", consensus: "分析师一致预期", forecast: "盈利预测", financial: "财报数据" };
+const FIELD_LABELS = { quote: "报价", depth: "期权盘口", option: "期权", consensus: "分析师一致预期", forecast: "盈利预测", financial: "财报数据" };
 const MESSAGE_LABELS = [
   [/source timestamp unavailable/i, "没有来源时间，无法确认是不是最新的"],
   [/source request failed after retries/i, "多次请求行情源仍然失败"],
   [/missing fundamentals/i, "缺少基本面数据"],
+  [/invalid two-sided market/i, "没有有效的双边盘口（缺买价或卖价，或卖价低于买价）"],
+  [/no usable (\d+)-(\d+) DTE option surface/i, (found) => `${found[1]}–${found[2]} DTE 内没有可用的到期日（期权链缺 IV）`],
+  [/no usable option contracts/i, "没有可用的合约"],
   [/future/i, "来源时间在未来，数据异常"],
   [/stale|expired|too old/i, "来源时间过旧"],
 ];
-const messageLabel = (message) => MESSAGE_LABELS.find(([pattern]) => pattern.test(message))?.[1] ?? message;
+const labelFrom = (labels, message) => {
+  for (const [pattern, label] of labels) {
+    const found = message.match(pattern);
+    if (found) return typeof label === "function" ? label(found) : label;
+  }
+  return null;
+};
+const messageLabel = (message) => labelFrom(MESSAGE_LABELS, message) ?? message;
+// Checks about the snapshot as a whole name no symbol.
+const SNAPSHOT_LABELS = [
+  [/^option coverage incomplete$/i, "期权覆盖不完整：扫描的标的没有全部取到可用的期权数据"],
+];
 
-// Turn the per-symbol check messages ("SPY: quote: …", "LLY.US call depth: …") into a few grouped
-// facts. The same problem reported by two checks (research + publication) counts once per subject.
+// Turn the per-symbol check messages ("SPY: quote: …", "LLY.US call depth: …", "MA.US call: …")
+// into a few grouped facts. The same problem reported by two checks (research + publication)
+// counts once per subject. A message this table has never seen is still shown, word for word.
 export function groupIssues(messages) {
   const groups = new Map();
   for (const raw of messages ?? []) {
     const text = String(raw);
-    const match = text.match(/^([A-Z][A-Z0-9.]*?)(?:\.US)?(?:\s+(call|put)\s+(depth|quote))?:\s*(?:([a-z]+):\s*)?(.+)$/);
+    const match = text.match(/^([A-Z][A-Z0-9.]*?)(?:\.US)?(?:\s+(call|put)(?:\s+(depth|quote))?)?:\s*(?:([a-z]+):\s*)?(.+)$/);
     let key, title, subject;
     if (match) {
       const [, ticker, side, optionField, field, message] = match;
-      const kind = optionField ?? field ?? "quote";
+      // No field named: an option leg or an option-chain message is about the option, the rest about the quote.
+      const kind = optionField ?? field ?? (side || /\boption\b/i.test(message) ? "option" : "quote");
       subject = side ? `${ticker} ${side === "call" ? "Call" : "Put"}` : ticker;
       title = `${FIELD_LABELS[kind] ?? kind}：${messageLabel(message)}`;
       key = `${kind}|${message}`;
     } else {
-      key = text; title = text; subject = null;
+      key = text; title = labelFrom(SNAPSHOT_LABELS, text) ?? text; subject = null;
     }
-    const group = groups.get(key) ?? { title, subjects: new Set() };
+    const group = groups.get(key) ?? { title, subjects: new Set(), messages: new Set() };
     if (subject) group.subjects.add(subject);
+    group.messages.add(text);
     groups.set(key, group);
   }
   return [...groups.values()]
-    .map((group) => ({ title: group.title, subjects: [...group.subjects] }))
+    .map((group) => ({ title: group.title, subjects: [...group.subjects], messages: [...group.messages] }))
     .sort((left, right) => right.subjects.length - left.subjects.length);
 }
 
