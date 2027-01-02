@@ -29,6 +29,15 @@ export function optionLegs(data) {
   return (data?.options ?? []).flatMap((row) => ["call", "put"].filter((side) => row[side]).map((side) => ({ ticker: row.ticker, side, leg: row[side] })));
 }
 
+// The "Bid / Ask" cell of one option row. A thin market can quote one side only (a bid and no
+// ask, or the reverse): show the side that exists, a dash for the other, and say which is missing.
+export function bidAskCell(leg) {
+  const price = (value) => (typeof value === "number" && Number.isFinite(value) ? value.toFixed(2) : null);
+  const bid = price(leg?.bid), ask = price(leg?.ask);
+  if (!bid && !ask) return { text: "—", note: "" };
+  return { text: `${bid ?? "—"} / ${ask ?? "—"}`, note: bid && ask ? "" : bid ? "没有卖价" : "没有买价" };
+}
+
 // How many quotes and order-book depths carry no source time.
 export function sourceGaps(data) {
   const assets = data?.assets ?? [];

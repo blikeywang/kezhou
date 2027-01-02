@@ -6,6 +6,7 @@ import {
   wholeShareContributionPlan,
 } from "./incomeos-engine.mjs";
 import {
+  bidAskCell,
   groupIssues,
   isResearch,
   marketStamp,
@@ -545,7 +546,8 @@ function renderCalls(data) {
     const coverage = research ? researchJudgement(call) : state.ibkrAccount ? `${state.accountProvider || "券商"} ${number(shares, 2)} 股 · ${covered} 手可覆盖` : gateText(call);
     const stateClass = research ? "research" : call.action.startsWith("REVIEW") && (!state.ibkrAccount || covered > 0) ? "pass" : "wait";
     const stateText = research ? optionLabel("RESEARCH_ONLY") : state.ibkrAccount && covered === 0 ? "持仓不足" : optionLabel(call.action);
-    return `<tr><td><strong>#${row.rank ?? "—"} · ${row.ticker}</strong><small>${escapeHtml(call.contract)}</small><small>${escapeHtml(optionRowTimes(call, callTimes))}</small></td><td>${call.dte}</td><td>${call.delta?.toFixed(3) ?? "—"}<small>目标 ${call.targetDelta?.toFixed(2) ?? "—"}</small></td><td>${call.ivHv?.toFixed(2) ?? "—"}</td><td>${number(call.oi)}</td><td>${call.bid !== null ? `${call.bid.toFixed(2)} / ${call.ask.toFixed(2)}` : "—"}</td><td>${pct(call.spreadPct)}</td><td>${pct(call.annualizedPremium)}</td><td><span class="io-state ${stateClass}">${escapeHtml(stateText)}</span><small>${escapeHtml(coverage)}</small></td></tr>`;
+    const quote = bidAskCell(call);
+    return `<tr><td><strong>#${row.rank ?? "—"} · ${row.ticker}</strong><small>${escapeHtml(call.contract)}</small><small>${escapeHtml(optionRowTimes(call, callTimes))}</small></td><td>${call.dte}</td><td>${call.delta?.toFixed(3) ?? "—"}<small>目标 ${call.targetDelta?.toFixed(2) ?? "—"}</small></td><td>${call.ivHv?.toFixed(2) ?? "—"}</td><td>${number(call.oi)}</td><td>${quote.text}${quote.note ? `<small>${quote.note}</small>` : ""}</td><td>${pct(call.spreadPct)}</td><td>${pct(call.annualizedPremium)}</td><td><span class="io-state ${stateClass}">${escapeHtml(stateText)}</span><small>${escapeHtml(coverage)}</small></td></tr>`;
   }).join("");
 }
 
@@ -569,14 +571,16 @@ function renderPuts(data, plan) {
   const accountMissing = !(Number($("#accountValue")?.value) > 0) && !state.ibkrAccount;
   const putTimes = optionTimeNote(plan.optionReviews.map((row) => row.put).filter(Boolean));
   setTableNote("#putSourceNote", putTimes.text);
-  const sorted = [...plan.optionReviews].sort((left, right) => Number(right.accountEvaluation.eligible) - Number(left.accountEvaluation.eligible) || Number(String(right.put.action).startsWith("REVIEW")) - Number(String(left.put.action).startsWith("REVIEW")) || (left.rank ?? 999) - (right.rank ?? 999));
+  // A refresh can find no suitable put for a ticker (put is null); list only tickers that have one.
+  const sorted = plan.optionReviews.filter((row) => row.put).sort((left, right) => Number(right.accountEvaluation.eligible) - Number(left.accountEvaluation.eligible) || Number(String(right.put.action).startsWith("REVIEW")) - Number(String(left.put.action).startsWith("REVIEW")) || (left.rank ?? 999) - (right.rank ?? 999));
   $("#putRows").innerHTML = sorted.map((row) => {
     const put = row.put;
     const evaluation = row.accountEvaluation;
     const conclusion = research ? researchJudgement(put) : evaluation.eligible ? "账户可复核" : evaluation.reasons[0] ?? optionLabel(put.action);
     const putClass = research ? "research" : evaluation.eligible ? "pass" : "wait";
     const putText = research ? optionLabel("RESEARCH_ONLY") : evaluation.eligible ? "复核" : optionLabel(put.action);
-    return `<tr><td><strong>#${row.rank ?? "—"} · ${row.ticker}</strong><small>${escapeHtml(put.contract)}</small><small>${escapeHtml(optionRowTimes(put, putTimes))}</small></td><td>${put.delta?.toFixed(3) ?? "—"}</td><td>${formatMoney(put.cashRequired)}</td><td>${accountMissing ? "—" : evaluation.concentration === null ? "∞" : pct(evaluation.concentration)}<small>${accountMissing ? "先填券商净值" : `上限 ${pct(evaluation.maxConcentration, 0)}`}</small></td><td>${put.bid !== null ? `${put.bid.toFixed(2)} / ${put.ask.toFixed(2)}` : "—"}</td><td>${put.ivHv?.toFixed(2) ?? "—"}</td><td>${number(put.oi)}</td><td>${pct(put.annualizedPremium)}</td><td>${pct(put.breakevenDiscount)}</td><td><span class="io-state ${putClass}">${escapeHtml(putText)}</span><small>${escapeHtml(conclusion)}</small></td></tr>`;
+    const quote = bidAskCell(put);
+    return `<tr><td><strong>#${row.rank ?? "—"} · ${row.ticker}</strong><small>${escapeHtml(put.contract)}</small><small>${escapeHtml(optionRowTimes(put, putTimes))}</small></td><td>${put.delta?.toFixed(3) ?? "—"}</td><td>${formatMoney(put.cashRequired)}</td><td>${accountMissing ? "—" : evaluation.concentration === null ? "∞" : pct(evaluation.concentration)}<small>${accountMissing ? "先填券商净值" : `上限 ${pct(evaluation.maxConcentration, 0)}`}</small></td><td>${quote.text}${quote.note ? `<small>${quote.note}</small>` : ""}</td><td>${put.ivHv?.toFixed(2) ?? "—"}</td><td>${number(put.oi)}</td><td>${pct(put.annualizedPremium)}</td><td>${pct(put.breakevenDiscount)}</td><td><span class="io-state ${putClass}">${escapeHtml(putText)}</span><small>${escapeHtml(conclusion)}</small></td></tr>`;
   }).join("");
 }
 

@@ -6,10 +6,12 @@ import { readFileSync } from "node:fs";
 import test from "node:test";
 
 import {
+  bidAskCell,
   groupIssues,
   isResearch,
   localStamp,
   marketStamp,
+  optionLegs,
   optionRowTimes,
   optionTimeNote,
   quoteTimeNote,
@@ -89,6 +91,20 @@ test("source-time notes say a uniform fact once and flag rows only when they dif
   const partial = optionTimeNote([{ quoteTimestamp: null, depthTimestamp: "2026-11-09T21:00:00Z" }, { quoteTimestamp: null, depthTimestamp: null }]);
   assert.equal(partial.depthPerRow, true);
   assert.equal(optionRowTimes({ quoteTimestamp: null, depthTimestamp: null }, partial), "报价时间未知 · 盘口时间未知");
+});
+
+// A thin market can quote one side only. The 2026-12-24 snapshot (a half day) was the first with a
+// bid and no ask: the page read ask.toFixed(), stopped rendering and showed the raw error instead.
+test("an option quote with one side missing shows what exists and says what is missing", () => {
+  assert.deepEqual(bidAskCell({ bid: 3, ask: 3.2 }), { text: "3.00 / 3.20", note: "" });
+  assert.deepEqual(bidAskCell({ bid: 3, ask: null }), { text: "3.00 / —", note: "没有卖价" });
+  assert.deepEqual(bidAskCell({ bid: null, ask: 32.05 }), { text: "— / 32.05", note: "没有买价" });
+  assert.deepEqual(bidAskCell({ bid: 0, ask: 0.05 }), { text: "0.00 / 0.05", note: "" }, "a zero bid is a quote, not a gap");
+  for (const empty of [{ bid: null, ask: null }, {}, null, undefined]) assert.deepEqual(bidAskCell(empty), { text: "—", note: "" });
+  // Whatever snapshot is published: every option leg gets a cell and none of them throws.
+  for (const { ticker, side, leg } of optionLegs(published)) {
+    assert.match(bidAskCell(leg).text, /^(—|(\d+\.\d{2}|—) \/ (\d+\.\d{2}|—))$/, `${ticker} ${side}`);
+  }
 });
 
 test("grouping the check messages keeps every subject and merges the same problem from two checks", () => {
